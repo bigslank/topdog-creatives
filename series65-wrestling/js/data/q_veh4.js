@@ -78,7 +78,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "$5,000, the amount invested, because shareholders have limited liability",
       "Her pro rata share of the corporation's unpaid debts",
-      "$5,000 plus any dividends she received in prior years",
+      "$5,000 plus any dividends she received from the corporation in prior years",
       "Unlimited, because common stockholders are the residual owners"
     ],
     answer: 0,
@@ -93,7 +93,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "If a corporation is liquidated, its common stockholders are paid:",
     choices: [
-      "Before preferred stockholders but after secured bondholders",
+      "Before preferred stockholders but after secured and unsecured bondholders",
       "Last, after creditors, bondholders, and preferred stockholders",
       "Equally with the corporation's general creditors",
       "First, because they are the owners of the company"
@@ -110,10 +110,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A shareholder owns 2% of a company's outstanding common stock. The company plans to sell additional common shares. Her preemptive right entitles her to:",
     choices: [
-      "Buy enough of the new shares to keep her 2% ownership before they are offered to the public",
+      "Buy enough new shares to keep her 2% ownership before they are offered publicly",
       "Receive 2% of the new shares free of charge",
       "Veto the offering if it would dilute her ownership",
-      "Receive cash from the company equal to the value of the dilution"
+      "Receive a cash payment from the company equal to the value of the dilution of her stake"
     ],
     answer: 0,
     explanation: "A preemptive right lets existing shareholders buy new shares in proportion to their current holdings, usually through subscription rights priced below market, so they can avoid dilution. The shares are not free, and the right does not let a shareholder block the offering or demand compensation.",
@@ -180,7 +180,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "The buyer, because she will own the shares on the payable date",
       "The buyer and seller, who split it in proportion to days held",
-      "The buyer, as long as the trade settles before the payable date",
+      "The buyer, as long as the regular-way trade settles before the payable date",
       "The seller, because the buyer purchased on or after the ex-dividend date"
     ],
     answer: 3,
@@ -195,7 +195,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Compared with an otherwise identical noncallable preferred stock, a callable preferred stock typically:",
     choices: [
-      "Pays a lower dividend rate because the investor may get par back early",
+      "Pays a lower dividend rate because the investor may get par back early if called",
       "Pays a higher dividend rate to compensate investors for the risk of being called",
       "Has more price appreciation potential when interest rates fall",
       "Gives the holder the right to force the issuer to repurchase the shares"
@@ -248,8 +248,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Warrants are usually issued with an exercise price below the stock's market price",
       "Warrants typically expire within a few weeks of issuance",
-      "Warrants are created by an options exchange rather than by the issuing corporation",
-      "Warrant holders receive no dividends and have no voting rights unless they exercise and become shareholders"
+      "Warrants are created by an options exchange rather than by the issuing corporation itself",
+      "Warrant holders get no dividends or votes unless they exercise and become shareholders"
     ],
     answer: 3,
     explanation: "A warrant is only a right to buy stock, so its holder gets no dividends or votes until exercising it. Warrants are issued by the corporation, usually with an exercise price above market, and are long-term, often lasting years. A short life and a below-market price describe preemptive rights.",
@@ -281,7 +281,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A U.S. investor holds ADRs of a foreign company, which pays a dividend in its home currency. Which statement is TRUE?",
     choices: [
       "The depositary bank converts the dividend into U.S. dollars, and foreign taxes may be withheld",
-      "The investor receives the dividend in the foreign currency and must convert it herself",
+      "The investor receives the dividend in the foreign currency and must convert it into dollars herself",
       "ADR holders are not entitled to the dividends paid on the underlying shares",
       "The depositary bank guarantees the dividend against losses from currency changes"
     ],
@@ -331,10 +331,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Compared with exchange-listed REITs, non-traded REITs typically:",
     choices: [
-      "Are exempt from the requirement to distribute most of their taxable income",
+      "Are exempt from the requirement to distribute most of their taxable income to shareholders",
       "Can pass operating losses through to their investors",
       "Trade throughout the day at prices close to their net asset value",
-      "Have limited liquidity and often high up-front fees, and their share values are not set by daily market trading"
+      "Have limited liquidity, often high up-front fees, and values not set by daily trading"
     ],
     answer: 3,
     explanation: "Non-traded REITs are registered but not listed on an exchange, so investors may have difficulty selling, may face high sales loads and fees, and see share values that are only estimated periodically. They must meet the same income distribution requirement as listed REITs to keep their tax status, and no REIT passes losses through to investors.",
@@ -367,7 +367,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "It has no board of directors and does not actively manage its portfolio",
       "Its units cannot be redeemed and trade only on exchanges",
-      "It charges an ongoing advisory fee for active security selection",
+      "It charges an ongoing advisory fee for active security selection by a portfolio manager",
       "It may issue bonds to add leverage to its portfolio"
     ],
     answer: 0,
@@ -451,9 +451,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A client signs a letter of intent (LOI) to invest $50,000 in a fund family's Class A shares. Which statement is TRUE?",
     choices: [
       "The letter legally obligates her to invest the full $50,000",
-      "She has up to 13 months to complete the purchases; if she falls short, the sales charge is adjusted to the rate for the amount actually invested",
+      "She has up to 13 months; if she falls short, the sales charge is adjusted to the amount invested",
       "She has up to 24 months to complete the purchases",
-      "Once she signs the letter, rights of accumulation are no longer available to her"
+      "Once she signs the letter, rights of accumulation are no longer available to her for this fund family"
     ],
     answer: 1,
     explanation: "An LOI lets an investor get a breakpoint's reduced sales charge immediately if she completes the stated amount within 13 months. It is not binding: if she invests less, the fund collects the higher sales charge that applies to the actual amount, usually from shares held in escrow. Signing an LOI does not take away rights of accumulation.",
@@ -570,9 +570,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "How is a mutual fund's 12b-1 fee charged to shareholders?",
     choices: [
       "As a one-time charge when shares are purchased",
-      "As an annual percentage of the fund's average net assets, deducted from fund assets",
+      "As an annual percentage of average net assets, deducted from fund assets",
       "Only when shares are redeemed",
-      "As a separate bill sent to each shareholder every quarter"
+      "As a separate bill sent to each shareholder every quarter by the fund's distributor"
     ],
     answer: 1,
     explanation: "A 12b-1 fee is an ongoing, asset-based fee taken from fund assets and included in the expense ratio, so shareholders pay it indirectly every year they own the fund. One-time charges at purchase or redemption are front-end loads and CDSCs, which are separate from 12b-1 fees.",
@@ -638,8 +638,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "For an index ETF, 'tracking error' refers to:",
     choices: [
       "The difference between the ETF's bid and ask prices",
-      "The difference between the ETF's return and the return of the index it is designed to track",
-      "The difference between the ETF's market price and its NAV",
+      "The difference between the ETF's return and its benchmark index's return",
+      "The difference between the ETF's market price and its net asset value (NAV) at the close",
       "The commissions an investor pays to trade the ETF"
     ],
     answer: 1,
@@ -655,7 +655,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which of the following can an investor do with ETF shares but NOT with traditional open-end mutual fund shares?",
     choices: [
       "Reinvest distributions in additional shares",
-      "Buy into a diversified portfolio with a single purchase",
+      "Buy into a diversified portfolio of securities with a single purchase",
       "Sell them short and place limit orders during the trading day",
       "Hold them in an individual retirement account"
     ],
@@ -688,8 +688,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "An ETF's market price rises noticeably above the value of its underlying holdings. The creation/redemption process tends to narrow this premium because authorized participants can:",
     choices: [
-      "Redeem ETF shares for the underlying securities and sell the securities",
-      "Buy the underlying securities, exchange them for new ETF shares, and sell those shares in the market",
+      "Redeem ETF shares for the underlying securities and then sell those securities in the market",
+      "Buy the underlying securities, exchange them for new ETF shares, and sell those shares",
       "Require the ETF sponsor to halt trading until the premium disappears",
       "Report the premium to the SEC, which adjusts the price"
     ],
@@ -757,8 +757,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A client bought an inverse (-1x) ETF that resets daily and held it for a year. The index swung up and down sharply but ended the year exactly where it started. Ignoring fees, the ETF's return for the year was most likely:",
     choices: [
       "Zero, because the index was unchanged",
-      "Negative, because daily compounding in a volatile market erodes the fund's value",
-      "Positive, because inverse funds gain from volatility",
+      "Negative, because daily compounding in a volatile market erodes value",
+      "Positive, because inverse funds gain from volatility in either direction",
       "Exactly equal to the index's largest daily decline"
     ],
     answer: 1,
@@ -810,7 +810,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Receives a premium and must buy the underlying if assigned",
       "Is obligated to sell the underlying at the strike price",
       "Pays a premium for the right, but not the obligation, to buy the underlying at the strike price",
-      "Pays a premium for the right to sell the underlying at the strike price"
+      "Pays a premium for the right, but not the obligation, to sell the underlying at the strike price"
     ],
     answer: 2,
     explanation: "Option buyers pay the premium and receive a right they may choose not to use; a call is the right to buy. Receiving a premium and taking on an obligation describes a writer. The right to sell at the strike is a put.",
@@ -877,7 +877,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Its entire premium consists of time value",
       "It has positive intrinsic value",
-      "It cannot be sold before expiration",
+      "It cannot be sold or closed out before expiration",
       "Its premium must be zero"
     ],
     answer: 0,
@@ -1011,8 +1011,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Which statement about margin in futures trading is TRUE?",
     choices: [
-      "It is a good-faith deposit (performance bond), and accounts are marked to market daily, which can lead to margin calls",
-      "It is a loan from the broker to pay part of the purchase price, with interest charged",
+      "It is a good-faith deposit, and accounts are marked to market daily, which can trigger margin calls",
+      "It is a loan from the broker to pay part of the purchase price, with interest charged on the debit balance",
       "It is required only of the party selling the contract",
       "Gains and losses are settled only when the contract expires"
     ],
@@ -1232,8 +1232,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A whole life policyowner borrows against the policy's cash value and dies with the loan still outstanding. What is the result?",
     choices: [
-      "The beneficiary must repay the loan before receiving any death benefit",
-      "The death benefit paid to the beneficiary is reduced by the outstanding loan balance plus accrued interest",
+      "The beneficiary must repay the loan in full before receiving any of the death benefit",
+      "The death benefit is reduced by the outstanding loan balance plus accrued interest",
       "The loan is forgiven, and the full death benefit is paid",
       "The policy is void because the loan was not repaid"
     ],
@@ -1284,9 +1284,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An investor has suspended (unused) passive losses from a limited partnership. These losses generally become fully deductible against other income when she:",
     choices: [
       "Reaches age 59½",
-      "Receives a cash distribution from the partnership",
+      "Receives a cash distribution from the partnership during the year",
       "Reinvests in another limited partnership",
-      "Disposes of her entire interest in the partnership in a fully taxable transaction"
+      "Disposes of her entire interest in a fully taxable transaction"
     ],
     answer: 3,
     explanation: "When a taxpayer disposes of her entire interest in a passive activity in a fully taxable transaction, suspended losses from that activity are released and may be deducted against other income. Age, cash distributions, or buying another partnership do not free them up.",
@@ -1319,7 +1319,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Making day-to-day management decisions for the partnership",
       "Inspecting the partnership's books and records",
-      "Voting on a proposal to sell the partnership's property",
+      "Voting on a proposal to sell substantially all of the partnership's property",
       "Suing the general partner for breach of fiduciary duty"
     ],
     answer: 0,
@@ -1421,7 +1421,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "It typically produces steady rental income",
       "It generally produces no current income, so returns depend on appreciation",
-      "It is highly liquid compared with publicly traded REITs",
+      "It is highly liquid compared with publicly traded REITs and real estate funds",
       "It provides large depreciation deductions"
     ],
     answer: 1,
@@ -1436,9 +1436,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Which is a common way for a private equity or venture capital fund to realize gains on a portfolio company?",
     choices: [
-      "Redeeming its shares with the company daily at net asset value",
+      "Redeeming its shares with the company daily at net asset value, like a mutual fund",
       "Collecting fixed coupon payments until maturity",
-      "Taking the company public through an IPO or selling it to another company or buyer",
+      "Taking the company public through an IPO or selling it to another buyer",
       "Converting its stake into money market fund shares"
     ],
     answer: 2,
