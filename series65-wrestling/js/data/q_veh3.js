@@ -805,16 +805,16 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Fixed Income",
     concept: "convertible-parity",
     difficulty: 2,
-    stem: "A $1,000 par convertible bond has a conversion price of $25. The common stock is trading at $27. What is the bond's conversion (parity) value?",
+    stem: "A $1,000 par convertible bond has a conversion price of $25 and is trading at $1,150. The common stock is trading at $27. What is the bond's conversion premium in dollars?",
     choices: [
-      "$1,080",
-      "$1,000",
-      "$926",
-      "$1,027"
+      "$150",
+      "$80",
+      "$70",
+      "$1,080"
     ],
-    answer: 0,
-    explanation: "The conversion ratio is $1,000 / $25 = 40 shares per bond. Conversion value = 40 x $27 = $1,080, so the bond should trade at no less than about $1,080. $926 comes from dividing $25 by $27 instead of multiplying shares by the stock price.",
-    ref: "convertible bond parity"
+    answer: 2,
+    explanation: "The conversion ratio is $1,000 / $25 = 40 shares, so the conversion (parity) value is 40 x $27 = $1,080. The premium is what the market pays above that value: $1,150 - $1,080 = $70 (about 6.5% of conversion value). $150 compares the price to par rather than to conversion value, $80 is conversion value minus par, and $1,080 is the conversion value itself.",
+    ref: "convertible bonds — conversion premium"
   },
   {
     id: "VEH-129",
@@ -822,16 +822,16 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Fixed Income",
     concept: "convertible-parity",
     difficulty: 3,
-    stem: "A $1,000 par convertible bond with a conversion price of $40 is trading at 96. At what price must the common stock trade to be at parity with the bond?",
+    stem: "The common stock underlying a convertible bond has risen far above the bond's conversion price. Which statement best describes how the convertible bond is now likely to trade?",
     choices: [
-      "$38.40",
-      "$40.00",
-      "$41.67",
-      "$24.00"
+      "Near par, because a bond's price is set mainly by its coupon and prevailing interest rates",
+      "Well below its conversion value, because holders expect the issuer to call the bond",
+      "Mainly in response to changes in interest rates rather than the stock price",
+      "At or slightly above its conversion value, rising and falling closely with the stock"
     ],
-    answer: 0,
-    explanation: "The conversion ratio is $1,000 / $40 = 25 shares. The bond's market price is 96% of par, or $960, so parity for the stock is $960 / 25 = $38.40. The $40 conversion price only equals parity when the bond trades at exactly par.",
-    ref: "convertible bond parity"
+    answer: 3,
+    explanation: "When the stock is well above the conversion price, the bond's value comes chiefly from the shares it can be converted into, so it trades at or near parity and moves almost in step with the stock. It cannot stay much below conversion value, because arbitrageurs would buy the bond and convert. Trading on coupon and interest rates, like a straight bond near its investment value, describes a convertible whose stock is far below the conversion price.",
+    ref: "convertible bonds — price behavior"
   },
   {
     id: "VEH-130",
@@ -1230,16 +1230,16 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Fixed Income",
     concept: "fixed-income-risks",
     difficulty: 2,
-    stem: "Reinvestment risk would be the GREATEST concern for which investor?",
+    stem: "A retiree keeps her savings in 3-month Treasury bills, rolling the proceeds into new bills each time they mature, because she does not want her principal to fluctuate. To which risk is she MOST exposed?",
     choices: [
-      "An investor holding zero-coupon Treasury bonds to maturity",
-      "An investor holding short-term Treasury bills while interest rates are rising",
-      "An investor holding high-coupon callable bonds while interest rates are falling",
-      "An investor holding a non-callable zero-coupon municipal bond to maturity"
+      "Interest-rate (price) risk",
+      "Reinvestment risk",
+      "Default risk",
+      "Liquidity risk"
     ],
-    answer: 2,
-    explanation: "Reinvestment risk is the risk that cash flows must be reinvested at lower rates. A high-coupon callable bond in a falling-rate market throws off large coupons and is likely to be called, so both the coupons and the principal must be reinvested at lower yields. Zero-coupon bonds held to maturity have no coupons to reinvest, and rising rates help, not hurt, an investor rolling over T-bills.",
-    ref: "bond risks — reinvestment risk"
+    answer: 1,
+    explanation: "Short maturities minimize price risk, but they force the investor to reinvest frequently, so if rates fall her income drops at each rollover; that is reinvestment risk. Price and reinvestment risk pull in opposite directions: a long bond locks in a rate but fluctuates in price, while T-bills barely fluctuate but lock in nothing. Treasury bills carry essentially no default risk and are highly liquid.",
+    ref: "bond risks — reinvestment risk vs. interest-rate risk"
   },
   {
     id: "VEH-154",
@@ -1400,16 +1400,16 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Fixed Income",
     concept: "liquidation-priority",
     difficulty: 1,
-    stem: "If a corporation is liquidated, which of the following investors would be paid FIRST?",
+    stem: "In a corporate liquidation, preferred stockholders are paid:",
     choices: [
-      "Debenture holders",
-      "Preferred stockholders",
-      "Secured bondholders",
-      "Common stockholders"
+      "Before debenture holders, because preferred stock pays a fixed dividend",
+      "After all creditors, including subordinated debenture holders, but before common stockholders",
+      "At the same time as secured bondholders",
+      "After common stockholders, because preferred stockholders usually cannot vote"
     ],
-    answer: 2,
-    explanation: "Secured creditors have first claim on the assets pledged to them, so secured bondholders are paid ahead of everyone listed. Unsecured debenture holders come next, then preferred stockholders, and common stockholders are last as residual owners.",
-    ref: "liquidation priority"
+    answer: 1,
+    explanation: "Preferred stock is equity, so preferred holders are paid only after every class of creditor, from secured bondholders through subordinated debenture holders, has been satisfied. Their preference is over common stockholders, who are last. A fixed dividend does not make preferred stock debt, and lacking a vote does not lower its rank.",
+    ref: "liquidation priority — preferred stock"
   },
   {
     id: "VEH-164",

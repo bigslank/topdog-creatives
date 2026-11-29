@@ -9,8 +9,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A CPA prepares clients' tax returns. As part of that work, and without any separate charge, she sometimes points out that municipal bond interest is generally exempt from federal income tax. Under the Uniform Securities Act, the CPA is:",
     choices: [
       "An investment adviser, because any securities advice given in the course of a paid business meets the definition",
-      "Excluded from the definition of investment adviser, because the advice is solely incidental to her accounting practice",
-      "An investment adviser representative of her accounting firm",
+      "Excluded, because the advice is solely incidental to her accounting practice",
+      "An investment adviser representative of her accounting firm, because she advises its clients",
       "Required to register as an agent because she discusses specific types of securities"
     ],
     answer: 1,
@@ -25,10 +25,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An attorney begins advertising herself as a \"financial planner\" and charges clients a separate fee for retirement plans that include specific mutual fund recommendations. Under the Uniform Securities Act, she is:",
     choices: [
-      "Excluded from the definition because lawyers are always excluded",
-      "Excluded as long as she remains licensed to practice law in the state",
-      "An investment adviser who must register unless an exemption applies, because her advice is no longer solely incidental to her law practice",
-      "Required to register only as a broker-dealer"
+      "Excluded from the definition, because attorneys are always excluded from the investment adviser definition",
+      "Excluded as long as she remains licensed and in good standing to practice law in the state",
+      "An investment adviser, because her advice is no longer solely incidental to her law practice",
+      "Required to register only as a broker-dealer, because she recommends specific mutual funds"
     ],
     answer: 2,
     explanation: "The LATE exclusion applies only when advice is solely incidental to the professional practice. Holding herself out as a financial planner and charging a separate fee for securities recommendations makes her an investment adviser. Being a licensed lawyer does not by itself exclude her, and she is not effecting securities transactions, so she is not a broker-dealer.",
@@ -42,8 +42,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Which of the following publications is most likely to qualify for the publisher exclusion from the definition of investment adviser?",
     choices: [
-      "A weekly newspaper of general, regular, paid circulation whose investment column offers impersonal commentary on market sectors",
-      "A newsletter sent only when its author believes a particular stock is about to move sharply",
+      "A weekly newspaper of general, regular, paid circulation with an impersonal investment column",
+      "A newsletter that is sent only when its author believes a particular stock is about to move sharply",
       "A subscription service whose staff review each subscriber's holdings and recommend specific trades",
       "A free \"newsletter\" distributed by a company to promote purchases of its own stock"
     ],
@@ -76,10 +76,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A finance professor is paid a salary by her university to teach investment courses. On weekends she also reviews friends' portfolios and recommends specific stocks to buy, charging $200 per session. Under the Uniform Securities Act, which statement is correct?",
     choices: [
-      "She is excluded from the definition because she is a teacher",
-      "She is excluded because her fees are small and paid by friends",
-      "She is an investment adviser representative of the university",
-      "Her weekend advisory business makes her an investment adviser, even though her classroom teaching alone would be excluded"
+      "She is excluded from the definition because all of her investment advice comes from her expertise as a teacher",
+      "She is excluded because her fees are small and her clients are personal friends, not the public",
+      "She is an investment adviser representative of the university, which must register as the adviser",
+      "Her weekend business makes her an investment adviser, though her teaching alone would be excluded"
     ],
     answer: 3,
     explanation: "The teacher exclusion covers advice that is solely incidental to teaching. Separately charging individuals for specific stock recommendations is an advisory business that meets all three elements: advice about securities, in the business, for compensation. The size of the fee and the clients being friends do not matter, and the university is not an advisory firm she represents.",
@@ -164,7 +164,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "An investment adviser, because he is paid for investment advice",
       "An investment adviser, because he holds himself out to the public",
       "Not an investment adviser, because his advice does not concern securities",
-      "Required to register as an agent"
+      "Required to register as an agent, because he helps clients purchase investments"
     ],
     answer: 2,
     explanation: "The investment adviser definition requires advice about securities. Real estate held directly and physical precious metals are not securities, so paid advice limited to those assets does not make him an investment adviser under the Act. He does not represent a broker-dealer or issuer in securities transactions, so he is not an agent either.",
@@ -178,10 +178,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Which of the following employees of a state-registered investment adviser is NOT an investment adviser representative?",
     choices: [
-      "A portfolio manager who manages client accounts",
+      "A portfolio manager who manages client accounts on a discretionary basis",
       "An employee who solicits new advisory clients for the firm",
       "An employee who decides which securities recommendations the firm will make",
-      "A receptionist who schedules client meetings and answers phones but gives no advice"
+      "A receptionist who schedules client meetings but gives no advice"
     ],
     answer: 3,
     explanation: "Clerical and administrative employees who do not advise, manage accounts, determine recommendations, solicit advisory business or supervise those who do are not investment adviser representatives. Managing portfolios, soliciting for the firm's advisory services, and determining recommendations are all IAR functions that require registration.",
@@ -263,10 +263,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Under the Uniform Securities Act, a broker-dealer is best described as:",
     choices: [
-      "An individual who represents a firm in effecting securities transactions",
-      "A person engaged in the business of effecting securities transactions for the accounts of others or for its own account",
-      "Any bank that executes trades for its trust customers",
-      "An issuer that sells its own securities to the public"
+      "An individual who represents a firm in effecting or attempting to effect securities transactions",
+      "A person in the business of effecting securities trades for others or for its own account",
+      "Any bank that executes securities trades for its trust customers and other depositors",
+      "An issuer that sells its own securities to the public through its officers and employees"
     ],
     answer: 1,
     explanation: "A broker-dealer is a person engaged in the business of effecting securities transactions for others (broker) or for its own account (dealer). An individual representing such a firm is an agent. Banks, savings institutions and trust companies are excluded from the broker-dealer definition, and issuers are excluded as well.",
@@ -280,10 +280,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A broker-dealer registered in State X has no place of business in State Y. One of its long-time State X customers spends the winter in State Y and calls her agent to place trades. Under the Uniform Securities Act, which statement is correct?",
     choices: [
-      "The broker-dealer need not register in State Y solely to handle trades for this existing customer while she is temporarily there",
-      "The broker-dealer must register in State Y before accepting any order from her",
-      "The broker-dealer must make a notice filing in State Y",
-      "The agent must refer her to a broker-dealer registered in State Y"
+      "It need not register in State Y just to serve this existing customer while she is there temporarily",
+      "It must register in State Y before it may accept any order from her while she is physically located there",
+      "It must make a notice filing in State Y and pay a fee before accepting her orders",
+      "The agent must refer her to a broker-dealer registered in State Y for the winter months"
     ],
     answer: 0,
     explanation: "The Act provides relief, often called the snowbird provision, for a broker-dealer with no place of business in a state that is dealing with an existing customer who is only temporarily present there. It does not have to register in that state just to keep serving that customer. Notice filing is a concept for federal covered advisers and federal covered securities, not broker-dealers.",
@@ -314,9 +314,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Under the Uniform Securities Act, which statement about broker-dealers and agents is correct?",
     choices: [
-      "Both broker-dealers and agents must be corporations or partnerships",
+      "Both broker-dealers and agents must be organized as corporations or partnerships",
       "An agent may be a corporation if it represents an issuer",
-      "An agent must be an individual, while a broker-dealer may be an individual or a firm",
+      "An agent must be an individual; a broker-dealer may be an individual or a firm",
       "A broker-dealer must be an individual"
     ],
     answer: 2,
@@ -331,10 +331,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "The chief financial officer of a broker-dealer handles only the firm's internal finances. She never solicits customers or effects or attempts to effect securities transactions. Under the Uniform Securities Act, is she an agent?",
     choices: [
-      "No, because a partner, officer or director of a broker-dealer is an agent only if she otherwise meets the agent definition",
-      "Yes, because every officer of a broker-dealer is automatically an agent",
-      "Yes, because she is a control person of the firm",
-      "No, because only individuals who represent issuers can be agents"
+      "No; a broker-dealer's officer is an agent only if she otherwise meets the agent definition",
+      "Yes, because every officer, partner and director of a broker-dealer is automatically an agent",
+      "Yes, because as a senior officer she is a control person of the broker-dealer firm",
+      "No, because only individuals who represent issuers, not broker-dealers, can be agents"
     ],
     answer: 0,
     explanation: "Under the Act, partners, officers and directors of a broker-dealer (or persons in similar positions) are agents only if they otherwise come within the definition, that is, if they effect or attempt to effect securities transactions. Control status alone does not make someone an agent, and individuals representing broker-dealers are the most common type of agent.",
@@ -348,8 +348,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "A sales assistant at a broker-dealer processes paperwork and answers the phones. She does not solicit customers or accept orders. Under the Uniform Securities Act, she is:",
     choices: [
-      "An agent who must register because she works for a broker-dealer",
-      "Not an agent, because clerical and administrative employees who do not effect transactions are not agents",
+      "An agent who must register, because every employee of a broker-dealer must register",
+      "Not an agent, because clerical staff who do not effect transactions are not agents",
       "An investment adviser representative",
       "An agent only if she is paid a salary rather than an hourly wage"
     ],
@@ -365,8 +365,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An employee of a city's finance department sells the city's general obligation bonds directly to investors. Under the Uniform Securities Act, the employee is:",
     choices: [
-      "Not an agent, because she represents an issuer in selling securities that are exempt municipal securities",
-      "An agent who must register because she sells securities to the public",
+      "Not an agent, because she represents an issuer selling exempt municipal securities",
+      "An agent who must register, because she sells securities directly to members of the public",
       "A broker-dealer because she deals in bonds",
       "An investment adviser because she describes the bonds to investors"
     ],
@@ -382,10 +382,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "An employee of a manufacturing company helps other employees buy company stock through a company stock purchase plan. She receives no commission or other compensation for soliciting the purchases. Under the Uniform Securities Act, she is:",
     choices: [
-      "An agent, because she represents an issuer selling its own stock",
-      "Not an agent, because she is representing the issuer in transactions with its existing employees without commission",
+      "An agent, because she represents an issuer in selling its own non-exempt stock to individuals",
+      "Not an agent, because she deals with the issuer's existing employees without commission",
       "An agent, because the stock is not an exempt security",
-      "A broker-dealer, because she effects transactions for others"
+      "A broker-dealer, because she effects securities transactions for the accounts of others"
     ],
     answer: 1,
     explanation: "The agent definition excludes an individual representing an issuer in transactions with the issuer's existing employees, partners or directors, provided no commission or other remuneration is paid for soliciting anyone in the state. The exclusion turns on the transaction and the lack of commission, so it applies even though the stock itself is not exempt.",
@@ -419,7 +419,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "A corporation",
       "A deceased individual",
       "A partnership",
-      "A state government"
+      "A political subdivision of a state"
     ],
     answer: 1,
     explanation: "'Person' under the Act includes individuals, corporations, partnerships, associations, certain trusts, unincorporated organizations and governments or their political subdivisions. A deceased individual is not a person, nor (as generally tested) are minors or individuals declared legally incompetent.",
@@ -470,7 +470,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "An issuer transaction, because the shares were originally issued by a corporation",
       "A primary offering",
       "An exempt transaction because the shares were previously sold to the public",
-      "A nonissuer transaction, because the proceeds do not go directly or indirectly to the issuer"
+      "A nonissuer transaction, because the issuer receives none of the proceeds"
     ],
     answer: 3,
     explanation: "A nonissuer transaction is one not directly or indirectly for the benefit of the issuer, which describes ordinary secondary-market trading between investors. A primary offering is an issuer transaction in which the issuer receives the proceeds. Being a secondary-market trade does not by itself make a transaction exempt.",
@@ -503,8 +503,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "A gift, and therefore not part of any sale",
       "Not a security because it was given without charge",
-      "Considered sold only when the warrant is later exercised",
-      "Considered offered and sold for value as part of the bond purchase"
+      "Considered sold only later, when the purchaser exercises the warrant",
+      "Considered offered and sold for value along with the bonds"
     ],
     answer: 3,
     explanation: "Under the Act, a security given or delivered with, or as a bonus on account of, a purchase of securities is considered to be part of the subject of the purchase and to have been offered and sold for value. Warrants are securities, and the 'free' warrant is sold together with the bonds at the time of purchase.",
@@ -518,8 +518,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Under the Uniform Securities Act, which of the following is NOT a sale or offer?",
     choices: [
-      "A contract to dispose of a security for value",
-      "A gift of assessable stock",
+      "A contract to dispose of a security for value at a later date",
+      "A gift of assessable stock to a family member",
       "A bona fide pledge of securities as collateral for a loan",
       "An attempt to dispose of a security for value"
     ],
@@ -533,12 +533,12 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Definitions",
     concept: "security-vs-nonsecurity",
     difficulty: 1,
-    stem: "Which of the following IS a security under the Uniform Securities Act?",
+    stem: "A client asks her investment adviser representative which of her holdings are securities covered by the Uniform Securities Act. Which of the following IS a security?",
     choices: [
-      "A rare coin bought for a personal collection",
-      "A term life insurance policy",
-      "An interest in a limited partnership",
-      "A house purchased as the buyer's primary residence"
+      "Her collection of rare gold coins bought as a hobby",
+      "Her 20-year term life insurance policy",
+      "Her units in a real estate limited partnership",
+      "The house she lives in with her family"
     ],
     answer: 2,
     explanation: "Interests in limited partnerships are securities: investors put up money and rely on the general partner to manage the business. Collectibles, term (and other fixed) insurance policies and real estate bought for personal use are not securities.",
@@ -567,12 +567,12 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Definitions",
     concept: "security-vs-nonsecurity",
     difficulty: 2,
-    stem: "Which of the following is NOT a security under the Uniform Securities Act?",
+    stem: "An agent reviews a customer's holdings. Which of the following falls outside the definition of a security under the Uniform Securities Act?",
     choices: [
-      "A put option on a common stock",
-      "A preorganization subscription to buy shares of a company being formed",
-      "A U.S. Treasury bond",
-      "A commodity futures contract on wheat"
+      "A listed put option she bought to hedge her common stock",
+      "A subscription to buy shares of a company being organized",
+      "A U.S. Treasury bond held in her brokerage account at the firm",
+      "A wheat futures contract bought through a commodities account"
     ],
     answer: 3,
     explanation: "Commodity futures contracts are not securities and are regulated under commodities law instead. Puts and calls on securities, preorganization certificates or subscriptions, and government bonds are all securities. Treasury bonds are exempt from registration, but they are still securities.",
@@ -586,9 +586,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Under the Uniform Securities Act, which statement about U.S. Treasury bills is correct?",
     choices: [
-      "They are not securities, because they are backed by the federal government",
+      "They are not securities, because they are backed by the full faith and credit of the U.S.",
       "They are securities that must be registered by notification",
-      "They are securities that are exempt from registration, but the Act's antifraud provisions still apply to them",
+      "They are exempt securities, but the antifraud provisions still apply",
       "They are exempt from both registration and the antifraud provisions"
     ],
     answer: 2,
@@ -603,7 +603,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Which of the following insurance products is a security?",
     choices: [
-      "A whole life insurance policy",
+      "A whole life policy with guaranteed cash value",
       "A term life insurance policy",
       "A variable life insurance policy",
       "A fixed annuity"
@@ -671,8 +671,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "An investment adviser has $40 million of regulatory assets under management. Its principal office is in a state that registers and examines investment advisers, and no exception allowing SEC registration applies. Where must it register?",
     choices: [
-      "With the SEC only",
-      "With the state securities Administrator(s), not the SEC",
+      "With the SEC only, as a federal covered adviser",
+      "With the state Administrator(s), not the SEC",
       "With either the SEC or the state, at its choice",
       "Nowhere, because it is under $100 million"
     ],
@@ -705,10 +705,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "An SEC-registered investment adviser reports $85 million of regulatory assets under management on its annual updating amendment, and no exception permits it to stay with the SEC. Which statement is correct?",
     choices: [
-      "It must file Form ADV-W to withdraw from SEC registration within 180 days after its fiscal year-end and register with the appropriate state(s)",
-      "It may remain registered with the SEC as long as its assets exceed $25 million",
-      "It must withdraw from SEC registration within 30 days after filing the amendment",
-      "It may remain registered with the SEC because it was eligible when it registered"
+      "It must file Form ADV-W within 180 days after fiscal year-end and register with the state(s)",
+      "It may remain registered with the SEC as long as its assets stay above $25 million",
+      "It must withdraw from SEC registration within 30 days after filing the annual amendment",
+      "It may remain SEC-registered because it was eligible for SEC registration when it first registered"
     ],
     answer: 0,
     explanation: "An SEC-registered adviser whose annual updating amendment shows RAUM below $90 million (and no other basis for SEC registration) is no longer eligible. It must withdraw by filing Form ADV-W within 180 days after its fiscal year-end, registering with the states as needed. The $25 million figure separates small from mid-sized advisers, and past eligibility does not carry forward.",
@@ -722,9 +722,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "A state-registered investment adviser reports $112 million of regulatory assets under management on its annual updating amendment. Which statement is correct?",
     choices: [
-      "It must register with the SEC before it may accept any new clients",
-      "It must apply for SEC registration within 90 days after filing that annual updating amendment",
-      "It must register with the SEC within 180 days after its fiscal year-end",
+      "It must register with the SEC before it may accept any new advisory clients",
+      "It must apply for SEC registration within 90 days after filing that amendment",
+      "It must register with the SEC within 180 days after the end of its fiscal year",
       "It may stay state-registered indefinitely because it is under $150 million"
     ],
     answer: 1,
@@ -739,10 +739,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "In calculating regulatory assets under management for purposes of SEC versus state registration, an adviser includes:",
     choices: [
-      "The assets covered by one-time financial plans it prepared for clients",
+      "The assets covered by one-time financial plans it has prepared for clients during the past year",
       "The value of clients' homes and personal property",
-      "Securities portfolios for which it provides continuous and regular supervisory or management services",
-      "The assets of subscribers who receive only its newsletter"
+      "Securities portfolios receiving continuous and regular supervisory or management services",
+      "The assets of subscribers who receive only its published investment newsletter"
     ],
     answer: 2,
     explanation: "Regulatory AUM counts securities portfolios that receive continuous and regular supervisory or management services. One-time plans, non-securities assets such as homes, and newsletter subscribers' assets involve no ongoing management, so they are excluded.",
@@ -757,7 +757,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Advisers with $100 million to $110 million of regulatory assets under management may choose SEC or state registration. What is the main purpose of this range?",
     choices: [
       "To give smaller advisers lower registration fees",
-      "To keep advisers whose assets hover near the threshold from having to switch back and forth between state and SEC registration as markets move",
+      "To avoid frequent switching between state and SEC registration as markets move",
       "To allow advisers to be fully registered with both the SEC and the states permanently",
       "To exempt advisers in that range from registration entirely"
     ],
@@ -807,10 +807,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "Each of the following investment advisers is permitted or required to register with the SEC even though it has less than $100 million of regulatory assets under management EXCEPT:",
     choices: [
-      "An adviser with $20 million whose clients are all individuals in its home state, which registers and examines advisers",
+      "A $20 million adviser whose clients are all individuals in its home state, which registers advisers",
       "An adviser to an investment company registered under the Investment Company Act of 1940",
       "An adviser that would otherwise be required to register in 15 or more states",
-      "A newly formed adviser that reasonably expects to be eligible for SEC registration within 120 days"
+      "A newly formed adviser that reasonably expects to become eligible for SEC registration within 120 days"
     ],
     answer: 0,
     explanation: "A small adviser serving local individuals in a state that registers advisers must register with that state. Advisers to registered investment companies must register with the SEC regardless of AUM. Multistate advisers (15 or more states) and newly formed advisers expecting eligibility within 120 days may register with the SEC.",
@@ -825,7 +825,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A federal covered investment adviser opens an office in State M. Under NSMIA, which of the following may State M NOT do?",
     choices: [
       "Require a notice filing of documents the adviser filed with the SEC",
-      "Require the adviser to keep books and records beyond those the SEC requires",
+      "Require books and records beyond what the SEC requires",
       "Collect a filing fee",
       "Investigate and bring an enforcement action for fraud"
     ],
@@ -842,12 +842,12 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which federal law divided investment adviser regulation between the SEC and the states, creating the category of federal covered adviser and replacing state registration of those advisers with notice filing?",
     choices: [
       "The Securities Act of 1933",
-      "The Investment Company Act of 1940",
+      "The Investment Advisers Act of 1940, as originally enacted",
       "The Securities Exchange Act of 1934",
       "The National Securities Markets Improvement Act of 1996"
     ],
     answer: 3,
-    explanation: "NSMIA (1996) allocated adviser regulation: larger advisers and advisers to registered investment companies register with the SEC as federal covered advisers, while the states may require only notice filings from them. The 1933 Act governs new issues of securities, the 1934 Act created the SEC and regulates trading and broker-dealers, and the 1940 Investment Company Act regulates funds.",
+    explanation: "NSMIA (1996) allocated adviser regulation: larger advisers and advisers to registered investment companies register with the SEC as federal covered advisers, while the states may require only notice filings from them. The 1933 Act governs new issues of securities, the 1934 Act created the SEC and regulates trading and broker-dealers, and the Investment Advisers Act as originally enacted in 1940 did not divide adviser regulation between the SEC and the states.",
     ref: "National Securities Markets Improvement Act of 1996"
   },
   {
@@ -875,10 +875,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A federal covered adviser generally satisfies a state's notice filing requirement by:",
     choices: [
-      "Filing its Form ADV with the state through the IARD system and paying the state's fee",
-      "Filing a Form U4 for the firm",
-      "Filing Form BD with the state",
-      "Filing a registration statement under the Securities Act of 1933"
+      "Filing its Form ADV with the state through IARD and paying the state's fee",
+      "Filing a Form U4 for the firm and for each of its principals",
+      "Filing Form BD with the state Administrator through the CRD system",
+      "Filing a registration statement for the firm under the Securities Act of 1933"
     ],
     answer: 0,
     explanation: "Notice filings by SEC-registered advisers are made through the Investment Adviser Registration Depository (IARD) by designating the states that should receive the firm's Form ADV, and paying the state fees. Form U4 registers individuals, Form BD registers broker-dealers, and a 1933 Act registration statement registers a securities offering.",
@@ -892,7 +892,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Under NSMIA, which of the following may a state Administrator still require of a broker-dealer that does business in the state?",
     choices: [
-      "Registration of the broker-dealer and its agents in the state",
+      "Registration of the broker-dealer and its agents",
       "Net capital higher than the SEC requires",
       "Books and records in addition to those the SEC requires",
       "Margin requirements that differ from federal rules"
@@ -977,10 +977,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "A state-registered investment adviser has a small office in State Q. Its only clients in State Q are two insurance companies. Under the Uniform Securities Act, the adviser:",
     choices: [
-      "Is exempt because all of its State Q clients are institutions",
-      "Is exempt because it has fewer than 6 clients in State Q",
+      "Is exempt, because every one of its State Q clients is an institution such as an insurance company",
+      "Is exempt, because it has had fewer than 6 clients of any kind in State Q in 12 months",
       "Need only make a notice filing in State Q",
-      "Must register in State Q, because the institutional-client exemption is available only to advisers with no place of business in the state"
+      "Must register in State Q, because the exemption requires no place of business in the state"
     ],
     answer: 3,
     explanation: "Both the institutional-client exemption and the de minimis exemption require that the adviser have no place of business in the state. An office in State Q rules out both, so the adviser must register there. Notice filing applies to federal covered advisers.",
@@ -995,9 +995,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An investment adviser with no place of business in State R wants to rely on the institutional-client exemption. Which of the following clients would NOT be treated as an institutional client for this purpose?",
     choices: [
       "A wealthy individual with a $5 million net worth",
-      "An investment company",
-      "A broker-dealer",
-      "Another investment adviser"
+      "A registered open-end investment company",
+      "A broker-dealer registered with the SEC",
+      "Another investment adviser registered in the state"
     ],
     answer: 0,
     explanation: "The institutional exemption covers clients such as investment companies, other investment advisers, broker-dealers, banks, trust companies, savings institutions, insurance companies and certain employee benefit plans and government entities. An individual, however wealthy, is not on that list and counts toward the 5-client de minimis limit.",
@@ -1011,10 +1011,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Under NASAA's definition, an investment adviser's \"place of business\" includes:",
     choices: [
-      "Only the adviser's principal office",
-      "An office where it regularly provides advisory services or meets clients, and any other location held out to the public as a place where it provides advisory services",
-      "Only offices where the adviser keeps its books and records",
-      "Only locations the adviser has registered as branch offices with the SEC"
+      "Only the adviser's principal office, as listed on Form ADV Part 1",
+      "Any office where it regularly meets clients, and any location it holds out as one",
+      "Only those offices where the adviser keeps its required books and records and has staff",
+      "Only locations that the adviser has registered with the SEC as branch offices for the year"
     ],
     answer: 1,
     explanation: "A place of business is any office where the adviser regularly provides advisory services, solicits, meets or otherwise communicates with clients, plus any other location it holds out to the general public as a place where it provides advisory services. It is not limited to the principal office or to locations where records are kept.",
@@ -1028,7 +1028,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "A state-registered adviser's principal office is in State A. Its owner regularly meets clients at her vacation home in State B, and the firm's website lists the vacation home as a location where she is available to meet clients. Which statement is correct?",
     choices: [
-      "The vacation home is a place of business in State B, so the adviser cannot rely on the de minimis exemption there",
+      "It is a place of business in State B, so de minimis is unavailable there",
       "The vacation home is not a place of business because it is a residence",
       "Only the principal office counts as a place of business",
       "The vacation home is a place of business only if staff are employed there"
@@ -1048,7 +1048,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "An adviser with a place of business in a state may skip registering there if its clients are all individuals",
       "Having a place of business in a state makes the adviser a federal covered adviser",
       "A place of business affects only where records must be stored",
-      "An adviser with a place of business in a state cannot use the de minimis or institutional-client exemptions there, however few clients it has"
+      "An adviser with a place of business there cannot use the de minimis or institutional exemptions"
     ],
     answer: 3,
     explanation: "The de minimis (no more than 5 non-institutional clients) and institutional-client exemptions apply only to advisers with no place of business in the state. Once it has a place of business there, the adviser must register in that state regardless of client count. A place of business has nothing to do with federal covered status, which depends on SEC registration.",
@@ -1062,10 +1062,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "When an investment adviser files a consent to service of process with its registration application, it:",
     choices: [
-      "Consents to unannounced examinations of its records",
-      "Appoints the Administrator as its agent to receive service of process in noncriminal lawsuits and proceedings arising under the Act",
-      "Waives its right to a hearing before any order is entered",
-      "Agrees to resolve all client disputes through arbitration"
+      "Consents to unannounced examinations of its books and records by the Administrator",
+      "Appoints the Administrator to receive service of process in noncriminal suits",
+      "Waives its right to notice and a hearing before the Administrator enters any order",
+      "Agrees to resolve all client disputes through binding arbitration in the state"
     ],
     answer: 1,
     explanation: "The consent to service of process appoints the Administrator to receive legal papers on the registrant's behalf in noncriminal suits or proceedings, so residents can sue an out-of-state firm without having to locate it. It has nothing to do with examinations, hearing rights or arbitration.",
@@ -1096,10 +1096,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "As generally tested on the Series 65, if no denial order is in effect and no proceeding is pending, an application to register as an agent or investment adviser becomes effective:",
     choices: [
-      "At noon on the 30th day after the application is filed, unless the Administrator sets an earlier date",
-      "Immediately upon filing",
-      "On the 10th business day after filing",
-      "Only when the Administrator signs a registration certificate"
+      "At noon on the 30th day after filing, unless the Administrator sets an earlier date",
+      "Immediately upon filing, provided the filing fee has been paid",
+      "On the 10th business day after filing, if no deficiency letter is sent",
+      "Only when the Administrator signs and mails a registration certificate to the applicant"
     ],
     answer: 0,
     explanation: "Under the Uniform Securities Act as commonly tested, a registration becomes effective at noon on the 30th day after a complete application is filed, unless a denial order is in effect or a proceeding is pending. The Administrator may set an earlier effective date. It is not immediate, and no signed certificate is required.",
@@ -1113,9 +1113,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Which of the following is NOT generally part of an investment adviser's initial registration with a state under the Uniform Securities Act?",
     choices: [
-      "Filing a consent to service of process",
-      "Paying a filing fee",
-      "Getting the Administrator to approve a list of securities the firm intends to recommend",
+      "Filing a consent to service of process naming the Administrator as its agent",
+      "Paying a filing fee and posting any required bond or meeting net worth rules",
+      "Getting the Administrator to approve the securities it will recommend",
       "Filing Form ADV"
     ],
     answer: 2,
@@ -1147,10 +1147,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An agent leaves Broker-Dealer A on Monday and plans to join Broker-Dealer B, but her registration with B will not be effective for two weeks. During those two weeks, she may:",
     choices: [
-      "Continue servicing her former customers through Broker-Dealer A",
+      "Continue servicing her former customers through Broker-Dealer A until her new registration is effective",
       "Begin selling through Broker-Dealer B immediately",
       "Effect transactions for her own former customers as long as they consent in writing",
-      "Not effect securities transactions, because an agent's registration is effective only while she is associated with a registered broker-dealer or issuer"
+      "Not effect transactions, since her registration is effective only while she is with a registered firm"
     ],
     answer: 3,
     explanation: "An agent's registration is effective only while she is associated with a registered broker-dealer or issuer. Once she leaves A, she cannot act as A's agent, and she may not act for B until her registration with B is effective. Customer consent does not substitute for registration.",
@@ -1164,8 +1164,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "An agent registered in States X and Y moves to a new broker-dealer that is registered only in State X. Her new firm registers her in State X. Which statement is correct?",
     choices: [
-      "She may continue servicing State Y customers because her prior State Y registration carries over",
-      "She may not effect non-exempt transactions with her State Y customers until both the new broker-dealer and she are registered (or exempt) in State Y",
+      "She may keep servicing State Y customers, because her prior State Y registration carries over to the new firm",
+      "She may not effect non-exempt trades for State Y customers until she and the new firm are registered there",
       "She may service State Y customers for 30 days while the new firm applies",
       "She may service State Y customers if they consent in writing to the move"
     ],
@@ -1215,10 +1215,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An SEC-registered investment adviser that offers services to retail investors must deliver a short relationship summary describing its services, fees, conflicts and standard of conduct. This document is:",
     choices: [
-      "Form ADV Part 2B",
+      "Form ADV Part 2B (brochure supplement)",
       "Form U4",
       "Form ADV-W",
-      "Form CRS (Form ADV Part 3)"
+      "Form ADV Part 3 (Form CRS)"
     ],
     answer: 3,
     explanation: "Form CRS, the client relationship summary, is Form ADV Part 3 for SEC-registered advisers with retail investors. It is a brief document separate from the Part 2A brochure. Part 2B covers individual supervised persons, Form U4 registers individuals, and Form ADV-W is used to withdraw registration.",
@@ -1232,10 +1232,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Which statement about Form ADV is accurate?",
     choices: [
-      "It is filed by both SEC-registered and state-registered advisers, electronically through the IARD system",
-      "Only SEC-registered advisers file it",
-      "Each IAR files a separate Form ADV",
-      "It is filed once at initial registration and never updated"
+      "SEC- and state-registered advisers both file it electronically via IARD",
+      "Only SEC-registered advisers file it; states use their own forms",
+      "Each IAR files a separate Form ADV in addition to the firm's filing",
+      "It is filed once at initial registration and is never updated afterward"
     ],
     answer: 0,
     explanation: "Both SEC-registered and state-registered advisers file Form ADV electronically through the IARD, and SEC registrants use it for state notice filings as well. Individuals register using Form U4, not Form ADV, and the form must be updated annually and promptly when certain information changes.",
@@ -1284,7 +1284,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An SEC-registered adviser must add a newly occurring disciplinary event to its Form ADV Part 2A brochure. Which statement is correct?",
     choices: [
       "It may wait until the next annual updating amendment to disclose the event",
-      "It must promptly amend the brochure and deliver to existing clients the amended brochure or a statement describing the event",
+      "It must promptly amend it and deliver the amended brochure or a statement of the event",
       "It need only mention the event at each client's next review meeting",
       "It must amend the brochure within 120 days, with no delivery to existing clients required"
     ],
@@ -1317,10 +1317,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Under the NASAA model brochure rule, a state-registered investment adviser must deliver its brochure to a prospective client:",
     choices: [
-      "Within 10 days after the advisory contract is signed",
-      "Only if the client asks for it in writing",
-      "Within 48 hours after the first advisory fee is billed",
-      "At least 48 hours before entering into the advisory contract, or at the time of entering into it if the client may terminate without penalty within 5 business days"
+      "At the first account review, or within 30 days after the contract is signed, whichever is earlier",
+      "Only if the client requests a copy in writing before signing the contract",
+      "Within 48 hours after the first advisory fee is billed to the client's account",
+      "At least 48 hours before signing, or at signing if the client has 5 business days to cancel"
     ],
     answer: 3,
     explanation: "NASAA's rule requires delivery at least 48 hours before the contract is signed, or at the time of signing if the client has 5 business days to terminate without penalty. Delivering it after the contract is signed, or only on request, does not satisfy the rule.",
@@ -1334,10 +1334,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "An adviser provides advice to a client through a team of eight supervised persons. How many Form ADV Part 2B brochure supplements must it deliver to that client?",
     choices: [
-      "Supplements for all eight team members",
-      "Supplements for the five supervised persons with the most significant responsibility for the day-to-day advice",
-      "One supplement, for the team leader only",
-      "None, because the Part 2A brochure names the team"
+      "Supplements for all eight team members, since each one participates in the advice",
+      "Supplements for the five with the most significant responsibility for the advice",
+      "One supplement, for the team leader only, who is responsible for the team",
+      "None, because the Part 2A brochure already identifies the team"
     ],
     answer: 1,
     explanation: "When advice is provided by a team of more than five supervised persons, supplements are needed only for the five with the most significant responsibility for the client's day-to-day advice. The Part 2A brochure does not replace the supplements, which give individual education, experience and disciplinary information.",
@@ -1385,9 +1385,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "When an agent's association with a FINRA member firm ends, the firm must file Form U5:",
     choices: [
-      "Within 30 days after the termination, and provide a copy to the individual",
+      "Within 30 days after termination, with a copy to the individual",
       "Within 10 days, with a copy sent only to the state Administrator",
-      "Within 90 days after the termination",
+      "Within 90 days after the termination, at the next quarterly filing",
       "Only if the agent was discharged for cause"
     ],
     answer: 0,
@@ -1402,10 +1402,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "After registering, an agent is charged with a felony. Which statement about his Form U4 is correct?",
     choices: [
-      "No amendment is required unless he is convicted",
+      "No amendment is required unless and until he is convicted of the felony",
       "The charge is reported only at the next annual registration renewal",
       "The charge is reported only on the firm's Form ADV",
-      "The U4 must be amended to report the charge, generally within 30 days after the firm learns of it"
+      "It must be amended to report the charge, generally within 30 days"
     ],
     answer: 3,
     explanation: "Form U4 must be kept current, and disclosure items such as felony charges, regulatory actions and certain customer complaints are reported by amendment, generally within 30 days after the firm learns of them. Waiting for a conviction or an annual renewal is not allowed. Form ADV is a firm-level adviser form, not the agent's registration record.",
@@ -1439,7 +1439,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Remains excluded from the investment adviser definition because it is a broker-dealer",
       "Needs only to have its agents register as IARs",
       "Needs only to make a notice filing as a federal covered adviser",
-      "Must also register as an investment adviser, because it now receives special compensation for advice"
+      "Must also register as an investment adviser, since it now gets special compensation"
     ],
     answer: 3,
     explanation: "Broker-dealers are excluded from the investment adviser definition only when their advice is solely incidental and they receive no special compensation for it. An asset-based wrap fee that covers advice is special compensation, so the firm must register as an investment adviser (with the SEC or the state, depending on its eligibility), and its representatives must register as IARs.",
@@ -1522,7 +1522,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Under NASAA model rules, a state-registered investment adviser that discovers its net worth has fallen below the required minimum must notify the Administrator:",
     choices: [
       "By the close of business on the next business day",
-      "Within 30 days",
+      "Within 30 days, along with an audited balance sheet",
       "At its next annual renewal",
       "Within 10 business days"
     ],
@@ -1538,10 +1538,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A federal covered adviser with custody of client assets has an office in State K. May the State K Administrator require it to meet the NASAA model minimum net worth requirement?",
     choices: [
-      "Yes, it must maintain $35,000 because it has custody",
-      "No, because NSMIA prevents states from imposing net worth, net capital or bonding requirements on federal covered advisers",
-      "Yes, but it may post a bond instead",
-      "Yes, but only for accounts of State K residents"
+      "Yes, it must maintain $35,000 of net worth because it has custody of client assets",
+      "No; NSMIA bars states from imposing such requirements on federal covered advisers",
+      "Yes, but it may post a surety bond instead of meeting the net worth minimum",
+      "Yes, but only with respect to the accounts of its State K resident clients"
     ],
     answer: 1,
     explanation: "States may require federal covered advisers to make notice filings, pay fees and comply with antifraud law, but they may not impose their own financial requirements such as minimum net worth or bonding. The NASAA net worth and bonding rules apply to state-registered advisers.",
@@ -1572,10 +1572,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "An investment adviser's partnership articles and any amendments, minute books and similar organizational records must generally be kept in its principal office:",
     choices: [
-      "For 5 years from the date of the last entry",
+      "For 5 years from the end of the year of the last entry",
       "For 2 years, then may be destroyed",
       "Only while the firm is registered",
-      "Until at least 3 years after the termination of the enterprise"
+      "Until at least 3 years after the business ends"
     ],
     answer: 3,
     explanation: "Organizational documents such as partnership articles, articles of incorporation, charters, minute books and stock certificate books are kept in the principal office until at least 3 years after the business ends. Most other required records are kept for 5 years, the first 2 in an appropriate office of the adviser.",
@@ -1589,10 +1589,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Under the investment adviser recordkeeping rules, required records may generally be kept:",
     choices: [
-      "Electronically, if the adviser can promptly produce them and protects them from loss and alteration",
-      "Only as paper originals",
-      "Only at the Administrator's office",
-      "For only one year"
+      "Electronically, if it can promptly produce them and protect them from loss",
+      "Only as signed paper originals kept in a fireproof file at the principal office",
+      "Only at the Administrator's office, where examiners can review them",
+      "For one year only, after which they may be destroyed"
     ],
     answer: 0,
     explanation: "Advisers may keep required records electronically, provided they can promptly provide legible copies when regulators ask and have safeguards against loss, alteration or unauthorized access. Records stay with the adviser, not the regulator, and most must be kept for 5 years.",

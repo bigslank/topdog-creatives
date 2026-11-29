@@ -1336,17 +1336,17 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     domain: "REC",
     topic: "Performance Measurement",
     concept: "benchmarks",
-    difficulty: 1,
-    stem: "A manager invests a client's portfolio exclusively in stocks of large companies in developed countries outside the United States. Which benchmark is most appropriate?",
+    difficulty: 2,
+    stem: "A manager who invests only in emerging-market stocks advertises that she beat a U.S. large-cap stock index by 6% last year, a year in which emerging-market stocks broadly outperformed U.S. stocks. What is the best assessment of this claim?",
     choices: [
-      "A U.S. small-cap stock index",
-      "A U.S. investment-grade bond index",
-      "An index of large-company stocks in developed markets outside the U.S.",
-      "A U.S. Treasury bill rate"
+      "The 6% excess return demonstrates the manager's skill",
+      "Any widely published stock index is an acceptable benchmark for a stock portfolio",
+      "The comparison is valid as long as the same index is used every year",
+      "The comparison is misleading, because the excess return may reflect emerging markets outperforming rather than manager skill"
     ],
-    answer: 2,
-    explanation: "A benchmark should reflect the same asset class, region, and style as the portfolio being measured, so an index of large-company stocks in developed non-U.S. markets is the right comparison. U.S. small-cap, U.S. bond, and T-bill benchmarks measure different risks and returns and would make the comparison meaningless.",
-    ref: "Benchmark selection"
+    answer: 3,
+    explanation: "A benchmark must match the portfolio's asset class and risk; measured against a mismatched index, the 'excess return' largely captures the difference between the two markets, not the manager's selection skill. The proper test is an emerging-market stock index. Using the wrong index consistently does not fix the mismatch, and an apparent 6% outperformance is not genuine alpha.",
+    ref: "Benchmark selection; misleading performance comparisons"
   },
   {
     id: "REC-170",

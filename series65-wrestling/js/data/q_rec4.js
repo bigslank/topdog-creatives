@@ -77,9 +77,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     concept: "annualized-return",
     difficulty: 1,
     stem: "Using the Rule of 72, approximately how long will it take an investment earning a 6% compound annual return to double in value?",
-    choices: ["8 years", "10 years", "18 years", "12 years"],
+    choices: ["8 years", "10 years", "16.7 years", "12 years"],
     answer: 3,
-    explanation: "The Rule of 72 estimates doubling time by dividing 72 by the annual compound rate: 72 / 6 = 12 years. 18 years would result from simple (non-compounded) interest at about 5.6%, and 8 years would require about a 9% return.",
+    explanation: "The Rule of 72 estimates doubling time by dividing 72 by the annual compound rate: 72 / 6 = 12 years. About 16.7 years is how long simple (non-compounded) interest at 6% would take (100 / 6), and 8 years would require about a 9% return.",
     ref: "Rule of 72"
   },
   {
@@ -598,7 +598,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Immunizing a bond portfolio against interest rate risk for a specific future obligation primarily involves:",
     choices: [
-      "matching the portfolio's average coupon rate to the expected inflation rate",
+      "matching the portfolio's average maturity to the investment time horizon",
       "investing only in bonds with maturities of less than one year",
       "buying only the highest-yielding bonds available at the target maturity",
       "matching the portfolio's duration to the investment time horizon"

@@ -975,12 +975,17 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     domain: "REC",
     topic: "Retirement Plans",
     concept: "required-minimum-distributions",
-    difficulty: 1,
-    stem: "Which of the following accounts does NOT require its original owner to take required minimum distributions during his lifetime?",
-    choices: ["Traditional IRA", "SEP IRA", "Roth IRA", "SIMPLE IRA"],
-    answer: 2,
-    explanation: "Roth IRAs have no lifetime RMDs for the original owner because qualified withdrawals are tax-free and the government has already collected the tax. Traditional, SEP and SIMPLE IRAs hold pre-tax money and require RMDs once the owner reaches the required beginning age.",
-    ref: "RMD rules: Roth IRAs"
+    difficulty: 2,
+    stem: "A client recently died and left her traditional IRA to her 35-year-old nephew, who is not disabled or chronically ill. Under the SECURE Act rules, the nephew generally must:",
+    choices: [
+      "Roll the account into his own IRA and defer withdrawals until he reaches the RMD age himself",
+      "Withdraw the entire account balance by the end of the 10th year following the year of her death",
+      "Take distributions stretched over his own life expectancy",
+      "Withdraw the entire account balance within 60 days of her death"
+    ],
+    answer: 1,
+    explanation: "For deaths after 2019, most non-spouse designated beneficiaries must empty an inherited IRA by the end of the 10th year after the year of death; the lifetime stretch is now limited to eligible designated beneficiaries such as a surviving spouse, a minor child of the owner, a disabled or chronically ill person, or someone not more than 10 years younger than the owner. Only a spouse beneficiary may treat the inherited IRA as his or her own. The 60-day period applies to rollovers, not inherited IRAs.",
+    ref: "SECURE Act 10-year rule for inherited IRAs"
   },
   {
     id: "REC-327",
