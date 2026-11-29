@@ -451,7 +451,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A client signs a letter of intent (LOI) to invest $50,000 in a fund family's Class A shares. Which statement is TRUE?",
     choices: [
       "The letter legally obligates her to invest the full $50,000",
-      "She has up to 13 months; if she falls short, the sales charge is adjusted to the amount invested",
+      "She has 13 months; if she falls short, the sales charge is reset to the rate for the amount invested",
       "She has up to 24 months to complete the purchases",
       "Once she signs the letter, rights of accumulation are no longer available to her for this fund family"
     ],
