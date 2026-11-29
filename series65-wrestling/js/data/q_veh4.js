@@ -201,7 +201,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Gives the holder the right to force the issuer to repurchase the shares"
     ],
     answer: 1,
-    explanation: "Issuers tend to call preferred when rates fall, replacing it with cheaper financing, which takes away the investor's high-yielding security. Investors demand a higher dividend for accepting this call risk. The call feature also caps price gains when rates fall, and the right to demand repurchase belongs to the issuer's call, not the holder.",
+    explanation: "Issuers tend to call preferred when rates fall, replacing it with cheaper financing, which takes away the investor's high-yielding security. Investors demand a higher dividend for accepting this call risk. The call feature also caps price gains when rates fall, and the call right belongs to the issuer; it gives the holder no right to force a repurchase.",
     ref: "Preferred stock — callable preferred"
   },
   {
