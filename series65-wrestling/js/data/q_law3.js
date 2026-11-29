@@ -316,7 +316,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Both broker-dealers and agents must be organized as corporations or partnerships",
       "An agent may be a corporation if it represents an issuer",
-      "An agent must be an individual; a broker-dealer may be an individual or a firm",
+      "An agent must be an individual, while a broker-dealer may be an individual or a firm",
       "A broker-dealer must be an individual"
     ],
     answer: 2,
@@ -331,7 +331,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "The chief financial officer of a broker-dealer handles only the firm's internal finances. She never solicits customers or effects or attempts to effect securities transactions. Under the Uniform Securities Act, is she an agent?",
     choices: [
-      "No; a broker-dealer's officer is an agent only if she otherwise meets the agent definition",
+      "No; an officer of a broker-dealer is an agent only if she otherwise meets the agent definition",
       "Yes, because every officer, partner and director of a broker-dealer is automatically an agent",
       "Yes, because as a senior officer she is a control person of the broker-dealer firm",
       "No, because only individuals who represent issuers, not broker-dealers, can be agents"
@@ -349,7 +349,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A sales assistant at a broker-dealer processes paperwork and answers the phones. She does not solicit customers or accept orders. Under the Uniform Securities Act, she is:",
     choices: [
       "An agent who must register, because every employee of a broker-dealer must register",
-      "Not an agent, because clerical staff who do not effect transactions are not agents",
+      "Not an agent, because clerical staff who do not solicit or effect transactions are not agents",
       "An investment adviser representative",
       "An agent only if she is paid a salary rather than an hourly wage"
     ],
@@ -572,7 +572,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "A listed put option she bought to hedge her common stock",
       "A subscription to buy shares of a company being organized",
       "A U.S. Treasury bond held in her brokerage account at the firm",
-      "A wheat futures contract bought through a commodities account"
+      "A wheat futures contract bought through her separate commodities account"
     ],
     answer: 3,
     explanation: "Commodity futures contracts are not securities and are regulated under commodities law instead. Puts and calls on securities, preorganization certificates or subscriptions, and government bonds are all securities. Treasury bonds are exempt from registration, but they are still securities.",
@@ -723,7 +723,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A state-registered investment adviser reports $112 million of regulatory assets under management on its annual updating amendment. Which statement is correct?",
     choices: [
       "It must register with the SEC before it may accept any new advisory clients",
-      "It must apply for SEC registration within 90 days after filing that amendment",
+      "It must apply for SEC registration within 90 days after filing that annual amendment",
       "It must register with the SEC within 180 days after the end of its fiscal year",
       "It may stay state-registered indefinitely because it is under $150 million"
     ],
@@ -807,7 +807,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "Each of the following investment advisers is permitted or required to register with the SEC even though it has less than $100 million of regulatory assets under management EXCEPT:",
     choices: [
-      "A $20 million adviser whose clients are all individuals in its home state, which registers advisers",
+      "An adviser with $20 million whose clients are all individuals in its home state, which registers advisers",
       "An adviser to an investment company registered under the Investment Company Act of 1940",
       "An adviser that would otherwise be required to register in 15 or more states",
       "A newly formed adviser that reasonably expects to become eligible for SEC registration within 120 days"
@@ -994,7 +994,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An investment adviser with no place of business in State R wants to rely on the institutional-client exemption. Which of the following clients would NOT be treated as an institutional client for this purpose?",
     choices: [
-      "A wealthy individual with a $5 million net worth",
+      "A wealthy individual client with a $5 million net worth",
       "A registered open-end investment company",
       "A broker-dealer registered with the SEC",
       "Another investment adviser registered in the state"
@@ -1028,7 +1028,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "A state-registered adviser's principal office is in State A. Its owner regularly meets clients at her vacation home in State B, and the firm's website lists the vacation home as a location where she is available to meet clients. Which statement is correct?",
     choices: [
-      "It is a place of business in State B, so de minimis is unavailable there",
+      "It is a place of business in State B, so the de minimis exemption is unavailable there",
       "The vacation home is not a place of business because it is a residence",
       "Only the principal office counts as a place of business",
       "The vacation home is a place of business only if staff are employed there"
@@ -1150,7 +1150,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Continue servicing her former customers through Broker-Dealer A until her new registration is effective",
       "Begin selling through Broker-Dealer B immediately",
       "Effect transactions for her own former customers as long as they consent in writing",
-      "Not effect transactions, since her registration is effective only while she is with a registered firm"
+      "Not effect transactions, because her registration is effective only while she is with a registered firm"
     ],
     answer: 3,
     explanation: "An agent's registration is effective only while she is associated with a registered broker-dealer or issuer. Once she leaves A, she cannot act as A's agent, and she may not act for B until her registration with B is effective. Customer consent does not substitute for registration.",
@@ -1284,7 +1284,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An SEC-registered adviser must add a newly occurring disciplinary event to its Form ADV Part 2A brochure. Which statement is correct?",
     choices: [
       "It may wait until the next annual updating amendment to disclose the event",
-      "It must promptly amend it and deliver the amended brochure or a statement of the event",
+      "It must promptly amend it and deliver the amended brochure or a statement describing the event",
       "It need only mention the event at each client's next review meeting",
       "It must amend the brochure within 120 days, with no delivery to existing clients required"
     ],
@@ -1335,7 +1335,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An adviser provides advice to a client through a team of eight supervised persons. How many Form ADV Part 2B brochure supplements must it deliver to that client?",
     choices: [
       "Supplements for all eight team members, since each one participates in the advice",
-      "Supplements for the five with the most significant responsibility for the advice",
+      "Supplements for the five with the most significant responsibility for the client's advice",
       "One supplement, for the team leader only, who is responsible for the team",
       "None, because the Part 2A brochure already identifies the team"
     ],
@@ -1439,7 +1439,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Remains excluded from the investment adviser definition because it is a broker-dealer",
       "Needs only to have its agents register as IARs",
       "Needs only to make a notice filing as a federal covered adviser",
-      "Must also register as an investment adviser, since it now gets special compensation"
+      "Must also register as an investment adviser, because it now receives special compensation"
     ],
     answer: 3,
     explanation: "Broker-dealers are excluded from the investment adviser definition only when their advice is solely incidental and they receive no special compensation for it. An asset-based wrap fee that covers advice is special compensation, so the firm must register as an investment adviser (with the SEC or the state, depending on its eligibility), and its representatives must register as IARs.",
@@ -1539,7 +1539,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A federal covered adviser with custody of client assets has an office in State K. May the State K Administrator require it to meet the NASAA model minimum net worth requirement?",
     choices: [
       "Yes, it must maintain $35,000 of net worth because it has custody of client assets",
-      "No; NSMIA bars states from imposing such requirements on federal covered advisers",
+      "No; NSMIA bars states from imposing such financial requirements on federal covered advisers",
       "Yes, but it may post a surety bond instead of meeting the net worth minimum",
       "Yes, but only with respect to the accounts of its State K resident clients"
     ],
@@ -1642,7 +1642,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Becomes effective immediately upon filing",
       "Becomes effective automatically after the normal waiting period, regardless of the proceeding",
-      "Becomes effective at the time and on the conditions the Administrator determines by order",
+      "Becomes effective only at the time and on the conditions the Administrator determines by order",
       "Is automatically denied, and the firm can never withdraw"
     ],
     answer: 2,
