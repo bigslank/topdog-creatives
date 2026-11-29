@@ -431,7 +431,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Administrator Powers",
     concept: "withdrawal-of-registration",
     difficulty: 2,
-    stem: "An agent files a request to withdraw his registration. No revocation or suspension proceeding is pending, and none is started. Under the Uniform Securities Act, the withdrawal generally becomes effective:",
+    stem: "An agent files a request to withdraw his registration. No revocation or suspension proceeding is pending, and none is started. As generally tested under the Uniform Securities Act, the withdrawal becomes effective:",
     choices: [
       "Immediately upon filing, since registration is voluntary",
       "90 days after the Administrator receives the request, or sooner if the agent's firm has already filed a Form U5",
@@ -516,7 +516,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Civil and Criminal Liability",
     concept: "penalties-statute-of-limitations",
     difficulty: 1,
-    stem: "Under the Uniform Securities Act, a person convicted of willfully violating the Act may generally be:",
+    stem: "As generally tested under the Uniform Securities Act, a person convicted of willfully violating the Act may be:",
     choices: [
       "Fined up to $10,000, imprisoned for up to 5 years, or both",
       "Fined up to $5,000, but not imprisoned",
@@ -703,7 +703,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Securities Registration",
     concept: "securities-registration-methods",
     difficulty: 1,
-    stem: "Under the Uniform Securities Act, a registration by qualification becomes effective:",
+    stem: "As generally tested under the Uniform Securities Act, a registration by qualification becomes effective:",
     choices: [
       "When the Administrator so orders",
       "At the same moment the SEC registration becomes effective",
@@ -873,15 +873,15 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Exempt Securities",
     concept: "exempt-securities",
     difficulty: 2,
-    stem: "Each of the following is an exempt security under the Uniform Securities Act EXCEPT:",
+    stem: "An agent plans to solicit retail customers in the state for four new offerings, none of which is a federal covered security. Under the Uniform Securities Act, which one is NOT an exempt security, so that it must be registered unless a transaction exemption applies?",
     choices: [
-      "Bonds issued by an insurance company authorized to do business in the state",
-      "Limited partnership interests in a privately sponsored real estate program",
-      "Securities issued by a public utility whose rates are regulated by a public agency",
-      "Securities issued by a savings and loan association authorized to do business in the state"
+      "Bonds of an electric utility whose rates are set by the state public utilities commission",
+      "Units of a privately sponsored oil and gas drilling limited partnership",
+      "Debentures of a savings and loan association authorized to do business in the state",
+      "Equipment notes of a railroad whose rates and operations are regulated as a common carrier"
     ],
     answer: 1,
-    explanation: "Insurance companies, regulated public utilities and common carriers, and savings and loan associations are issuers whose securities are exempt, largely because they are already closely regulated. Interests in an ordinary real estate limited partnership receive no such exemption and must be registered unless a transaction exemption applies.",
+    explanation: "Securities of regulated public utilities and common carriers, and of savings and loan associations authorized to do business in the state, are exempt securities, largely because those issuers are already closely regulated. Units of an ordinary drilling limited partnership receive no such exemption and must be registered unless a transaction exemption (such as a private placement) applies.",
     ref: "Uniform Securities Act — exempt securities"
   },
   {
@@ -1723,15 +1723,15 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Fiduciary Standards",
     concept: "uniform-prudent-investor-act",
     difficulty: 3,
-    stem: "Which of the following statements is consistent with the Uniform Prudent Investor Act?",
+    stem: "A bank trust officer was named trustee of a family trust after the bank promoted her portfolio-management expertise to the grantor. In managing the trust, which practice is consistent with the Uniform Prudent Investor Act?",
     choices: [
-      "Trustees are prohibited from investing in derivatives, commodities or other specific categories of investments",
-      "A trustee who has special investment skills, or who represented having them, must use those skills",
-      "Each trust investment is evaluated in isolation rather than as part of the overall portfolio",
-      "Investment costs are irrelevant as long as the portfolio's returns are high"
+      "Rejecting every small-cap stock because each one is too volatile when viewed on its own",
+      "Applying the portfolio-management expertise cited when she was appointed",
+      "Ignoring fund expense ratios, because only total returns matter to the beneficiaries",
+      "Avoiding all futures contracts, because the Act names them as inherently imprudent investments"
     ],
     answer: 1,
-    explanation: "Under the UPIA, a trustee with special skills or expertise, or who was named trustee in reliance on representations of such skills, has a duty to use them. The Act rejects category bans, evaluates investments in the context of the whole portfolio, and requires that only costs that are appropriate and reasonable be incurred.",
+    explanation: "Under the UPIA, a trustee who has special skills or expertise, or who was named trustee in reliance on representations of such skills, has a duty to use them. The Act evaluates each investment as part of the overall portfolio rather than in isolation, declares no category of investment inherently imprudent, and permits only costs that are appropriate and reasonable.",
     ref: "Uniform Prudent Investor Act — special skills; costs"
   },
   {

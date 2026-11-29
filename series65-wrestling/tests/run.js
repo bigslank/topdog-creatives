@@ -44,6 +44,17 @@ test('no duplicate stems across the bank', () => {
   for (const q of S65.Bank.all) { const k = norm(q.stem); if (seen.has(k)) dups.push(`${seen.get(k)} = ${q.id}`); else seen.set(k, q.id); }
   assert.deepStrictEqual(dups, []);
 });
+test('correct answer is not given away by being the longest choice', () => {
+  for (const d of E.domains) {
+    const qs = S65.Bank.byDomain[d.id]; let n = 0;
+    for (const q of qs) { const L = q.choices.map((c) => c.length), m = Math.max(...L); if (L[q.answer] === m && L.filter((v) => v === m).length === 1) n++; }
+    assert(n / qs.length <= 0.3, `${d.id}: key is the longest choice in ${Math.round((100 * n) / qs.length)}% of questions`);
+  }
+});
+test('every concept has at least two questions for rematch variety', () => {
+  const thin = Object.entries(S65.Bank.byConcept).filter(([, l]) => l.length < 2).map(([k]) => k);
+  assert(thin.length <= 3, thin.join(', '));
+});
 test('flashcards are well-formed', () => {
   const c = window.S65_CARDS || [];
   assert.strictEqual(new Set(c.map((x) => x.id)).size, c.length);

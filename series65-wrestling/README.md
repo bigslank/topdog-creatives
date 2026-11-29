@@ -16,7 +16,12 @@ Or publish the folder with GitHub Pages. Progress is saved in your browser's loc
 
 | Area | What it does |
 |---|---|
-| **Question bank** | 325 hand-written exam-style questions (ECON 65, VEH 80, REC 85, LAW 95) across 123 concepts, plus **18 calculation generators**. The generators cover current yield, TEY, after-tax yield, real return, total return, Sharpe, Treynor, alpha, CAPM, conversion parity, sales charge %, EPS, P/E, quick ratio, payout ratio, FV, PV and the Rule of 72, and each one produces unlimited fresh scenarios. |
+| **Question bank** | **1,150 exam-style questions** (Law & Ethics 400, Strategies 350, Vehicles 250, Economics 150, roughly matching the exam blueprint) across 268 concepts. **18 calculation generators** add unlimited fresh scenarios: current yield, TEY, after-tax yield, real return, total return, Sharpe, Treynor, alpha, CAPM, conversion parity, sales charge %, EPS, P/E, quick ratio, payout ratio, FV, PV and the Rule of 72. |
+| **Accuracy review** | Every batch was written to a shared brief and then checked by a separate reviewer, who solved each question before looking at the key. The reviewers fixed version-specific wording (1956 vs 2002 Uniform Securities Act, FINRA vs NASAA rules) and rewrote near-duplicates. Answer lengths were rebalanced so the correct choice isn't usually the longest, and a test enforces this. |
+| **Memory Drills** | 243 reviewed flashcards for the facts, numbers and formulas you have to memorize, many with a memory hook (mnemonic or contrast). They run on their own spaced-repetition schedule: Again / Hard / Good / Easy, up to 25 new cards a day. |
+| **Daily Review** | A mode that serves only the questions your spaced-repetition schedule says are due, most overdue first. |
+| **Learning step** | In Career and Daily Review matches, a missed question comes back once, reshuffled, a few questions later, so you fix the memory right away. Your score doesn't change. |
+| **Today's Game Plan** | The dashboard lays out the order for each day: reviews due → flashcards → new questions. With an exam date set, new questions are paced so your first pass through the bank finishes two weeks before test day. It also advises how often to take simulations (Build → Sharpen → Peak phases). |
 | **Validation** | Every question, including ones you import, is checked before use: 4 distinct choices, one valid key, an explanation, a known domain, a concept tag, and no "all/none of the above". Failures are excluded and listed in **Settings → Question Bank Health**. |
 | **Spaced repetition** | An SM-2 variant per question. Misses come back in 10 minutes, and correct answers move to 1 → 3 → ~8 days and beyond. |
 | **Adaptive learning** | Question selection weighs due reviews, unseen material, weak concepts, rematch concepts and domain weakness against the exam blueprint. |
@@ -25,6 +30,14 @@ Or publish the folder with GitHub Pages. Progress is saved in your browser's loc
 | **Exam simulator** | The Main Event: 140 items (130 scored + 10 hidden unscored pretest), 180-minute clock, blueprint domain counts (20/32/39/39), no feedback until you submit, flag and navigator, auto-submit at time-out, and pass at 92/130. Each form is newly generated with the least recently seen items first. |
 
 Exam facts live in one file, `js/config/exam.js`. **Check them against NASAA's current Series 65 content outline before your test date.**
+
+## How to use it to pass
+
+1. Set your **exam date** in Settings. The Game Plan then paces you.
+2. Every day, follow the Game Plan in order: **Daily Review** (due questions), then **Memory Drills** (flashcards), then **new questions** (Career Match or any mode).
+3. Clear the **Championship Rematch** file whenever it builds up. It re-tests concepts you missed with different questions.
+4. When readiness approaches 70–75%, start taking full **Main Event** simulations, about weekly at first and every 2–3 days in the final two weeks. Review every miss.
+5. Aim for the Undisputed title: three fresh simulations at 85%+ with no weak domain. That's a strong, honest signal that you're ready.
 
 ## Game modes
 
@@ -38,6 +51,8 @@ Exam facts live in one file, `js/config/exam.js`. **Check them against NASAA's c
 | Hardcore Match | Voltage | 15 hard questions from your two weakest domains on a 10-minute clock |
 | Tag Team Training | Domain coaches tag in | Alternates two domains to practice switching between concepts |
 | Perfection Challenge (the "Mr. Perfect" mode) | Felix Flawless | 10 questions; one miss ends it |
+| Daily Review | Ace Accurato | Only questions that are due on your spaced-repetition schedule, with a re-ask on misses |
+| Memory Drills | Vance Valentine | Spaced-repetition flashcards with memory hooks |
 | Championship Rematch | Thunder Brody | Missed concepts come back as **different questions on the same concept**, and calculations get new numbers. Two later correct answers clear a concept. |
 | Giant's Gauntlet | Colossus Kowalski | 50-question endurance set with a pace tracker at real exam pace |
 | Lightning Round | Marcus Mach-5 | 90 seconds of rapid fire with streak multipliers |
@@ -51,7 +66,7 @@ Exam facts live in one file, `js/config/exam.js`. **Check them against NASAA's c
 5. **United States Champion**: Strategies at the same standard.
 6. **Main Event Superstar**: Law & Ethics at the same standard, with every domain holding ≥ 65%.
 7. **World Heavyweight Champion**: one simulation at ≥ 80% with every domain ≥ 70%.
-8. **Undisputed Series 65 Champion**: your **last three** completed simulations are each a newly generated form taken without interruption, scoring **≥ 85%** with **every domain ≥ 75%**. Any weaker exam resets the run.
+8. **Undisputed Series 65 Champion**: your **last three** completed simulations are each a newly generated form taken without interruption, scoring **≥ 85%** with **every domain ≥ 75%**, and sharing **no more than 25% of their questions** with each other. That way the title proves knowledge, not memory of specific questions. Any weaker exam resets the run.
 
 You keep a title once it's won. The dashboard warns you if your mastery slips below a title's standard ("title defense needed").
 
