@@ -141,7 +141,8 @@ window.S65 = window.S65 || {};
     const daysSince = lastExam ? (Date.now() - lastExam.date) / 86400000 : 99;
     if (rem >= 6) return { mode: 'rematch', why: `${rem} missed concepts are waiting in the rematch file. Win them back while they're fresh.` };
     if (r.predicted >= 0.78 && r.confidence !== 'low' && daysSince > 2 && practice >= 150) return { mode: 'mania', why: `Predicted score ${pct(r.predicted)}. Test yourself under real exam conditions.` };
-    if (due >= 15) return { mode: 'career', why: `${due} questions are due for spaced review today.` };
+    if (due >= 10) return { mode: 'review', why: `${due} questions are due for spaced review. Do these first so they stick for good.` };
+    if (S65.Learn.cardsDue().length >= 15) return { mode: 'cards', why: `${S65.Learn.cardsDue().length} memory flashcards are due today.` };
     const wk = L.weakestDomains(1)[0];
     const m = L.domainStats(wk).mastery;
     if (m < 0.6) return { mode: 'career', opts: { domains: [wk] }, why: `${S65.domain(wk).short} is your weakest domain (${pct(m)}). A focused match will help most.` };
@@ -163,13 +164,14 @@ window.S65 = window.S65 || {};
 
   function startMode(mode, opts) {
     if (mode === 'mania') return go('exam', { intro: true });
+    if (mode === 'cards') return go('cards', { start: true });
     const M = S65.MODES[mode];
-    if (M.requires && !M.requires()) { toast('Nothing in the rematch file yet. Keep training!', 'info'); return; }
+    if (M.requires && !M.requires()) { toast(mode === 'review' ? 'No reviews due right now. Your memory is up to date!' : 'Nothing in the rematch file yet. Keep training!', 'info'); return; }
     go('match', { mode, opts: opts || {} });
   }
 
   function matchCardHTML(x, i) {
-    const M = x.mode === 'mania' ? { name: 'Main Event: Full Exam', icon: '⚰️', host: 'deadman' } : S65.MODES[x.mode];
+    const M = x.mode === 'mania' ? { name: 'Main Event: Full Exam', icon: '⚰️', host: 'deadman' } : x.mode === 'cards' ? { name: 'Memory Drills', icon: '🗂️', host: 'valet' } : S65.MODES[x.mode];
     return `<button class="matchcard" data-i="${i}"><div class="mini wrestler" data-c="${M.host}"></div><div><h3>${M.icon} ${h(M.name)}</h3><p>${h(x.why)}</p></div></button>`;
   }
 
@@ -190,6 +192,7 @@ window.S65 = window.S65 || {};
     const practice = s.log.filter((e) => !e.x);
     const acc = practice.length ? practice.reduce((a, e) => a + e.ok, 0) / practice.length : 0;
     const jeopardy = G.titlesInJeopardy();
+    const plan = L.plan();
     const examDays = s.settings.examDate ? Math.ceil((new Date(s.settings.examDate + 'T09:00') - Date.now()) / 86400000) : null;
 
     el.innerHTML = `
@@ -211,6 +214,17 @@ window.S65 = window.S65 || {};
             return `<div class="mastery-row"><span>${h(d.short)} <span class="muted small">${Math.round(d.weight * 100)}%</span></span><div class="mbar" title="Mastery ${pct(x.mastery)} · coverage ${pct(x.coverage)}"><i style="width:${pct(x.mastery)};background:${col}"></i><u style="width:${pct(x.coverage)};opacity:.5"></u></div><b>${pct(x.mastery)}</b></div>`; }).join('')}
           <p class="small muted">Bar = mastery · stripes = concept coverage</p>
         </div>
+      </div>
+
+      <div class="card gold" style="margin-top:14px">
+        <div class="row between"><h2 style="margin:0">Today's Game Plan</h2><span class="tag gold">${h(plan.phase)} phase${plan.days != null && plan.days >= 0 ? ` · ${plan.days} days to exam` : ''}</span></div>
+        <div class="stripe"></div>
+        <div class="grid g3">
+          <button class="matchcard" data-plan="review"><div class="icon">🧠</div><div><h3>1. Reviews due: ${plan.dueQ}</h3><p>${plan.dueQ ? 'Clear these first. They are about to slip from memory.' : 'All caught up. Nice!'}</p></div></button>
+          <button class="matchcard" data-plan="cards"><div class="icon">🗂️</div><div><h3>2. Flashcards: ${plan.cards.due} due</h3><p>About ${plan.cardsToday} cards today, with memory hooks. ${plan.cards.seen}/${plan.cards.total} started.</p></div></button>
+          <button class="matchcard" data-plan="career"><div class="icon">🏆</div><div><h3>3. New questions: ${plan.newPerDay}</h3><p>${plan.unseen} of ${plan.bank} questions still unseen.${plan.days != null && plan.days > 0 ? ' This pace finishes your first pass two weeks before the exam.' : ' Set your exam date in Settings for an exact daily target.'}</p></div></button>
+        </div>
+        <p class="small muted" style="margin-bottom:0">📅 ${h(plan.simAdvice)}</p>
       </div>
 
       <div class="card red" style="margin-top:14px">
@@ -256,6 +270,7 @@ window.S65 = window.S65 || {};
 
     S65.Sprite.mount($('#partner', el), partner, 'entrance');
     $$('#upcoming .wrestler', el).forEach((w) => S65.Sprite.mount(w, w.dataset.c, 'idle'));
+    $$('[data-plan]', el).forEach((b) => { b.onclick = () => startMode(b.dataset.plan); });
     $$('#upcoming .matchcard', el).forEach((b) => { b.onclick = () => { const x = ups[Number(b.dataset.i)]; startMode(x.mode, x.opts); }; });
     if (newly.length) presentBelts(newly);
   };
@@ -272,18 +287,24 @@ window.S65 = window.S65 || {};
   // ---------- Matches (mode select) ----------
   SCREENS.matches = (el) => {
     const rem = Object.keys(st().rematch).length;
+    const dueN = S65.Learn.dueCount();
     el.innerHTML = `<h1>Match Card</h1><p class="muted">Every mode uses validated Series 65 questions, adaptive selection and spaced repetition. Pick your fight.</p>
       <div class="grid g2">${S65.MODE_ORDER.map((k) => { const M = S65.MODES[k]; return `<div class="card"><div class="row" style="align-items:flex-start;flex-wrap:nowrap"><div class="wrestler" data-c="${M.host}" style="width:70px;height:100px;flex:0 0 70px"></div>
         <div style="min-width:0"><h2>${M.icon} ${h(M.name)}</h2><p class="small muted" style="margin:0 0 6px">Hosted by ${h(R(M.host).name)}</p><p class="small">${h(M.desc)}</p>
         ${M.needsDomain ? `<select data-dom="${k}" aria-label="Domain">${S65.EXAM.domains.map((d) => `<option value="${d.id}">${h(d.short)}</option>`).join('')}</select>` : ''}
         ${M.needsTwoDomains ? `<div class="row"><select data-dom2a="${k}" aria-label="First domain">${S65.EXAM.domains.map((d, i) => `<option value="${d.id}" ${i === 2 ? 'selected' : ''}>${h(d.short)}</option>`).join('')}</select><select data-dom2b="${k}" aria-label="Second domain">${S65.EXAM.domains.map((d, i) => `<option value="${d.id}" ${i === 3 ? 'selected' : ''}>${h(d.short)}</option>`).join('')}</select></div>` : ''}
-        <button class="btn ${k === 'rematch' && !rem ? 'ghost' : 'red'}" style="margin-top:8px" data-mode="${k}" ${k === 'rematch' && !rem ? 'disabled' : ''}>${k === 'rematch' ? `Rematch (${rem})` : 'Ring the bell'}</button></div></div></div>`; }).join('')}
+        <button class="btn ${(k === 'rematch' && !rem) || (k === 'review' && !dueN) ? 'ghost' : 'red'}" style="margin-top:8px" data-mode="${k}" ${(k === 'rematch' && !rem) || (k === 'review' && !dueN) ? 'disabled' : ''}>${k === 'rematch' ? `Rematch (${rem})` : k === 'review' ? `Review (${dueN} due)` : 'Ring the bell'}</button></div></div></div>`; }).join('')}
+        <div class="card blue"><div class="row" style="align-items:flex-start;flex-wrap:nowrap"><div class="wrestler" data-c="valet" style="width:70px;height:100px;flex:0 0 70px"></div><div>
+          <h2>🗂️ Memory Drills</h2><p class="small muted" style="margin:0 0 6px">Hosted by ${h(R('valet').name)}</p>
+          <p class="small">Spaced-repetition flashcards for the facts, numbers and formulas you must memorize, each with a memory hook. ${S65.Learn.cardStats().due} due now.</p>
+          <button class="btn" data-go-cards="1">Open the briefcase</button></div></div></div>
         <div class="card gold"><div class="row" style="align-items:flex-start;flex-wrap:nowrap"><div class="wrestler" data-c="deadman" style="width:70px;height:100px;flex:0 0 70px"></div><div>
           <h2>⚰️ Main Event: Full Exam</h2><p class="small muted" style="margin:0 0 6px">Final boss: ${h(R('deadman').name)}</p>
           <p class="small">${S65.EXAM.scoredItems + S65.EXAM.pretestItems} questions (${S65.EXAM.pretestItems} hidden unscored pretest items), ${S65.EXAM.minutes} minutes, no feedback until you submit, blueprint domain weighting, and pass at ${S65.EXAM.passCorrect}/${S65.EXAM.scoredItems}.</p>
           <button class="btn gold" data-mode="mania">Enter the Main Event</button></div></div></div>
       </div>`;
     $$('.wrestler', el).forEach((w) => S65.Sprite.mount(w, w.dataset.c, 'idle'));
+    const gc = $('[data-go-cards]', el); if (gc) gc.onclick = () => go('cards');
     $$('button[data-mode]', el).forEach((b) => {
       b.onclick = () => {
         const k = b.dataset.mode;
@@ -340,10 +361,11 @@ window.S65 = window.S65 || {};
     el.innerHTML = `<h1>Locker Room Notes</h1><div class="speech"><span class="who">${h(R('valet').name)}</span>The boss asked me to keep these study cards ready. They're high-yield summaries; the explanations after every question go deeper.</div>
       ${S65.EXAM.domains.map((d) => `<div class="card" style="margin-top:14px"><div class="row" style="flex-wrap:nowrap;align-items:flex-start"><div class="wrestler" data-c="${S65.DOMAIN_COACH[d.id]}" style="width:60px;height:86px;flex:0 0 60px"></div><div><h2>${h(d.name)}</h2><p class="small muted" style="margin:0">Coach: ${h(R(S65.DOMAIN_COACH[d.id]).name)} · ~${Math.round(d.weight * 100)}% of the exam (${d.items} scored items)</p></div></div>
         ${S65.NOTES[d.id].map(([t, b]) => `<details class="review"><summary>${h(t)}</summary><p>${h(b)}</p></details>`).join('')}
-        <button class="btn small" data-drill="${d.id}" style="margin-top:8px">Drill ${h(d.short)} now</button></div>`).join('')}
+        <div class="row" style="margin-top:8px"><button class="btn small" data-drill="${d.id}">Drill ${h(d.short)} questions</button><button class="btn small ghost" data-cards="${d.id}">${h(d.short)} flashcards</button></div></div>`).join('')}
       <p class="small muted" style="margin-top:14px">Exam facts (item counts, time, passing score, weights) live in <code>js/config/exam.js</code>. Confirm them against NASAA's current Series 65 content outline before test day.</p>`;
     $$('.wrestler', el).forEach((w) => S65.Sprite.mount(w, w.dataset.c, 'idle'));
     $$('[data-drill]', el).forEach((b) => { b.onclick = () => startMode('career', { domains: [b.dataset.drill] }); });
+    $$('[data-cards]', el).forEach((b) => { b.onclick = () => go('cards', { start: true, domain: b.dataset.cards }); });
   };
 
   // ---------- Roster ----------

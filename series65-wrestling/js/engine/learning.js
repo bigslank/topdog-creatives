@@ -285,6 +285,84 @@ window.S65 = window.S65 || {};
     return { correct, scored, pct, passed, per };
   }
 
-  S65.Learn = { record, item, studyStreak, domainStats, allDomainStats, topicStats, weakConcepts, weakestDomains, readiness,
+
+  // ---------- Flashcards (separate SRS deck) ----------
+  const CARD_NEW_PER_DAY = 25;
+  function cardRec(id) {
+    const s = st();
+    return (s.cards[id] = s.cards[id] || { reps: 0, ease: 2.5, interval: 0, due: 0, lapses: 0, seen: 0, last: 0 });
+  }
+  /* grade: 0 again, 1 hard, 2 good, 3 easy */
+  function gradeCard(id, grade) {
+    const c = cardRec(id);
+    const q = [1, 3, 4, 5][grade];
+    c.seen++; c.last = now();
+    if (grade === 0) { c.reps = 0; c.lapses++; c.interval = 0; c.due = now() + 5 * MIN; }
+    else {
+      c.reps++;
+      const base = c.reps === 1 ? 1 : c.reps === 2 ? (grade === 3 ? 4 : 3) : Math.round(c.interval * c.ease * (grade === 1 ? 0.6 : grade === 3 ? 1.3 : 1));
+      c.interval = Math.max(1, grade === 1 ? Math.max(1, Math.round(base * 0.6)) : base);
+      c.due = now() + c.interval * DAY;
+    }
+    c.ease = Math.max(1.3, c.ease + (0.1 - (5 - q) * (0.08 + (5 - q) * 0.02)));
+  }
+  function cardsDue() { const t = now(); return (window.S65_CARDS || []).filter((c) => { const r = st().cards[c.id]; return r && r.seen && r.due <= t; }); }
+  function newCardsLeftToday() {
+    const s = st(); const d = S65.Store.today();
+    if (s.cardDay.date !== d) s.cardDay = { date: d, fresh: 0 };
+    return Math.max(0, CARD_NEW_PER_DAY - s.cardDay.fresh);
+  }
+  /* Deck for a session: due cards first (most overdue first), then new cards (weakest domain first). */
+  function pickCards(limit = 20, domain) {
+    const s = st();
+    const all = (window.S65_CARDS || []).filter((c) => !domain || c.domain === domain);
+    const due = cardsDue().filter((c) => !domain || c.domain === domain).sort((a, b) => s.cards[a.id].due - s.cards[b.id].due);
+    const out = due.slice(0, limit);
+    if (out.length < limit) {
+      const weakOrder = weakestDomains(4);
+      const fresh = all.filter((c) => !s.cards[c.id]).sort((a, b) => weakOrder.indexOf(a.domain) - weakOrder.indexOf(b.domain) || (Math.random() - 0.5));
+      out.push(...fresh.slice(0, Math.min(limit - out.length, newCardsLeftToday())));
+    }
+    return out;
+  }
+  function noteNewCard() { const s = st(); newCardsLeftToday(); s.cardDay.fresh++; }
+  function cardStats() {
+    const s = st(); const all = window.S65_CARDS || [];
+    const seen = all.filter((c) => s.cards[c.id]);
+    return { total: all.length, seen: seen.length, due: cardsDue().length, mature: seen.filter((c) => s.cards[c.id].interval >= 21).length };
+  }
+
+  // ---------- Study plan ----------
+  function plan() {
+    const s = st();
+    const bank = S65.Bank.all.length;
+    const seenQ = S65.Bank.all.filter((q) => s.items[q.srsKey] && s.items[q.srsKey].seen).length;
+    const unseen = bank - seenQ;
+    const dueQ = (function () { const t = now(); return Object.values(s.items).filter((i) => i.seen && i.due <= t).length; })();
+    const cs = cardStats();
+    const exam = s.settings.examDate ? new Date(s.settings.examDate + 'T09:00') : null;
+    const days = exam ? Math.ceil((exam - now()) / DAY) : null;
+    let newPerDay = Math.max(15, Math.round(s.settings.dailyGoal * 0.6));
+    let phase = 'Build';
+    if (days != null && days > 0) {
+      const firstPassDays = Math.max(1, days - 14); // finish first pass two weeks out
+      newPerDay = Math.max(10, Math.ceil(unseen / firstPassDays));
+      phase = days <= 14 ? 'Peak' : days <= 35 ? 'Sharpen' : 'Build';
+    }
+    const simsDone = s.exams.filter((e) => now() - e.date < 21 * DAY).length;
+    let simAdvice = 'Take your first full simulation once readiness reaches about 70%.';
+    if (days != null && days > 0 && days <= 35) simAdvice = days <= 14 ? 'Peak phase: a full simulation every 2–3 days, and review every miss.' : 'Sharpen phase: one full simulation a week, plus rematches.';
+    return { bank, seenQ, unseen, dueQ, cards: cs, days, newPerDay: unseen ? Math.min(newPerDay, unseen) : 0, phase, simAdvice, simsDone,
+      cardsToday: Math.min(cs.due + newCardsLeftToday(), 40) };
+  }
+
+  /* Overlap between two exam records' static item ids (fraction of the smaller form). */
+  function examOverlap(a, b) {
+    if (!a.items || !b.items) return 0;
+    const sa = new Set(a.items); const shared = b.items.filter((x) => sa.has(x)).length;
+    return shared / Math.max(1, Math.min(a.items.length, b.items.length));
+  }
+
+  S65.Learn = { gradeCard, cardRec, pickCards, cardsDue, noteNewCard, cardStats, newCardsLeftToday, plan, examOverlap, record, item, studyStreak, domainStats, allDomainStats, topicStats, weakConcepts, weakestDomains, readiness,
     pick, pickRematch, buildExam, scoreExam, dueCount() { const t = now(); return Object.values(st().items).filter((i) => i.seen && i.due <= t).length; } };
 })();

@@ -8,8 +8,21 @@ window.S65 = window.S65 || {};
   const all = () => S65.EXAM.domains.map((d) => d.id);
   const meter = (label, val, max, cls = '') => `<div class="meter ${cls}"><span>${label}</span><div class="bar"><i style="width:${Math.max(0, Math.min(100, (val / max) * 100))}%"></i></div><b>${val}/${max}</b></div>`;
 
-  function queueMode(qs) { return { queue: qs, i: 0, correct: 0, wrong: 0 }; }
+  function queueMode(qs) { return { queue: qs, i: 0, correct: 0, wrong: 0, base: qs.length, relearned: 0 }; }
   const nextFromQueue = (s) => s.queue[s.i++] || null;
+  /* Learning step: a missed question comes back once (choices reshuffled) before the match ends.
+   * Re-asks don't change the match score; they're there to lock the fact in. */
+  function relearn(s, ok) {
+    const q = s.queue[s.i - 1];
+    if (q && q.relearn) { if (ok) s.relearned++; return; }
+    if (ok) s.correct++; else s.wrong++;
+    if (!ok && q) {
+      const again = q.generated ? Object.assign({}, q) : S65.Bank.present(S65.Bank.byId[q.id] || q);
+      again.relearn = true; again.rematchNote = 'Learning step: try it again';
+      const at = Math.min(s.queue.length, s.i + 3);
+      s.queue.splice(at, 0, again);
+    }
+  }
 
   S65.MODES = {
     career: {
@@ -22,9 +35,28 @@ window.S65 = window.S65 || {};
         return s;
       },
       next: nextFromQueue,
-      answer(s, ok) { ok ? s.correct++ : s.wrong++; return { end: s.i >= s.queue.length }; },
-      hud: (s) => meter('Score', s.correct, s.queue.length),
-      finish: (s) => ({ win: s.correct / s.queue.length >= 0.7, headline: `${s.correct}/${s.queue.length} correct`, bills: 0 }),
+      answer(s, ok) { relearn(s, ok); return { end: s.i >= s.queue.length }; },
+      hud: (s) => meter('Score', s.correct, s.base),
+      finish: (s) => ({ win: s.correct / s.base >= 0.7, headline: `${s.correct}/${s.base} correct${s.relearned ? ` · ${s.relearned} fixed on the re-ask` : ''}`, bills: 0 }),
+    },
+
+    review: {
+      name: 'Daily Review', icon: '🧠', host: 'hitman', tagline: 'Spaced-repetition reviews that are due today, so you remember them for good.',
+      desc: 'Only questions your memory schedule says are due, most overdue first. Misses come back again within the same session. Do this every day, before new material, and your memory curve stays flat.',
+      requires: () => S65.Learn.dueCount() > 0,
+      setup() {
+        const t = Date.now(); const st = S65.Store.state;
+        const keys = Object.entries(st.items).filter(([, it]) => it.seen && it.due <= t).sort((a, b) => a[1].due - b[1].due).slice(0, 20).map(([k]) => k);
+        const qs = keys.map((k) => {
+          if (k.startsWith('gen:')) return S65.Gen.generate(k.slice(4), (Math.random() * 2 ** 31) | 1);
+          return S65.Bank.byId[k] ? S65.Bank.present(S65.Bank.byId[k]) : null;
+        }).filter(Boolean);
+        return queueMode(qs);
+      },
+      next: nextFromQueue,
+      answer(s, ok) { relearn(s, ok); return { end: s.i >= s.queue.length }; },
+      hud: (s) => meter('Remembered', s.correct, s.base),
+      finish: (s) => ({ win: s.correct / Math.max(1, s.base) >= 0.8, headline: `${s.correct}/${s.base} remembered`, bills: s.base * 3 }),
     },
 
     rumble: {
@@ -191,5 +223,5 @@ window.S65 = window.S65 || {};
     },
   };
 
-  S65.MODE_ORDER = ['career', 'rumble', 'cage', 'million', 'hardcore', 'tag', 'perfect', 'rematch', 'endurance', 'lightning'];
+  S65.MODE_ORDER = ['career', 'review', 'rumble', 'cage', 'million', 'hardcore', 'tag', 'perfect', 'rematch', 'endurance', 'lightning'];
 })();

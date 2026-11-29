@@ -31,6 +31,8 @@ window.S65 = window.S65 || {};
       equipped: { arena: 'arena-civic', theme: 'theme-classic', belt: 'belt-gold', fx: 'fx-confetti', entrance: 'ent-spotlight', outfits: {} },
       records: { rumbleBest: 0, millionBest: 0, perfectBest: 0, hardcoreBest: 0, enduranceBest: 0 },
       daily: { date: '', list: [] },
+      cards: {},        // flashcard id -> SRS record
+      cardDay: { date: '', fresh: 0 },
       customQuestions: [],
       log: [],          // recent answers {t, qid, domain, ok} capped for trend charts
     };

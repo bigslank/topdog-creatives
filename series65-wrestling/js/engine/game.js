@@ -92,14 +92,22 @@ window.S65 = window.S65 || {};
       const top = exams.reduce((m, e) => Math.max(m, e.pct), 0);
       return [{ label: `Simulated exam ≥ ${pct(minPct)} with every domain ≥ ${pct(minDomain)}`, cur: best ? 'Done' : exams.length ? `best ${pct(top)}` : 'none yet', target: '1 exam', ok: !!best }];
     }
-    // consecutive most-recent exams, each a distinct fresh form
-    let run = 0;
-    const seeds = new Set();
+    const run = titleRun(exams, minPct, minDomain);
+    return [{ label: `Consecutive fresh simulations ≥ ${pct(minPct)}, every domain ≥ ${pct(minDomain)} (≤ ${Math.round(MAX_OVERLAP * 100)}% repeat questions)`, cur: run, target: count, ok: run >= count }];
+  }
+
+  /* Length of the current title run: most recent exams, each qualifying, each a distinct form,
+   * and each sharing at most MAX_OVERLAP of its questions with the other exams in the run. */
+  const MAX_OVERLAP = 0.25;
+  function titleRun(exams, minPct, minDomain) {
+    const qualifies = (e) => e.pct >= minPct && Object.values(e.per).every((p) => p.t === 0 || p.c / p.t >= minDomain);
+    const run = [];
     for (let i = exams.length - 1; i >= 0; i--) {
       const e = exams[i];
-      if (qualifies(e) && !seeds.has(e.seed)) { run++; seeds.add(e.seed); } else break;
+      if (!qualifies(e) || run.some((r) => r.seed === e.seed || S65.Learn.examOverlap(r, e) > MAX_OVERLAP)) break;
+      run.push(e);
     }
-    return [{ label: `Consecutive fresh simulations ≥ ${pct(minPct)}, every domain ≥ ${pct(minDomain)}`, cur: run, target: count, ok: run >= count }];
+    return run.length;
   }
 
   const RANKS = [
@@ -241,6 +249,7 @@ window.S65 = window.S65 || {};
         { id: 'mode', title: `Finish a ${S65.MODES[mode] ? S65.MODES[mode].name : mode}`, mode, target: 1, progress: 0, reward: 125 },
       ];
       list[2].target = Number(list[2].title.match(/\d+/)[0]);
+      if ((window.S65_CARDS || []).length) list.push({ id: 'cards', title: 'Review 15 memory flashcards', target: 15, progress: 0, reward: 100 });
       if (Object.keys(s.rematch).length >= 3) list.push({ id: 'rematch', title: 'Win 3 Championship Rematch questions', target: 3, progress: 0, reward: 125 });
       s.daily = { date: d, list };
       S65.Store.save();
@@ -258,10 +267,11 @@ window.S65 = window.S65 || {};
           if (c.id === 'rematch' && data.ok && data.q.rematchNote) c.progress++;
         }
         if (kind === 'match' && c.id === 'mode' && data.mode === c.mode) c.progress++;
+        if (kind === 'card' && c.id === 'cards') c.progress++;
         if (c.progress >= c.target) { c.done = true; c.progress = c.target; award(c.reward, `Daily challenge: ${c.title}`); }
       }
     },
   };
 
-  S65.Game = { REWARD, on, emit, award, spend, onAnswer, RANKS, rankIndex, checkRanks, titlesInJeopardy, TROPHIES, trophy, SHOP, buy, equip, Daily };
+  S65.Game = { titleRun, MAX_OVERLAP, REWARD, on, emit, award, spend, onAnswer, RANKS, rankIndex, checkRanks, titlesInJeopardy, TROPHIES, trophy, SHOP, buy, equip, Daily };
 })();

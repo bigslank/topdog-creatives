@@ -5,7 +5,11 @@ const root = path.join(__dirname, '..');
 global.window = global;
 const mem = {};
 global.localStorage = { getItem: (k) => mem[k] || null, setItem: (k, v) => { mem[k] = String(v); }, removeItem: (k) => { delete mem[k]; } };
-const files = ['config/exam', 'config/roster', 'data/q_econ', 'data/q_econ2', 'data/q_veh', 'data/q_veh2', 'data/q_rec', 'data/q_rec2', 'data/q_law', 'data/q_law2', 'data/notes',
+const fs = require('fs');
+const dataFiles = fs.readdirSync(path.join(root, 'js/data')).filter((f) => /^(q_.*|cards)\.js$/.test(f)).map((f) => 'data/' + f.replace(/\.js$/, ''));
+// every data file must also be loaded by index.html
+const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const files = ['config/exam', 'config/roster', ...dataFiles, 'data/notes',
   'engine/store', 'engine/validate', 'engine/generators', 'engine/bank', 'engine/learning', 'engine/game', 'engine/modes'];
 files.forEach((f) => require(path.join(root, 'js', f + '.js')));
 
@@ -31,6 +35,19 @@ test('validator rejects bad items', () => {
 });
 test('shuffled presentation keeps the same correct answer text', () => {
   for (const q of S65.Bank.all) { const p = S65.Bank.present(q, 12345); assert.strictEqual(p.choices[p.answer], q.choices[q.answer], q.id); }
+});
+
+test('index.html loads every question/card file', () => { for (const f of dataFiles) assert(html.includes(`js/${f}.js`), f); });
+test('no duplicate stems across the bank', () => {
+  const norm = (t) => t.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const seen = new Map(); const dups = [];
+  for (const q of S65.Bank.all) { const k = norm(q.stem); if (seen.has(k)) dups.push(`${seen.get(k)} = ${q.id}`); else seen.set(k, q.id); }
+  assert.deepStrictEqual(dups, []);
+});
+test('flashcards are well-formed', () => {
+  const c = window.S65_CARDS || [];
+  assert.strictEqual(new Set(c.map((x) => x.id)).size, c.length);
+  for (const x of c) assert(x.front && x.back && S65.domain(x.domain), x.id);
 });
 
 console.log('Generators');
@@ -134,12 +151,48 @@ test('economy never goes negative and shop rejects unaffordable purchases', () =
   S65.Game.award(3000); assert(S65.Game.buy('belt-diamond')); assert.strictEqual(S65.Store.state.bills, 500); assert.strictEqual(S65.Store.state.equipped.belt, 'belt-diamond');
 });
 
+test('title run rejects exams that repeat too many questions', () => {
+  const G = S65.Game;
+  const ids = (from, n) => Array.from({ length: n }, (_, i) => `Q${from + i}`);
+  const ex = (items) => ({ seed: Math.random(), pct: 0.9, complete: true, official: true, per: { ECON: { c: 20, t: 20 } }, items });
+  assert.strictEqual(G.titleRun([ex(ids(0, 100)), ex(ids(100, 100)), ex(ids(200, 100))], 0.85, 0.75), 3);
+  assert.strictEqual(G.titleRun([ex(ids(0, 100)), ex(ids(50, 100)), ex(ids(200, 100))], 0.85, 0.75), 2, 'oldest exam repeats 50% of the middle one, so the run stops at 2');
+});
+
+console.log('Memory');
+test('flashcard SRS: again comes back soon, good/easy push out', () => {
+  S65.Store.reset();
+  const c = (window.S65_CARDS || [])[0]; if (!c) return;
+  S65.Learn.gradeCard(c.id, 0); assert(S65.Learn.cardRec(c.id).due - Date.now() < 10 * 60000);
+  S65.Learn.gradeCard(c.id, 2); S65.Learn.gradeCard(c.id, 2); S65.Learn.gradeCard(c.id, 3);
+  assert(S65.Learn.cardRec(c.id).interval >= 7);
+});
+test('missed career questions come back once in the same match without changing the score', () => {
+  S65.Store.reset(); S65.Bank.build();
+  const M = S65.MODES.career; const s = M.setup({});
+  const first = M.next(s); M.answer(s, false);
+  assert.strictEqual(s.queue.length, s.base + 1);
+  const re = s.queue.find((q) => q.relearn); assert(re && re.id === first.id && re.choices[re.answer] === first.choices[first.answer]);
+  while (M.next(s)) M.answer(s, true);
+  assert.strictEqual(s.correct, s.base - 1); assert.strictEqual(s.relearned, 1);
+});
+test('daily review serves only due items', () => {
+  S65.Store.reset(); S65.Bank.build();
+  const q = S65.Bank.all[5]; S65.Learn.record(q, false, 1000); S65.Store.state.items[q.srsKey].due = Date.now() - 1000;
+  const s = S65.MODES.review.setup(); assert.strictEqual(s.queue.length, 1); assert.strictEqual(s.queue[0].id, q.id);
+});
+test('study plan paces new questions to finish two weeks before the exam', () => {
+  S65.Store.reset(); const d = new Date(Date.now() + 44 * 86400000); S65.Store.state.settings.examDate = S65.Store.today(d);
+  const p = S65.Learn.plan(); assert(p.newPerDay >= Math.ceil(p.unseen / 31) && p.newPerDay <= Math.ceil(p.unseen / 29) + 1, p.newPerDay);
+});
+
 console.log('Modes');
 test('every mode sets up and produces a valid first question', () => {
   S65.Store.reset(); S65.Bank.build();
   S65.Learn.record(S65.Bank.all[3], false, 1000);
   for (const k of S65.MODE_ORDER) {
     const M = S65.MODES[k];
+    if (M.requires && !M.requires()) continue;
     const s = M.setup({});
     const q = M.next(s);
     assert(q, k);

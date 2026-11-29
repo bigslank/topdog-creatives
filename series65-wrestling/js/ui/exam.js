@@ -115,7 +115,7 @@ window.S65 = window.S65 || {};
       // Record each scored response into analytics / rematch file (exams don't move SRS intervals or award per-answer bills)
       for (const { q, chosen } of results) S65.Game.onAnswer(q, chosen === q.answer, { exam: true, ms: 0 });
       const official = !A.interrupted;
-      const rec = { date: Date.now(), seed: A.seed, correct: sc.correct, scored: sc.scored, pct: sc.pct, passed: sc.passed, per: sc.per, seconds: Math.round(A.elapsed), complete: true, official, timeUp };
+      const rec = { date: Date.now(), seed: A.seed, correct: sc.correct, scored: sc.scored, pct: sc.pct, passed: sc.passed, per: sc.per, seconds: Math.round(A.elapsed), complete: true, official, timeUp, items: A.items.filter((q) => !q.generated).map((q) => q.id) };
       st().exams.push(rec);
       const G = S65.Game;
       let bills = G.award(G.REWARD.examComplete, 'Full exam completed');
@@ -138,7 +138,7 @@ window.S65 = window.S65 || {};
     const E = S65.EXAM;
     const c = E.championship;
     const exams = st().exams.filter((e) => e.complete && e.official !== false);
-    let run = 0; for (let i = exams.length - 1; i >= 0; i--) { const e = exams[i]; if (e.pct >= c.minPct && Object.values(e.per).every((p) => !p.t || p.c / p.t >= c.minDomainPct)) run++; else break; }
+    const run = Math.min(c.examsInARow, S65.Game.titleRun(exams, c.minPct, c.minDomainPct));
     const P = U().pct;
     el.innerHTML = `${U().arenaHTML(st().player.partner || 'mentor', 'deadman', sc.passed ? 'THE AUDITOR FALLS!' : 'THE AUDITOR STANDS')}
       <div class="card ${sc.passed ? 'gold' : 'red'}" style="margin-top:14px"><div class="result-hero">
