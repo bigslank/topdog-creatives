@@ -1128,15 +1128,15 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Quantitative Methods",
     concept: "descriptive-statistics",
     difficulty: 2,
-    stem: "A fund's annual returns over five years were 3%, 7%, 7%, 9% and 14%. Which statement is correct?",
+    stem: "A fund's annual returns over six years were 1%, 3%, 3%, 8%, 11% and 16%. Which statement is correct?",
     choices: [
-      "The mean is 8%, the mode is 9%, and the range is 11%.",
-      "The mean is 7%, the mode is 7%, and the range is 14%.",
-      "The mean is 8%, the mode is 7%, and the range is 11%.",
-      "The mean is 8%, the median is 9%, and the range is 17%."
+      "Mean 7%, median 3%, mode 5.5%, range 15%",
+      "Mean 5.5%, median 7%, mode 3%, range 16%",
+      "Mean 7%, median 5.5%, mode 3%, range 15%",
+      "Mean 7%, median 8%, mode 3%, range 13%"
     ],
     answer: 2,
-    explanation: "Mean = (3 + 7 + 7 + 9 + 14) ÷ 5 = 40 ÷ 5 = 8%. The mode is the most frequent value, 7% (which here is also the median, the middle value). The range is highest minus lowest: 14% − 3% = 11%.",
+    explanation: "Mean = (1 + 3 + 3 + 8 + 11 + 16) ÷ 6 = 42 ÷ 6 = 7%. With an even number of values, the median is the average of the two middle values: (3% + 8%) ÷ 2 = 5.5%. The mode is the most frequent value, 3%. The range is 16% − 1% = 15%. Swapping median and mode, or using only one middle value, are the common mistakes.",
     ref: "Mean, median, mode and range"
   },
   {
