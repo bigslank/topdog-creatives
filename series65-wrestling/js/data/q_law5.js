@@ -6,16 +6,16 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Administrator Powers",
     concept: "administrator-powers",
     difficulty: 1,
-    stem: "Under the Uniform Securities Act, which of the following may the state Administrator do on its own authority, without going to court?",
+    stem: "Members of the Administrator's staff arrive without advance notice to examine a registered investment adviser's books and records. Under the Uniform Securities Act, which statement is correct?",
     choices: [
-      "Issue a permanent injunction ordering an unregistered broker-dealer to stop doing business in the state",
-      "Arrest and detain an agent who is suspected of committing securities fraud",
-      "Find a person guilty of a securities crime and impose a criminal sentence",
-      "Issue a subpoena requiring a person to testify and produce books and records"
+      "The adviser may refuse entry unless the Administrator first obtains a search warrant from a court",
+      "Examinations may be conducted only once a year, and only after at least 30 days' written notice to the adviser",
+      "Only the SEC may examine an adviser's records; the Administrator must rely on reports filed by the adviser",
+      "The records are subject to reasonable periodic, special or other examinations at any time, within or outside the state"
     ],
     answer: 3,
-    explanation: "The Administrator has administrative powers: it may investigate, issue subpoenas, issue cease and desist orders, and deny, suspend or revoke registrations. Injunctions come only from a court, arrests are made by law enforcement, and criminal guilt and sentencing are decided by a court after a prosecution.",
-    ref: "Uniform Securities Act — Administrator's investigative and enforcement powers"
+    explanation: "The Act makes a registrant's required records subject at any time to reasonable periodic, special or other examinations by the Administrator's representatives, within or outside the state, as the Administrator considers necessary or appropriate in the public interest. No warrant, advance notice or annual limit applies, and state-registered advisers are examined by the state, not the SEC.",
+    ref: "Uniform Securities Act — examination of registrants' records"
   },
   {
     id: "LAW-297",
@@ -395,7 +395,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     id: "LAW-319",
     domain: "LAW",
     topic: "Administrator Powers",
-    concept: "registration-cancellation-withdrawal",
+    concept: "registration-cancellation",
     difficulty: 1,
     stem: "Mail sent to a registered investment adviser is returned as undeliverable, and after a reasonable search the Administrator cannot locate the firm. Under the Uniform Securities Act, the appropriate action is to:",
     choices: [
@@ -412,7 +412,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     id: "LAW-320",
     domain: "LAW",
     topic: "Administrator Powers",
-    concept: "registration-cancellation-withdrawal",
+    concept: "registration-cancellation",
     difficulty: 2,
     stem: "Under the Uniform Securities Act, the Administrator may cancel a registration (a non-punitive action) when the registrant:\nI. Is no longer in existence\nII. Has ceased to do business as a registrant\nIII. Has been adjudicated mentally incompetent\nIV. Has willfully violated the Act",
     choices: [
@@ -429,7 +429,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     id: "LAW-321",
     domain: "LAW",
     topic: "Administrator Powers",
-    concept: "registration-cancellation-withdrawal",
+    concept: "withdrawal-of-registration",
     difficulty: 2,
     stem: "An agent files a request to withdraw his registration. No revocation or suspension proceeding is pending, and none is started. Under the Uniform Securities Act, the withdrawal generally becomes effective:",
     choices: [
@@ -446,18 +446,18 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     id: "LAW-322",
     domain: "LAW",
     topic: "Administrator Powers",
-    concept: "registration-cancellation-withdrawal",
-    difficulty: 3,
-    stem: "An investment adviser's withdrawal from registration became effective 8 months ago with no proceeding pending. The Administrator now discovers that the firm defrauded clients before it withdrew. Under the Uniform Securities Act, the Administrator:",
+    concept: "registration-cancellation",
+    difficulty: 2,
+    stem: "Which statement correctly distinguishes cancellation of a registration from revocation under the Uniform Securities Act?",
     choices: [
-      "Has no authority, because the firm is no longer registered and so is outside the Administrator's jurisdiction entirely",
-      "May act only if the withdrawal request was filed within 30 days after the fraud was committed",
-      "Must refer the matter to the SEC, which alone has jurisdiction over firms that are no longer registered",
-      "May still start a revocation or suspension proceeding, since it has one year after a withdrawal takes effect to do so"
+      "Cancellation is a disciplinary sanction for willful violations, while revocation is used when a registrant has simply ceased to do business",
+      "Cancellation and revocation are identical, except that cancellation may be entered only by a court after a hearing on the merits",
+      "Cancellation applies only to securities registrations, while revocation applies only to registrations of broker-dealers and agents",
+      "Cancellation is a non-punitive action used, for example, when a registrant no longer exists or cannot be located; revocation is a disciplinary sanction"
     ],
     answer: 3,
-    explanation: "Withdrawal is not an escape route. When a withdrawal becomes effective with no proceeding pending, the Administrator may still institute a revocation or suspension proceeding within one year after the withdrawal became effective. Eight months is within that window.",
-    ref: "Uniform Securities Act — withdrawal from registration"
+    explanation: "Cancellation involves no finding of wrongdoing: it is used when a registrant no longer exists, has ceased to do business, cannot be located after a reasonable search, or has been adjudicated mentally incompetent. Revocation is a disciplinary order that requires a statutory ground (such as a willful violation) and a public-interest finding. The Administrator, not a court, enters both.",
+    ref: "Uniform Securities Act — cancellation vs. revocation"
   },
   {
     id: "LAW-323",
@@ -1058,41 +1058,41 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     id: "LAW-358",
     domain: "LAW",
     topic: "Offer and Sale",
-    concept: "offer-and-sale-definitions",
+    concept: "offer-sale-definitions",
     difficulty: 2,
-    stem: "Under the Uniform Securities Act, which of the following is considered an offer and sale of a security?",
+    stem: "Shareholders of a corporation vote, as provided in its charter, on a proposed merger in which they would receive shares of the acquiring company. Under the Uniform Securities Act, the acts incident to this class vote are:",
     choices: [
-      "A bona fide pledge of stock as collateral for a loan",
-      "A stockholder vote on a proposed merger",
-      "A gift of nonassessable stock to a relative",
-      "A gift of assessable stock"
+      "An offer and sale of the acquiring company's shares to every shareholder who votes",
+      "An offer, but not a sale, until the merger is completed",
+      "A sale only for shareholders who vote in favor of the merger",
+      "Not considered an offer or sale of a security"
     ],
     answer: 3,
-    explanation: "The Act specifically treats a gift of assessable stock as involving an offer and sale, because the recipient may be required to pay assessments. A gift of ordinary nonassessable stock involves nothing of value, and bona fide pledges and class votes on mergers are expressly excluded from the definitions of offer and sale.",
-    ref: "Uniform Securities Act — definitions of offer and sale"
+    explanation: "The Act excludes from the definitions of offer and sale any act incident to a class vote by stockholders, under the charter or the applicable corporation statute, on a merger, consolidation, reclassification of securities or sale of corporate assets in exchange for securities of another corporation. How an individual shareholder votes does not change this.",
+    ref: "Uniform Securities Act — class votes on mergers excluded from offer and sale"
   },
   {
     id: "LAW-359",
     domain: "LAW",
     topic: "Offer and Sale",
-    concept: "offer-and-sale-definitions",
+    concept: "offer-sale-definitions",
     difficulty: 1,
-    stem: "A company gives one free share of its common stock as a bonus to each investor who buys its bonds. Under the Uniform Securities Act, the bonus shares are:",
+    stem: "On Monday, a customer signs a binding agreement to buy shares from a broker-dealer, with payment and delivery due the following week. Under the Uniform Securities Act, a sale occurred:",
     choices: [
-      "A gift, and therefore not subject to the Act's registration requirements",
-      "A stock dividend, and therefore not considered a sale",
-      "Exempt, because investors pay nothing extra to receive them",
-      "Considered part of the purchase, and offered and sold for value"
+      "Only when the customer pays for the shares, because a sale requires payment of the full purchase price",
+      "Only when the shares are delivered to the customer's account and the customer receives a confirmation",
+      "Only when the customer later resells the shares, because that is when the investment is disposed of",
+      "On Monday, because a sale includes every contract of sale of, or contract to sell, a security for value"
     ],
     answer: 3,
-    explanation: "Any security given or delivered with, or as a bonus on account of, a purchase of securities or anything else is considered part of the subject of the purchase and to have been offered and sold for value. The bonus common stock must therefore be registered or exempt along with the bonds.",
-    ref: "Uniform Securities Act — bonus securities"
+    explanation: "Under the Act, \"sale\" or \"sell\" includes every contract of sale of, contract to sell, or disposition of, a security or interest in a security for value. The binding agreement on Monday is a sale even though payment and delivery come later.",
+    ref: "Uniform Securities Act — definition of sale"
   },
   {
     id: "LAW-360",
     domain: "LAW",
     topic: "Offer and Sale",
-    concept: "offer-and-sale-definitions",
+    concept: "offer-sale-definitions",
     difficulty: 2,
     stem: "An issuer sells units consisting of bonds with attached warrants that may be exercised to buy the issuer's common stock. Under the Uniform Securities Act, the offer of the warrants:",
     choices: [
@@ -1109,7 +1109,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     id: "LAW-361",
     domain: "LAW",
     topic: "Offer and Sale",
-    concept: "offer-and-sale-definitions",
+    concept: "offer-sale-definitions",
     difficulty: 2,
     stem: "Each of the following involves an offer or sale of a security under the Uniform Securities Act EXCEPT:",
     choices: [
@@ -1126,18 +1126,18 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     id: "LAW-362",
     domain: "LAW",
     topic: "Offer and Sale",
-    concept: "offer-and-sale-definitions",
+    concept: "offer-sale-definitions",
     difficulty: 1,
-    stem: "An investor pledges shares she owns as collateral for a bank loan, in a bona fide transaction. Under the Uniform Securities Act, the pledge:",
+    stem: "An agent mails a letter to a prospective customer urging her to buy shares of a new issue. She ignores the letter and buys nothing. Under the Uniform Securities Act, has an offer been made?",
     choices: [
-      "Is a sale that requires the shares to be registered",
-      "Is an offer, but not a sale, of the shares",
-      "Is not considered a sale or offer of the shares",
-      "Is a sale only if the loan amount exceeds the value of the shares"
+      "No, because an offer is made under the Act only when the customer accepts it and a sale results",
+      "No, because written solicitations sent by mail are treated as advertising rather than as offers",
+      "Yes, because an offer includes every attempt to dispose of, or solicitation of an offer to buy, a security for value",
+      "Only if the agent followed up with a telephone call or meeting"
     ],
     answer: 2,
-    explanation: "The definitions of offer and sale exclude a bona fide pledge or loan of securities. No registration issue arises from the pledge itself; if the lender later sells the collateral, that is a separate transaction, generally exempt as a sale by a bona fide pledgee.",
-    ref: "Uniform Securities Act — pledges excluded from sale"
+    explanation: "\"Offer\" includes every attempt or offer to dispose of, or solicitation of an offer to buy, a security for value. The letter is an offer even though no sale resulted, so the security and the agent must be registered or exempt when the letter is sent.",
+    ref: "Uniform Securities Act — definition of offer"
   },
   {
     id: "LAW-363",
@@ -1553,16 +1553,16 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Federal Securities Laws",
     concept: "investment-advisers-act-of-1940",
     difficulty: 3,
-    stem: "Under the Investment Advisers Act of 1940, an adviser may use the title \"investment counsel\" only if:",
+    stem: "Under the SEC's code of ethics rule for SEC-registered investment advisers, the adviser's access persons generally must:",
     choices: [
-      "It has been registered with the SEC for at least 5 years without any disciplinary history and has filed all required annual amendments to its Form ADV",
-      "It is also registered as a broker-dealer",
-      "Its principal business is acting as an investment adviser and a substantial part of that business is providing investment supervisory services",
-      "At least one of its principals is a licensed attorney"
+      "Avoid owning any individual securities, holding only mutual funds and bank deposits in their personal accounts",
+      "Report only those personal trades that exceed $10,000, and only when the same security is held in client accounts",
+      "Obtain preapproval before buying securities in an IPO or a limited offering, and report their personal holdings and transactions",
+      "Submit every personal trade to the SEC for approval at least one business day before it is placed"
     ],
     answer: 2,
-    explanation: "Section 208 restricts the term \"investment counsel\" to a person whose principal business is acting as an investment adviser and a substantial portion of whose business consists of rendering investment supervisory services (continuous advice based on each client's individual needs). Length of registration, broker-dealer status or a law license is not the test.",
-    ref: "Investment Advisers Act of 1940 — Section 208"
+    explanation: "Rule 204A-1 requires an SEC-registered adviser's code of ethics to require access persons to report their securities holdings (initially and annually) and their transactions (quarterly), and to obtain preapproval before acquiring securities in an IPO or a limited offering. It does not ban personal investing, set a dollar threshold for reporting, or involve SEC preclearance.",
+    ref: "Investment Advisers Act of 1940 — Rule 204A-1 (code of ethics)"
   },
   {
     id: "LAW-388",
@@ -1774,15 +1774,15 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Federal vs. State Registration",
     concept: "federal-vs-state-roles",
     difficulty: 3,
-    stem: "A federal covered adviser has no place of business in State K and has had 4 clients who are residents of State K during the preceding 12 months. Under NSMIA, State K:",
+    stem: "Which of the following are federal covered securities under NSMIA?\nI. Common stock listed on a national securities exchange\nII. Shares of an open-end investment company registered under the Investment Company Act of 1940\nIII. Securities sold in a Rule 506 offering under Regulation D\nIV. Stock sold only to residents of one state and registered there by qualification",
     choices: [
-      "May not require the adviser to make a notice filing",
-      "May require the adviser to register as a state investment adviser",
-      "May require a notice filing and fee",
-      "May require a notice filing only if the clients are individuals"
+      "I, II and III only",
+      "I and II only",
+      "II, III and IV only",
+      "I, II, III and IV"
     ],
     answer: 0,
-    explanation: "NSMIA's national de minimis standard prohibits a state from requiring a federal covered adviser to register or make a notice filing if the adviser has no place of business in the state and has had fewer than 6 clients resident there during the preceding 12 months. With 4 clients and no office, no notice filing may be required, though the state's antifraud authority still applies.",
-    ref: "NSMIA — national de minimis standard for federal covered advisers"
+    explanation: "NSMIA defines federal covered securities to include exchange-listed securities, securities of registered investment companies and securities sold under Rule 506, among others, and states may not require them to be registered. An intrastate offering registered by qualification is not a federal covered security, which is exactly why the state reviews it.",
+    ref: "NSMIA — federal covered securities"
   }
 ]);
