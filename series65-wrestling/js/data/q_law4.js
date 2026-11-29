@@ -8,9 +8,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An agent recommends a speculative, illiquid limited partnership to a 78-year-old widow who depends on her account for living expenses and listed preservation of capital as her objective. She signs the subscription documents. Under NASAA model rules, the recommendation is:",
     choices: [
-      "An unethical practice, because the agent lacked reasonable grounds to believe the investment was suitable for her objectives, financial situation and needs",
+      "An unethical practice, because the agent lacked reasonable grounds to believe it was suitable for her",
       "Permissible, because the partnership interests are registered in the state",
-      "Permissible, because the customer signed the subscription documents and accepted the risks",
+      "Permissible, because the customer signed the subscription documents and thereby accepted the risks",
       "A violation only if the partnership later loses money"
     ],
     answer: 0,
@@ -62,7 +62,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "A diversified growth stock fund for a 30-year-old with a high income and a long time horizon",
       "High-grade bonds for a retired couple seeking current income and preservation of capital",
       "A broad-market index fund for a young professional saving for retirement decades away",
-      "Writing uncovered call options for a 70-year-old retiree with modest savings who needs steady income"
+      "Writing uncovered calls for a 70-year-old retiree with modest savings who needs steady income"
     ],
     answer: 3,
     explanation: "Writing uncovered calls exposes the writer to theoretically unlimited losses, which is clearly inconsistent with a retiree of modest means who needs steady income. Each of the other recommendations matches the customer's time horizon, risk tolerance and objective. Suitability always compares the product's risks with the customer's profile.",
@@ -77,8 +77,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "In deciding whether trading in a customer's account amounts to churning, regulators focus primarily on:",
     choices: [
       "Whether the customer ended the year with a profit",
-      "Whether the size and frequency of transactions are excessive in light of the account's character, the customer's objectives and financial resources",
-      "Whether the trades were in exchange-listed securities",
+      "Whether trading is excessive in size and frequency given the account's character and objectives",
+      "Whether the trades were in exchange-listed securities rather than in thinly traded over-the-counter stocks",
       "How many different securities the account held during the year"
     ],
     answer: 1,
@@ -93,8 +93,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "An agent does not have discretion over a customer's account, but the customer approves every trade the agent recommends without question. Over a year the agent recommends dozens of round trips, and the commissions equal a large share of the account's value. Which statement is accurate?",
     choices: [
-      "The trading may still be churning, because the agent effectively controlled trading through recommendations the customer routinely followed",
-      "It cannot be churning, because churning requires written discretionary authority",
+      "It may still be churning, because the agent effectively controlled the account's trading",
+      "It cannot be churning, because churning requires that the agent hold written discretionary authority",
       "It cannot be churning, because the customer approved each transaction",
       "It is churning only if the customer files a written complaint with the Administrator"
     ],
@@ -110,9 +110,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "Which situation is generally described as 'reverse churning'?",
     choices: [
-      "Moving a client who rarely trades into a wrap fee account whose bundled fee far exceeds what the client would pay in commissions",
+      "Putting a client who rarely trades into a wrap account whose fee far exceeds likely commissions",
       "Trading a discretionary account frequently to generate commissions",
-      "Switching a client among mutual fund families so that new sales charges are paid",
+      "Switching a client among mutual fund families so that the client pays new front-end sales charges each time",
       "Buying a security for one's own account ahead of a large client order"
     ],
     answer: 0,
@@ -128,8 +128,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An agent recommends that a customer sell shares of one mutual fund family and buy a similar fund in a different family, which causes the customer to pay a new front-end sales charge. The new fund has a similar objective and no lower costs. This is BEST described as:",
     choices: [
       "Acceptable rebalancing, as long as both funds are registered",
-      "An unethical switching practice, because it generates sales charges without a corresponding benefit to the customer",
-      "Acceptable, because front-end sales charges are disclosed in the prospectus",
+      "An unethical switching practice that generates sales charges without benefit to the customer",
+      "Acceptable, because the front-end sales charges on both funds are fully disclosed in each prospectus",
       "Acceptable, because the customer keeps the same investment objective"
     ],
     answer: 1,
@@ -144,9 +144,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "Under NASAA model rules, which statement correctly compares the discretionary authority rules for agents and investment advisers?",
     choices: [
-      "Both agents and investment advisers may rely on oral authority for up to 10 business days after the first discretionary trade",
+      "Both may rely on oral discretionary authority, provided written authority is obtained within 10 business days after the first discretionary trade",
       "Neither agents nor investment advisers need written discretionary authority if the customer later ratifies the trades",
-      "An agent must generally obtain written discretionary authority before exercising discretion, while an investment adviser may rely on oral authority if written authority is obtained within 10 business days after the first discretionary trade",
+      "Agents need prior written authority; advisers may use oral authority if written authority follows within 10 business days of the first trade",
       "An investment adviser must obtain written authority before the first trade, while an agent has 10 business days"
     ],
     answer: 2,
@@ -163,7 +163,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Which security to buy or sell",
       "Whether to buy or to sell",
-      "How many shares to buy or sell",
+      "How many shares or units of the security to buy or sell",
       "The time or price at which an order is executed"
     ],
     answer: 3,
@@ -179,7 +179,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A client has given an investment adviser written discretionary authority over her account. Which statement is accurate?",
     choices: [
       "The client may not revoke the authority until the contract term ends",
-      "Each discretionary trade must still be suitable for the client's objectives and financial situation",
+      "Each discretionary trade must still be suitable for the client",
       "The adviser no longer needs to keep records of trades in the account",
       "The adviser may withdraw funds from the account to pay itself any fee it considers fair"
     ],
@@ -198,7 +198,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Monday the 16th",
       "Wednesday the 18th",
       "Saturday the 14th",
-      "Friday the 13th"
+      "Wednesday the 11th"
     ],
     answer: 1,
     explanation: "The 10-business-day clock starts after the first transaction placed under oral authority, not after the oral grant. Counting business days after Wednesday the 4th: Thursday 5, Friday 6, Monday 9, Tuesday 10, Wednesday 11, Thursday 12, Friday 13, Monday 16, Tuesday 17, Wednesday 18. Monday the 16th is what you get by counting from the oral grant, and Saturday the 14th counts calendar days instead of business days.",
@@ -213,9 +213,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A customer's husband calls the customer's agent and tells him to sell stock in his wife's individual account. The agent has no written trading authorization from the wife. Executing the order would be:",
     choices: [
       "Permissible, because spouses may trade each other's accounts",
-      "Permissible, as long as the agent confirms the trade with the wife afterward",
+      "Permissible, as long as the agent confirms the trade with the wife by phone shortly afterward",
       "Permissible, because the agent is not exercising discretion",
-      "An unethical practice, because orders from a third party require written third-party trading authorization from the account owner"
+      "Unethical without written third-party trading authorization from the wife"
     ],
     answer: 3,
     explanation: "Executing a transaction without authorization from the customer is an unethical practice. Before accepting orders from anyone other than the account owner, including a spouse, the firm needs written third-party trading authorization (such as a power of attorney). Confirming afterward does not make an unauthorized trade authorized.",
@@ -231,7 +231,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Permissible, because the agent acted in the customer's best interest",
       "Permissible, because a sale does not require authorization the way a purchase does",
-      "Unauthorized trading, an unethical practice even though the agent meant to help the customer",
+      "Unauthorized trading, which is unethical despite the agent's good intentions",
       "Permissible, if the stock in fact declined after the sale"
     ],
     answer: 2,
@@ -249,7 +249,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "The trade is acceptable because the client approved the security",
       "The trade is acceptable because the IAR has a fiduciary duty to seek the best result",
       "The trade is acceptable because only time and price were changed",
-      "The IAR exercised unauthorized discretion as to amount, which is an unethical practice"
+      "The IAR exercised unauthorized discretion as to amount, an unethical practice"
     ],
     answer: 3,
     explanation: "Choosing the amount of a trade is an exercise of discretion, just like choosing the security or the action. In a nondiscretionary account the extra 200 shares were never authorized. Changing the quantity is not a time-and-price decision.",
@@ -265,8 +265,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Permissible, because interest will be paid",
       "Permissible, if the loan is documented by a promissory note",
-      "Permissible, because the client has known the IAR for many years",
-      "An unethical practice, because the client is not a broker-dealer, an affiliate of the adviser or a financial institution in the business of lending"
+      "Permissible, because the client has known the IAR for many years and agreed to the loan in writing",
+      "An unethical practice, because the client is not a lending institution, broker-dealer or affiliate of the adviser"
     ],
     answer: 3,
     explanation: "NASAA prohibits an adviser or IAR from borrowing money or securities from a client unless the client is a broker-dealer, an affiliate of the adviser, or a financial institution engaged in the business of lending. A retired individual fits none of these, so interest, documentation or a long relationship do not make the loan acceptable.",
@@ -281,7 +281,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Under NASAA model rules, an investment adviser may borrow money from a client that is:\nI. A broker-dealer\nII. An affiliate of the investment adviser\nIII. A financial institution engaged in the business of lending funds\nIV. A wealthy individual who signs a written loan agreement",
     choices: [
       "I and III only",
-      "II and IV only",
+      "II, III and IV only",
       "I, II and III only",
       "I, II, III and IV"
     ],
@@ -298,9 +298,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "From which of the following customers could an agent most clearly borrow money without engaging in an unethical practice?",
     choices: [
       "A customer who signs a promissory note at a market rate of interest",
-      "A customer that is a bank engaged in the business of lending, on its customary terms",
+      "A customer that is a bank in the lending business, on its customary terms",
       "A customer whose account the agent manages with discretion",
-      "Any customer, provided the loan is repaid within 30 days"
+      "Any customer, provided the loan is repaid in full within 30 days with interest"
     ],
     answer: 1,
     explanation: "Borrowing from customers is generally an unethical practice, but borrowing from a customer that is a lending institution, made in the ordinary course of its business, is a recognized exception. A promissory note, a short repayment period or a discretionary relationship do not create an exception, and the discretionary relationship makes the conflict worse.",
@@ -315,9 +315,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An investment adviser that is not a financial institution lends $5,000 to an unaffiliated advisory client so the client can meet a margin call. Under NASAA model rules, the loan is:",
     choices: [
       "Permissible, because it prevents a forced sale of the client's securities",
-      "Permissible, if the adviser charges a market rate of interest",
+      "Permissible, if the adviser charges a market rate of interest and documents the loan with a signed note",
       "Permissible, if the loan is disclosed in Form ADV",
-      "An unethical practice, because an adviser may lend to a client only if the adviser is a financial institution in the lending business or the client is an affiliate"
+      "An unethical practice, because the adviser is not a lending institution and the client is not an affiliate"
     ],
     answer: 3,
     explanation: "The NASAA rule makes it unethical for an adviser to lend money to a client unless the adviser is a financial institution engaged in lending or the client is an affiliate of the adviser. Neither applies here. Good intentions, market-rate interest and disclosure do not create an exception.",
@@ -348,9 +348,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "An IAR describes a corporate bond to a client as “guaranteed.” The bond's indenture shows that the issuer's parent company has unconditionally guaranteed payment of principal and interest. Which statement is accurate?",
     choices: [
-      "The statement is always prohibited, because no security may ever be called guaranteed",
+      "The statement is always prohibited, because no corporate security may ever be described as guaranteed",
       "The statement is acceptable only if the Administrator has approved the guarantee",
-      "The statement can be acceptable because a third party guarantees payment, but the IAR must not suggest that the bond's market value is protected",
+      "Acceptable if accurate, since the parent guarantees payment, but not as to market value",
       "The statement means the client cannot lose money on the bond"
     ],
     answer: 2,
@@ -366,8 +366,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An agent tells a customer, “This offering is registered with the state, so the Administrator has found it to be a sound investment.” This statement is:",
     choices: [
       "Permissible, because the offering really is registered",
-      "Prohibited, because registration does not mean the Administrator has passed on the merits of the security",
-      "Permissible, if the offering was registered by qualification",
+      "Prohibited, because registration is not a finding on the merits",
+      "Permissible, if the offering was registered by qualification rather than by coordination",
       "Permissible, if the customer is an accredited investor"
     ],
     answer: 1,
@@ -383,8 +383,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An agent promotes a bond fund by stressing its high yield and leaves out that it invests mainly in below-investment-grade bonds and has recently cut its distributions. Everything the agent said is literally true. This is:",
     choices: [
       "Permissible, because no untrue statement was made",
-      "An unethical and fraudulent practice, because omitting material facts made the statements misleading",
-      "Permissible, because the information is in the prospectus",
+      "Fraudulent, because omitting material facts made the statements misleading",
+      "Permissible, because the credit quality and distribution history appear in the prospectus",
       "Permissible, if the customer did not ask about credit quality"
     ],
     answer: 1,
@@ -400,7 +400,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An agent who has no money in a customer's account tells the customer, “If this account loses money, I'll cover half of the loss.” This is:",
     choices: [
       "Permissible, because the agent is not sharing in profits",
-      "Prohibited, because the agent is guaranteeing and sharing in losses without a proportionate contribution and the required written authorizations",
+      "Prohibited, because it is a guarantee against loss",
       "Permissible, if the agent tells the branch manager orally",
       "Permissible, because it benefits the customer"
     ],
@@ -416,7 +416,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "As generally tested, an agent who shares in a joint account with a member of the agent's immediate family:",
     choices: [
-      "Still needs the employing firm's written approval, but the sharing need not be in proportion to the agent's contribution",
+      "Still needs written approval, but sharing need not be proportionate to the agent's contribution",
       "Needs no approvals of any kind because family accounts are exempt",
       "Must share strictly in proportion to the agent's contribution and needs the Administrator's approval",
       "Is prohibited from sharing because family accounts create a conflict of interest"
@@ -429,18 +429,18 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     id: "LAW-221",
     domain: "LAW",
     topic: "Unethical Practices — Agents",
-    concept: "sharing-in-accounts",
+    concept: "time-and-price-discretion",
     difficulty: 2,
-    stem: "An agent wants to share in the profits and losses of a non-family customer's account. Which of the following are generally required?\nI. Written authorization from the customer\nII. Written authorization from the employing broker-dealer\nIII. Approval from the state Administrator\nIV. Sharing in proportion to the agent's contribution to the account",
+    stem: "On Monday morning a customer tells her agent, who has no written discretionary authority, to buy 300 shares of XYZ \"whenever you think the price is right today.\" As generally tested, which statement is accurate?",
     choices: [
-      "I and II only",
-      "I, II and IV only",
-      "II, III and IV only",
-      "I, II, III and IV"
+      "The agent may pick the time and price, but that authority generally lasts only for that trading day",
+      "The agent may not accept the order, because any choice of timing or price requires prior written discretionary authority",
+      "The agent may buy a different stock instead if XYZ's price never becomes attractive during the day",
+      "The agent may carry the order over to later days until a good price appears, without any written instruction"
     ],
-    answer: 1,
-    explanation: "Sharing in a customer account requires written authorization from both the customer and the broker-dealer, and for non-family accounts the agent's share must be in proportion to the agent's contribution. The Administrator plays no role in approving the arrangement.",
-    ref: "NASAA Model Rule — Dishonest or Unethical Practices of Broker-Dealers and Agents (sharing in profits or losses)"
+    answer: 0,
+    explanation: "Because the customer chose the security, the action (buy) and the amount, letting the agent pick only the time and price is not discretion that requires prior written authorization. As generally tested (FINRA Rule 3260), time-and-price authority is limited to the day it is granted unless the customer authorizes a different period in writing, so the agent may not carry the order into later days on his own. Substituting a different security would be unauthorized discretion.",
+    ref: "NASAA Model Rule — Dishonest or Unethical Practices of Broker-Dealers and Agents (discretion; time and price); FINRA Rule 3260"
   },
   {
     id: "LAW-222",
@@ -451,8 +451,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "'Selling away' is BEST defined as:",
     choices: [
       "A broker-dealer selling securities to customers in another state",
-      "An agent's participation in securities transactions outside the regular course of the employing broker-dealer's business without the firm's knowledge and written approval",
-      "An agent recommending that a customer sell a position held away at another firm",
+      "An agent effecting securities transactions outside the firm without its knowledge and written approval",
+      "An agent recommending that a customer sell a position the customer holds in an account at another firm",
       "A customer transferring an account to a different broker-dealer"
     ],
     answer: 1,
@@ -469,7 +469,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "The activity is permissible because the agent did not open accounts for the notes at her firm",
       "The activity is permissible because promissory notes are never securities",
-      "The agent is selling away and receiving undisclosed compensation, which are unethical practices",
+      "The agent is selling away and receiving undisclosed compensation, both unethical",
       "The activity is permissible if the business owner registers the notes later"
     ],
     answer: 2,
@@ -486,8 +486,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "This is selling away, because annuities are always securities",
       "No notice to the firm is needed for any activity that does not involve securities",
-      "Because fixed annuities are not securities, this is not selling away, but the agent generally must notify the firm of the outside business activity",
-      "The agent must register the outside insurance agency with the Administrator as a broker-dealer"
+      "This is not selling away, but the agent generally must notify the firm of the outside business activity",
+      "The agent must register the outside insurance agency with the Administrator as a broker-dealer affiliate"
     ],
     answer: 2,
     explanation: "Fixed annuities are insurance products, not securities, so selling them is not selling away. Firms still require agents to report outside business activities so they can be evaluated and supervised. Variable annuities, by contrast, are securities, and selling them away from the firm would be selling away.",
@@ -501,7 +501,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Front running is BEST described as:",
     choices: [
-      "Trading for one's own account ahead of a known pending customer order, to profit from the price move the order is expected to cause",
+      "Trading for one's own account ahead of a known, pending customer order",
       "Buying a new issue for a customer before it is registered",
       "Placing a customer's order at the front of the queue to get a better price",
       "Recommending a security after the firm's research department upgrades it"
@@ -536,7 +536,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which of the following situations is NOT front running?",
     choices: [
       "An agent buys call options just before entering a large customer buy order in the same stock",
-      "An agent buys a stock for his own account several days after a customer's large order in it was fully executed and reported",
+      "An agent buys a stock days after a customer's large order in it was fully executed",
       "A trader sells stock short just before executing a large customer sell order in it",
       "An adviser buys for its own account immediately before executing a block purchase for clients"
     ],
@@ -554,7 +554,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Permissible, if the agent forwards the full amount",
       "Permissible, if the customer agrees",
-      "Commingling customer funds with personal funds, an unethical practice",
+      "Commingling, an unethical practice",
       "Permissible, if the account pays no interest"
     ],
     answer: 2,
@@ -569,10 +569,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An investment adviser that has custody keeps client cash in the firm's own operating bank account and tracks each client's share on a spreadsheet. Under the custody rules, this is:",
     choices: [
-      "Proper, as long as the spreadsheet is reconciled monthly",
+      "Proper, as long as the spreadsheet is reconciled monthly and reviewed by the chief compliance officer",
       "Proper, if the operating account is FDIC-insured",
       "Proper, if the adviser's net worth exceeds the client balances",
-      "Improper, because client funds must be held by a qualified custodian in a separate account for each client or in accounts holding only clients' funds"
+      "Improper, because client cash must be held by a qualified custodian in client-only accounts"
     ],
     answer: 3,
     explanation: "Custody rules require client funds and securities to be maintained by a qualified custodian, either in a separate account for each client under the client's name or in accounts under the adviser's name as agent or trustee that contain only clients' assets. Mixing client cash with the firm's operating money is commingling and exposes clients to the firm's creditors. Bookkeeping, deposit insurance or the adviser's net worth do not cure it.",
@@ -589,7 +589,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Permissible, because broker-dealers may use customer securities to finance their business",
       "Permissible, if the bank loan is repaid on time",
       "Permissible, if the securities are in street name",
-      "An unethical practice of commingling and hypothecating customer securities without authorization"
+      "Unethical commingling and unauthorized pledging of customer securities"
     ],
     answer: 3,
     explanation: "Firms must segregate customers' fully paid securities and may not commingle them with the firm's own securities or pledge them without the customer's written consent. Holding securities in street name for convenience does not give the firm the right to use them, and repaying the loan on time does not cure the misuse.",
@@ -603,8 +603,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An investment adviser's brochure promises 'comprehensive financial planning, including tax, estate and retirement analysis.' In practice, the adviser only recommends insurance and investment products, and no planning analysis is ever prepared. Under NASAA model rules, this is:",
     choices: [
-      "An unethical practice, because the adviser misrepresented the nature of the advisory services it provides",
-      "Permissible, because recommending products is a form of planning",
+      "Unethical, because the adviser misrepresented the nature of its advisory services",
+      "Permissible, because recommending insurance and investment products is a form of financial planning",
       "Permissible, if the clients never ask for a written plan",
       "Permissible, if the products recommended are suitable"
     ],
@@ -620,10 +620,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "Under the Investment Advisers Act, a registered adviser may describe itself as 'investment counsel' only if:",
     choices: [
-      "Its principal business is acting as an investment adviser and a substantial part of its business is providing investment supervisory services",
+      "Advising is its principal business and a substantial part is investment supervisory services",
       "It has been registered with the SEC for at least five years",
       "At least one of its principals is an attorney",
-      "The state Administrator has approved the use of the title"
+      "The Administrator of each state where it has clients has approved its use of the title"
     ],
     answer: 0,
     explanation: "The Advisers Act restricts the term 'investment counsel' to registered advisers whose principal business is giving investment advice and a substantial part of whose business is providing investment supervisory services, meaning continuous advice based on each client's individual needs. Neither years of registration nor a law degree qualifies an adviser to use it, and no Administrator approval is involved.",
@@ -638,7 +638,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An IAR tells a prospective client, 'My advice is completely free; you never pay me anything.' In fact, the IAR is paid through commissions and ongoing trail payments on the products the client buys. This statement is:",
     choices: [
       "Accurate, because the client writes no check to the IAR",
-      "A misrepresentation of the fees and compensation involved, and an unethical practice",
+      "A misrepresentation of the IAR's compensation, and an unethical practice",
       "Accurate, if the commissions are disclosed in the product prospectus",
       "Acceptable, because commissions are paid by the product sponsor"
     ],
@@ -656,8 +656,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Permissible, if the stock is listed on an exchange",
       "Permissible, as long as the IAR does not own the stock personally",
-      "An unethical practice, because the IAR failed to disclose a material conflict of interest",
-      "Permissible, if the stock is suitable for the clients"
+      "Unethical, because the IAR failed to disclose a material conflict of interest",
+      "Permissible, if the stock is suitable for the clients' objectives and risk tolerance"
     ],
     answer: 2,
     explanation: "Advisers must disclose all material conflicts of interest that could reasonably be expected to impair unbiased advice. A spouse running the recommended company is a clear conflict. Suitability, exchange listing and the IAR's lack of personal ownership do not remove the duty to disclose it.",
@@ -671,8 +671,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A financial planner charges a client a fee for a financial plan and expects to earn commissions if the client buys the recommended products through the planner. Under NASAA model rules, the planner must disclose at the start of the relationship that:",
     choices: [
-      "Commissions will be earned in addition to the planning fee, and the client is not obligated to buy the recommended products through the planner",
-      "The plan will become void if the client buys products elsewhere",
+      "Commissions will be earned besides the fee, and the client need not buy through the planner",
+      "The plan will become void, and the fee forfeited, if the client buys the recommended products elsewhere",
       "The commissions will be refunded if the products lose value",
       "The planning fee is waived if the client buys the products"
     ],
@@ -690,7 +690,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "I, II and III only",
       "I and II only",
-      "III and IV only",
+      "II, III and IV only",
       "I, II, III and IV"
     ],
     answer: 0,
@@ -705,7 +705,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An agency cross transaction occurs when an investment adviser, or a broker-dealer under common control with it:",
     choices: [
-      "Acts as broker for both an advisory client and the person on the other side of the trade",
+      "Acts as broker for both the client and the party on the other side",
       "Buys a security from an advisory client for the adviser's own account",
       "Splits a single client order among several broker-dealers",
       "Crosses two advisory clients' orders at a price set by the adviser for its own benefit"
@@ -740,9 +740,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An adviser whose affiliate is a broker-dealer sells municipal bonds from the affiliate's inventory to an advisory client. The adviser tells the client about the affiliate's role in the month-end statement. Which statement is accurate?",
     choices: [
       "The adviser acted properly, because the disclosure was in writing",
-      "The adviser violated the principal-transaction rule, because written disclosure and the client's consent were needed before the transaction was completed",
+      "The adviser violated the principal-trade rule, because disclosure and consent were needed before completion",
       "The adviser acted properly, because municipal bonds are exempt securities",
-      "The adviser acted properly, because principal trades need only annual disclosure"
+      "The adviser acted properly, because principal trades with an affiliate require only annual written disclosure"
     ],
     answer: 1,
     explanation: "When an adviser, or a broker-dealer it controls, trades with a client as principal, it must disclose its capacity in writing and obtain the client's consent before the transaction is completed. Telling the client afterward is too late. The exempt status of municipal bonds affects registration, not the adviser's fiduciary and anti-fraud obligations.",
@@ -793,7 +793,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Pay for the entire package with soft dollars, because most of its use is research",
       "Pay for the entire package with the adviser's own money, because mixed-use items are always prohibited",
       "Pay for the entire package with soft dollars, as long as it is disclosed in Form ADV",
-      "Make a reasonable allocation, paying for the research portion with soft dollars and the billing portion with the adviser's own money"
+      "Allocate the cost, paying the research share with soft dollars and the rest with its own money"
     ],
     answer: 3,
     explanation: "For mixed-use products, the adviser must make a good-faith, reasonable allocation of cost between research uses (which may be paid with soft dollars) and non-research uses (which the adviser pays for itself), and it should document the allocation. Mostly-research use does not let the adviser shift the administrative part onto clients, and disclosure alone does not fix it. Mixed-use items are not banned outright.",
@@ -807,9 +807,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "Which statement about an adviser's soft-dollar arrangements is accurate?",
     choices: [
-      "Soft-dollar arrangements are permitted only if clients pay the lowest available commission rate",
+      "Soft-dollar arrangements are permitted only if clients pay the lowest commission rate available from any broker-dealer",
       "The adviser need not disclose soft-dollar benefits if they consist only of research",
-      "The adviser must disclose the arrangements, and clients may pay commissions above the lowest available rate if the adviser determines in good faith that they are reasonable relative to the brokerage and research received",
+      "They must be disclosed, and commissions above the lowest rate are allowed if reasonable for the brokerage and research",
       "Soft dollars may be used for any expense, as long as the adviser's clients benefit indirectly"
     ],
     answer: 2,
@@ -824,7 +824,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "An advisory client directs her adviser to send all of her trades to a particular broker-dealer. What should the adviser do?",
     choices: [
-      "Disclose to the client that directing brokerage may keep the adviser from achieving best execution and may cost her more than other clients pay",
+      "Disclose that directed brokerage may prevent best execution and cost the client more",
       "Refuse, because directed brokerage is prohibited",
       "Accept, and treat the direction as releasing the adviser from all fiduciary duties for the account",
       "Accept, but only after obtaining the Administrator's approval"
@@ -859,7 +859,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "In judging whether an advisory fee is reasonable, which of the following factors are relevant?\nI. Fees charged by other advisers for similar services\nII. The nature and complexity of the services provided\nIII. The size of the account\nIV. The adviser's personal financial obligations",
     choices: [
       "I and II only",
-      "II and IV only",
+      "II, III and IV only",
       "I, II, III and IV",
       "I, II and III only"
     ],
@@ -878,7 +878,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Permissible, because broker-dealers may set their own service fees",
       "Permissible, if the fees are listed somewhere on the firm's website",
       "Permissible, because these are not commissions",
-      "An unethical practice of charging unreasonable and inequitable fees for services"
+      "An unethical practice of charging unreasonable and inequitable fees"
     ],
     answer: 3,
     explanation: "NASAA's broker-dealer rule lists charging unreasonable and inequitable fees for services such as collecting money, safekeeping or transferring securities as an unethical practice. Firms may set fees, but they must be reasonable and disclosed. Calling a charge a 'fee' rather than a commission does not exempt it.",
@@ -895,7 +895,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Had one customer complaint that was resolved in the customer's favor",
       "Hired agents who were registered in another state",
       "Lost money for clients in a market decline",
-      "Failed reasonably to supervise its agents or investment adviser representatives"
+      "Failed reasonably to supervise its agents or IARs"
     ],
     answer: 3,
     explanation: "Failure reasonably to supervise agents, IARs or employees is a specific ground for sanctions under the Uniform Securities Act. A single resolved complaint, hiring properly registered people, or market losses are not, by themselves, grounds for discipline.",
@@ -909,9 +909,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A branch manager receives exception reports showing very high turnover in several elderly customers' accounts handled by one agent. He does nothing because the agent is the branch's top producer. Later the trading is found to be churning. Which statement is accurate?",
     choices: [
-      "Only the agent can be sanctioned, because only the agent placed the trades",
+      "Only the agent can be sanctioned, because only the agent recommended and placed the trades",
       "No one can be sanctioned, because the customers approved the trades",
-      "The firm and the branch manager may be sanctioned for failure to supervise, in addition to any action against the agent",
+      "The firm and the manager may be sanctioned for failure to supervise, along with the agent",
       "The branch manager is protected because exception reports are informational only"
     ],
     answer: 2,
@@ -926,9 +926,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "A firm is charged with failing to supervise an agent who defrauded customers. Which fact would be MOST helpful to the firm's defense?",
     choices: [
-      "The firm had written supervisory procedures reasonably designed to prevent the violation and reasonably carried out its duties under them",
+      "It had reasonably designed written procedures and reasonably carried out its duties under them",
       "The agent was the firm's most profitable producer",
-      "The firm had not received any complaints about the agent from the Administrator",
+      "The firm had not received any complaints about the agent from customers or from the Administrator",
       "The agent had passed all required qualification exams"
     ],
     answer: 0,
@@ -944,7 +944,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An agent repeatedly buys and sells the same thinly traded stock between two accounts he controls, with no change in beneficial ownership, to make the stock look actively traded. This is:",
     choices: [
       "Permissible arbitrage",
-      "Market manipulation through wash trades, a prohibited practice",
+      "Wash trading, a form of market manipulation",
       "Permissible, if the agent pays commissions on each trade",
       "Permissible, if the accounts are at different broker-dealers"
     ],
@@ -995,9 +995,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An agent's registration application in a state is still pending. Eager to start, she begins calling prospects in that state and taking orders. Under the Uniform Securities Act, this is:",
     choices: [
       "Permissible, because her application has been filed",
-      "Permissible, if her broker-dealer is registered in the state",
+      "Permissible, if her broker-dealer is registered in the state and supervises all of her calls",
       "Permissible, if she only calls prospects she already knows",
-      "A violation, because she may not transact business in the state until her registration is effective"
+      "A violation, because she may not transact business until her registration is effective"
     ],
     answer: 3,
     explanation: "Under the Uniform Securities Act, a person may not transact business as an agent in a state unless registered there or exempt. A pending application is not an effective registration, and the employing firm's registration does not cover an unregistered agent.",
@@ -1011,7 +1011,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An agent pays part of his commissions to a friend who is not registered in any capacity, in exchange for referring customers who then buy securities. Under NASAA model rules, this is:",
     choices: [
-      "An unethical practice, because the agent is sharing transaction-based compensation with an unregistered person",
+      "Unethical, because he is sharing transaction-based compensation with an unregistered person",
       "Permissible, because the friend does not handle any customer money",
       "Permissible, if the referrals are disclosed to the customers",
       "Permissible, if the agent pays the friend out of his own commissions rather than through the firm"
@@ -1028,9 +1028,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A broker-dealer lets a newly hired employee take customer orders and recommend securities while the firm waits for the employee's agent registration to be filed. Which statement is accurate?",
     choices: [
-      "The activity is permitted during a 30-day grace period for new hires",
+      "The activity is permitted during a 30-day grace period while the new hire's registration is being filed",
       "Only the employee, not the firm, has violated the Act",
-      "The employee is acting as an unregistered agent, and the firm may be sanctioned for employing an unregistered agent",
+      "Both have violated the Act: the employee acted as an unregistered agent, and the firm employed one",
       "The activity is permitted if a registered agent signs the order tickets"
     ],
     answer: 2,
@@ -1047,7 +1047,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Disclosing that the adviser's affiliate earns commissions on recommended products",
       "Not favoring the adviser's own account when allocating limited investment opportunities",
-      "Seeking best execution for client trades and making a reasonable investigation before recommending a security",
+      "Seeking best execution and investigating a security before recommending it",
       "Obtaining client consent before acting as principal in a trade"
     ],
     answer: 2,
@@ -1079,10 +1079,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "Which statement about an investment adviser's fiduciary duty is MOST accurate?",
     choices: [
-      "The scope of the relationship can be shaped by agreement, but the duty itself cannot be waived, and conflict disclosure must be specific enough for the client to give informed consent",
+      "The scope can be shaped by agreement, but the duty cannot be waived, and disclosure must permit informed consent",
       "A client may waive the adviser's fiduciary duty in writing",
       "The fiduciary duty applies only to clients with discretionary accounts",
-      "General statements that the adviser 'may have conflicts' are always sufficient disclosure"
+      "General statements that the adviser 'may have conflicts' are always sufficient, as long as they appear in Form ADV"
     ],
     answer: 0,
     explanation: "An adviser's fiduciary duty applies to the entire relationship. Its scope can be tailored by agreement (for example, limiting the services provided), but the duty of care and loyalty cannot be waived. To rely on disclosure and consent, the adviser must describe conflicts fully and specifically enough that the client can understand them; vague 'may' language is not enough when the conflict actually exists.",
@@ -1098,7 +1098,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Deposit the certificate in the adviser's own account until the client asks for it",
       "Keep the certificate in the office safe and note it in the client file",
-      "Return the certificate to the sender promptly, and in any case within three business days of receipt",
+      "Return it to the sender promptly, and in any case within three business days",
       "Hold the certificate until the end of the quarter and include it in the next account statement"
     ],
     answer: 2,
@@ -1165,8 +1165,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "The main reason securities laws restrict performance-based advisory fees is that such fees:",
     choices: [
       "Are always higher than asset-based fees",
-      "Are too difficult for clients to calculate",
-      "May give the adviser an incentive to take more speculative risks with client money than it otherwise would",
+      "Are too difficult for clients to calculate and verify on their own account statements",
+      "May encourage the adviser to take more speculative risks with client money",
       "Cannot be deducted from client accounts"
     ],
     answer: 2,
@@ -1199,7 +1199,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which of the following describes a 'fulcrum fee'?",
     choices: [
       "A fee that rises when performance beats an index but never falls below a base rate",
-      "A fee that increases and decreases proportionately with the account's investment performance relative to an appropriate index",
+      "A fee that rises and falls proportionately with performance relative to an index",
       "A flat fee charged regardless of performance",
       "A fee charged only in years when the account has a gain"
     ],
@@ -1217,7 +1217,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Providing a written contract that states the fee formula",
       "Disclosing in the contract whether the adviser has discretionary authority",
-      "Entering into an advisory contract with a client orally, without a written contract",
+      "Entering into an oral advisory contract with no written agreement",
       "Stating in the contract that it may not be assigned without the client's consent"
     ],
     answer: 2,
@@ -1234,7 +1234,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "I, II and III only",
       "I and II only",
-      "II and IV only",
+      "II, III and IV only",
       "I, II, III and IV"
     ],
     answer: 0,
@@ -1249,7 +1249,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "The founder of a corporate investment adviser owns 60% of its voting stock and agrees to sell her entire stake to an unaffiliated firm. Which statement is accurate?",
     choices: [
-      "The sale transfers a controlling block and is an assignment of the advisory contracts, so client consent is required",
+      "The sale is an assignment of the advisory contracts, so client consent is required",
       "The sale is not an assignment, because the adviser remains the same corporation",
       "The sale is an assignment, but clients need only be notified afterward",
       "The sale is an assignment only if the adviser's name changes"
@@ -1268,7 +1268,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "The change is never an assignment, because the partnership continues to exist",
       "The change requires only notice to clients within a reasonable time",
-      "The change is treated as an assignment of the advisory contracts, which requires client consent",
+      "The change is treated as an assignment, which requires client consent",
       "The change requires only an amendment to Form ADV and no client involvement"
     ],
     answer: 2,
@@ -1283,10 +1283,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Under the SEC Marketing Rule, an SEC-registered adviser may include hypothetical performance in an advertisement only if it:",
     choices: [
-      "Labels the performance 'hypothetical' in a footnote, with no other conditions",
+      "Labels the performance 'hypothetical' in a prominent footnote, with no other conditions attached",
       "Shows only the best-performing model portfolio",
       "Obtains approval of the advertisement from the SEC",
-      "Adopts policies reasonably designed to ensure the performance is relevant to the intended audience's financial situation and objectives, and gives enough information to understand the assumptions and risks"
+      "Adopts policies to ensure it is relevant to the intended audience and explains its assumptions and risks"
     ],
     answer: 3,
     explanation: "The Marketing Rule allows hypothetical performance (such as model or backtested results) only if the adviser has policies to make sure it is relevant to the intended audience and provides sufficient information about the criteria, assumptions, risks and limitations. A footnote label alone is not enough, showing only the best result would be cherry-picking, and the SEC does not pre-approve advertisements.",
@@ -1302,7 +1302,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Only the most recent calendar quarter",
       "Whichever period shows the best results",
-      "Only the period since the client opened the account",
+      "Only the period since the client opened the account, updated at least quarterly",
       "One-, five- and ten-year periods, or the life of the portfolio if shorter"
     ],
     answer: 3,
@@ -1320,7 +1320,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Permissible, because each listed recommendation really was profitable",
       "Permissible, if the ad includes the adviser's phone number",
       "Permissible, if the ad says 'past performance is not indicative of future results'",
-      "Prohibited, because the ad is not fair and balanced and could mislead investors about the adviser's results"
+      "Prohibited, because the ad is not fair and balanced"
     ],
     answer: 3,
     explanation: "The Marketing Rule's general prohibitions bar advertisements that present specific investment advice in a way that is not fair and balanced, or that include or exclude results in a misleading way. Cherry-picking winners is misleading even if each fact is true, and a generic disclaimer does not cure it.",
@@ -1335,9 +1335,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An SEC-registered adviser wants to mention in its advertising that it was ranked highly by an independent rating firm. Under the Marketing Rule, which is required?",
     choices: [
       "The rating may be used only if it is the highest rating the firm awards",
-      "The adviser must obtain written consent from every client to use the rating",
+      "The adviser must obtain written consent from every client who took part in the survey before using the rating",
       "No disclosures are needed because ratings are not testimonials",
-      "The adviser must reasonably believe the rating questionnaire was not designed to produce a predetermined result, and must disclose the rating date, the period it covers, who gave it and whether compensation was provided"
+      "It must disclose the rating's date, period, source and any compensation, and vet the survey's design"
     ],
     answer: 3,
     explanation: "Third-party ratings may be advertised if the adviser has a reasonable basis to believe the survey made it equally easy to give favorable and unfavorable responses and was not designed to produce a set result, and if the ad clearly discloses the date of the rating, the period on which it is based, the identity of the third party and any compensation paid. There is no top-rating requirement and no client consent requirement.",
@@ -1352,8 +1352,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Under the SEC Marketing Rule, an SEC-registered adviser generally may NOT compensate a promoter for client referrals if the adviser knows, or reasonably should know, that the promoter:",
     choices: [
       "Is not employed by the adviser",
-      "Is an ineligible person because of certain disciplinary history, such as specified securities-related sanctions",
-      "Refers more than ten clients a year",
+      "Is an ineligible person because of certain disciplinary history",
+      "Refers more than ten new clients to the adviser in a calendar year",
       "Is also a client of the adviser"
     ],
     answer: 1,
@@ -1368,7 +1368,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "An investment adviser pays a local accountant a fee for each client the accountant refers. The accountant does not tell referred clients about the payments. What is the main problem?",
     choices: [
-      "The referral compensation creates a conflict of interest that must be disclosed to the referred client",
+      "The referral pay is a conflict that must be disclosed to the referred client",
       "Accountants are prohibited from discussing investment advisers with their clients",
       "Referral fees may be paid only to other investment advisers",
       "The adviser must pay referral fees from client accounts"
@@ -1385,8 +1385,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Under the SEC Marketing Rule, which of the following counts as compensation to a promoter that triggers the rule's endorsement requirements?",
     choices: [
-      "Only cash payments of a fixed dollar amount per referral",
-      "Cash or non-cash benefits, such as reduced advisory fees or directed brokerage, given in exchange for the referral",
+      "Only cash payments of a fixed dollar amount paid for each referred client who signs up",
+      "Cash or non-cash benefits, such as fee reductions or directed brokerage",
       "Only payments made under a written agreement",
       "Only payments made by the referred client"
     ],
@@ -1402,8 +1402,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "As amended, Regulation S-P requires covered broker-dealers and SEC-registered advisers to have written policies that include:",
     choices: [
-      "An incident response program to detect, respond to and recover from unauthorized access to customer information, including notifying affected individuals when sensitive information is reasonably likely to have been compromised",
-      "A guarantee that no customer information will ever be accessed without authorization",
+      "An incident response program, including notice to individuals whose sensitive data was likely compromised",
+      "A guarantee that no customer information will ever be accessed by unauthorized persons or lost in a breach",
       "Annual written consent from each customer before collecting any information",
       "Daily reporting to the SEC of every attempted login to customer accounts"
     ],
@@ -1421,8 +1421,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Permissible, because no account numbers were given",
       "Permissible, if the clients' holdings were profitable",
-      "Permissible, if the prospect promises to keep the information confidential",
-      "An unethical practice, because an adviser may not disclose a client's identity, affairs or investments without consent unless required by law"
+      "Permissible, if the prospect promises in writing to keep all of the information confidential",
+      "Unethical, because client identities and affairs may not be disclosed without consent"
     ],
     answer: 3,
     explanation: "NASAA lists disclosing the identity, affairs or investments of any client to a third party, without the client's consent or a legal requirement, as an unethical practice. Omitting account numbers, good performance or the prospect's promise of confidentiality do not cure it.",
@@ -1436,10 +1436,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A firm discards old new-account forms containing customers' Social Security numbers and account details in an ordinary dumpster behind its office. This practice MOST directly fails to meet:",
     choices: [
-      "The Customer Identification Program rule",
+      "The Customer Identification Program rule under the USA PATRIOT Act",
       "The SEC Marketing Rule",
       "The rule on agency cross transactions",
-      "Regulation S-P's requirements to safeguard customer information and dispose of it properly"
+      "Regulation S-P's safeguarding and disposal requirements"
     ],
     answer: 3,
     explanation: "Regulation S-P requires firms to protect customer records and information against unauthorized access and to take reasonable measures, such as shredding, when disposing of consumer information. Throwing forms in the trash violates those safeguards. The CIP rule concerns verifying identity at account opening, and the other rules have nothing to do with information disposal.",
@@ -1453,8 +1453,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Regulation S-ID requires covered broker-dealers and advisers that offer covered accounts to:",
     choices: [
-      "Adopt a written identity theft prevention program to identify, detect and respond to red flags, and update it periodically",
-      "Reimburse customers for all losses caused by identity theft",
+      "Adopt a written program to detect and respond to identity theft red flags",
+      "Reimburse customers in full for all losses caused by identity theft in their accounts",
       "Report every red flag to the FBI within one business day",
       "Refuse to open accounts online"
     ],
@@ -1471,9 +1471,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which of the following is MOST likely an identity theft red flag?",
     choices: [
       "A customer asks for a copy of her year-end tax statement",
-      "A customer calls from the phone number on file to place a routine trade",
+      "A customer calls from the phone number on file to place a routine trade in a stock she already owns",
       "A customer adds to an automatic monthly investment plan",
-      "A change-of-address request followed a few days later by a request to wire the entire balance to an unfamiliar bank account"
+      "An address change followed days later by a request to wire the whole balance to a new bank"
     ],
     answer: 3,
     explanation: "An address change soon followed by a request to move all of the money to a new destination is a classic account-takeover pattern. Routine requests made through verified contact information, such as tax documents, trades or planned contributions, are normal account activity.",
@@ -1488,7 +1488,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An adviser receives an email that appears to come from a client's usual address. It asks for an urgent wire of a large sum to a third party overseas and is written in an unusual style. What is the BEST response?",
     choices: [
       "Process the wire, because the email came from the client's usual address",
-      "Verify the request by calling the client at the phone number on file before acting",
+      "Call the client at the phone number on file to verify before acting",
       "Reply to the email asking the sender to confirm the request",
       "Process the wire, but flag the account for review next quarter"
     ],
@@ -1506,7 +1506,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "The client asks for a larger share of income-producing investments after retiring",
       "The client names her adult daughter as the trusted contact person",
-      "A new 'friend' begins accompanying the client to meetings, speaks for her, and pushes for large withdrawals",
+      "A new 'friend' who speaks for her and pushes for large withdrawals",
       "The client asks to review her beneficiary designations"
     ],
     answer: 2,
@@ -1522,7 +1522,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A broker-dealer asks a new customer for the name of a trusted contact person, and the customer declines to give one. Which statement is accurate?",
     choices: [
       "The firm must refuse to open the account",
-      "The firm may still open the account, having made reasonable efforts to obtain the information",
+      "The firm may open the account after making reasonable efforts to get the name",
       "The firm must name a family member as trusted contact without the customer's consent",
       "The account must be restricted to unsolicited trades only"
     ],
@@ -1538,9 +1538,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "During meetings, an 84-year-old client repeatedly forgets recent conversations and now asks to move most of her savings into a complex, long-term product she cannot explain. What should her IAR do FIRST?",
     choices: [
-      "Process the request immediately, because the client has the right to direct her account",
+      "Process the request immediately, because a competent client has the right to direct her own account",
       "Close the account and transfer the assets to her relatives",
-      "Document the concerns and escalate them to a supervisor or compliance under the firm's procedures, which may include contacting her trusted contact",
+      "Document the concerns and escalate them to a supervisor or compliance under firm procedures",
       "Ask the client to sign a waiver releasing the firm from liability"
     ],
     answer: 2,
@@ -1592,7 +1592,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Open the account and monitor it for one year",
       "Tell the customer about the match and ask for an explanation before deciding",
       "Open the account if the customer is introduced by an existing client",
-      "Block or reject the transaction as required and report it to the Office of Foreign Assets Control (OFAC)"
+      "Block or reject the transaction and report it to OFAC"
     ],
     answer: 3,
     explanation: "U.S. persons, including broker-dealers and advisers, may not do business with persons on OFAC's SDN list. The firm must block or reject the transaction as required and report it to OFAC. Opening the account, monitoring it or relying on an introduction is not permitted.",
@@ -1606,8 +1606,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "The main purpose of a firm's business continuity plan is to:",
     choices: [
-      "Guarantee that clients will not lose money during a market crash",
-      "Keep the firm able to serve clients and protect their interests during and after a significant business disruption",
+      "Guarantee that clients will not lose money if markets crash during a business disruption",
+      "Keep serving clients and protecting their interests during a significant disruption",
       "Replace the firm's written supervisory procedures",
       "Help the firm decide how to spend surplus capital"
     ],
@@ -1624,7 +1624,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Under the NASAA model rule on business continuity and succession planning for investment advisers, the written plan should address which of the following?\nI. Protection, backup and recovery of books and records\nII. Alternate means of communicating with clients, employees and service providers\nIII. Office relocation if the main office becomes unavailable\nIV. A guarantee that client accounts will not lose value during the disruption",
     choices: [
       "I and II only",
-      "II and III only",
+      "II, III and IV only",
       "I, II and III only",
       "I, II, III and IV"
     ],
@@ -1640,7 +1640,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A state-registered investment adviser is a sole proprietor with no employees. Which concern should her business continuity and succession plan especially address?",
     choices: [
-      "Who will take over client service duties if she dies or becomes unable to work",
+      "Who will serve her clients if she dies or becomes unable to work",
       "How to raise fees during a market disruption",
       "How to avoid filing Form ADV updates during an emergency",
       "How to move client assets into her personal account for safekeeping"
@@ -1674,7 +1674,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A broker-dealer sells a bond to a retail customer from its own inventory at a price far above the prevailing market, with a markup not reasonably related to the current market price. Under NASAA model rules, this is:",
     choices: [
-      "An unethical practice of taking an unreasonable profit on a principal transaction",
+      "An unethical practice of taking an unreasonable markup",
       "Permissible, because dealers may set their own prices",
       "Permissible, if the markup is shown on the confirmation",
       "Permissible, if the bond is a municipal bond"
