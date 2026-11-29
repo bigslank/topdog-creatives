@@ -110,8 +110,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "What is the difference between the federal budget deficit and the national debt?",
     choices: [
-      "The deficit is the shortfall of revenue versus spending in a single year; the national debt is the accumulated total the government owes from past borrowing.",
-      "The deficit is owed to foreign governments; the national debt is owed only to U.S. citizens.",
+      "The deficit is one year's shortfall of revenue versus spending; the national debt is the total accumulated from past borrowing.",
+      "The deficit is the amount owed to foreign governments; the national debt is the amount owed only to U.S. citizens and institutions.",
       "The deficit is set by the Federal Reserve; the national debt is set by Congress.",
       "They are two names for the same figure."
     ],
@@ -163,7 +163,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Rising unemployment, falling prices and idle factories",
       "High capacity utilization, low unemployment and building inflationary pressure",
-      "Record-low interest rates and the highest unemployment of the cycle",
+      "Record-low interest rates and the highest unemployment rate of the entire cycle",
       "Two consecutive quarters of falling real GDP"
     ],
     answer: 1,
@@ -503,7 +503,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "investors expect the economy to strengthen",
       "investors are more worried about defaults and a weakening economy",
-      "Treasury securities have become riskier than corporate bonds",
+      "Treasury securities have become riskier than comparable corporate bonds",
       "the Federal Reserve has lowered reserve requirements"
     ],
     answer: 1,
@@ -552,7 +552,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "If the U.S. dollar declines substantially against most foreign currencies, which effect on the U.S. economy is most likely?",
     choices: [
-      "Imported goods become cheaper for U.S. consumers, lowering inflation.",
+      "Imported goods become cheaper for U.S. consumers, lowering U.S. inflation.",
       "U.S. exports become less competitive abroad.",
       "U.S. travelers find foreign vacations less expensive.",
       "Imported goods become more expensive, which can add to U.S. inflation."

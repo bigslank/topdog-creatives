@@ -9,7 +9,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which of the following is true of negotiable (jumbo) certificates of deposit?",
     choices: [
       "They can be redeemed early with the issuing bank without penalty",
-      "They are backed by the full faith and credit of the U.S. government",
+      "They are backed without limit by the full faith and credit of the U.S. government",
       "They can be sold to another investor in the secondary market before maturity",
       "They have no stated maturity date"
     ],
@@ -42,10 +42,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Mutual fund 12b-1 fees are used primarily to pay for:",
     choices: [
-      "Brokerage commissions on the fund's portfolio trades",
+      "Brokerage commissions the fund pays on its own portfolio purchases and sales",
       "The fund's annual audit",
       "Investment advisory (management) fees",
-      "Distribution and marketing costs, including ongoing compensation to selling firms"
+      "Distribution and marketing costs, including trails paid to selling firms"
     ],
     answer: 3,
     explanation: "Rule 12b-1 under the Investment Company Act of 1940 lets a fund pay distribution and marketing costs, including trail compensation to brokers, out of fund assets. The management fee is a separate line in the expense ratio, and portfolio brokerage commissions are not part of the expense ratio.",
@@ -112,7 +112,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Long lock-up periods, capital called from investors over time, and limited liquidity",
       "Daily redemption of shares at NAV",
-      "Registration as an open-end investment company available to all retail investors",
+      "Registration as an open-end investment company that is available to all retail investors",
       "A portfolio limited to publicly traded large-cap stocks"
     ],
     answer: 0,
@@ -144,10 +144,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An investor buys a CMO tranche with an expected average life of 5 years. Interest rates then rise sharply. The investor is most likely to experience:",
     choices: [
-      "Prepayment risk, as homeowners refinance their mortgages",
+      "Prepayment risk, as homeowners refinance and principal is returned sooner than expected",
       "A shorter average life, as principal is returned faster",
       "An increase in the tranche's market price",
-      "Extension risk, as slower prepayments lengthen the average life while the tranche's coupon is below market rates"
+      "Extension risk, as slower prepayments lengthen the tranche's average life"
     ],
     answer: 3,
     explanation: "When rates rise, fewer homeowners refinance or move, so prepayments slow and the tranche's life extends. The investor is then locked into a below-market coupon longer, and the tranche's price falls. Prepayment risk and faster principal return come with falling rates.",
@@ -181,7 +181,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "They represent shares of a U.S. company that has significant foreign operations",
       "They are issued by a U.S. depositary bank",
       "They trade in U.S. dollars on U.S. markets",
-      "Dividends may be subject to foreign tax withholding"
+      "Dividends may be subject to foreign tax withholding by the issuer's home country"
     ],
     answer: 0,
     explanation: "An ADR is a receipt issued by a U.S. depositary bank representing shares of a foreign company held in custody. It trades in dollars in the U.S., and dividends are converted to dollars, possibly after foreign withholding taxes. A U.S. company with foreign operations simply issues ordinary U.S. shares, not ADRs.",
@@ -212,9 +212,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Which of the following statements about 529 plans is TRUE?",
     choices: [
-      "Contributions are deductible on the federal income tax return",
+      "Contributions are deductible on the federal income tax return up to the annual gift exclusion",
       "Earnings are taxed annually as ordinary income",
-      "Earnings grow tax-deferred, and withdrawals for qualified education expenses are free of federal income tax",
+      "Earnings grow tax-deferred, and qualified education withdrawals are federally tax-free",
       "Only a parent of the beneficiary may contribute"
     ],
     answer: 2,
@@ -264,9 +264,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A client holds Treasury STRIPS in a taxable brokerage account. Which statement about their taxation is TRUE?",
     choices: [
       "No tax is due until the STRIPS mature",
-      "The accreted interest is taxed as a long-term capital gain at maturity",
-      "STRIPS interest is exempt from federal income tax",
-      "The annual accretion is taxed as federal interest income each year, even though no cash is received"
+      "The accreted interest is taxed as a long-term capital gain when the STRIPS mature",
+      "STRIPS interest is exempt from federal income tax but subject to state income tax",
+      "Annual accretion is taxed as federal interest income though no cash is paid"
     ],
     answer: 3,
     explanation: "Zero-coupon bonds such as STRIPS accrete original issue discount, which is taxed as interest income each year (phantom income) even though nothing is paid until maturity. Treasury interest is federally taxable but exempt from state and local tax. That is why zeros are often held in tax-advantaged accounts.",
@@ -383,8 +383,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which of the following best describes preemptive (subscription) rights?",
     choices: [
       "They have a long life, often several years",
-      "They have a short life, typically a few weeks, and a subscription price below the market price",
-      "They are usually attached to bonds as a sweetener to lower the coupon",
+      "They have a short life, typically weeks, and a subscription price below market",
+      "They are usually attached to bonds as a sweetener to lower the issuer's coupon rate",
       "They have an exercise price above the market price when issued"
     ],
     answer: 1,
@@ -486,8 +486,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Its cash value is guaranteed by the insurer's general account",
       "Only an insurance license is required to sell it",
-      "Premiums are invested in the insurer's general account at a guaranteed rate",
-      "Its cash value is invested in separate account subaccounts, and the policy is considered a security"
+      "Premiums are invested in the insurer's general account and credited at a guaranteed rate",
+      "Its cash value is invested in separate account subaccounts, making the policy a security"
     ],
     answer: 3,
     explanation: "Variable life invests cash value in separate account subaccounts chosen by the policyowner, so cash value is not guaranteed. Because the policyowner bears investment risk, the policy is a security, and selling it requires both securities registration and an insurance license. A general account with a guaranteed rate describes traditional whole or universal life.",

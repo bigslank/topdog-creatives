@@ -8,10 +8,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "The current account of the U.S. balance of payments primarily records:",
     choices: [
-      "U.S. residents' purchases of foreign stocks and bonds",
-      "trade in goods and services, along with income and transfer payments, between the U.S. and the rest of the world",
+      "U.S. residents' purchases of foreign stocks, bonds and other financial assets",
+      "trade in goods and services, income and transfers with the rest of the world",
       "changes in the Federal Reserve's target interest rate",
-      "the difference between federal government spending and tax revenue"
+      "the difference between federal government spending and tax revenue in a fiscal year"
     ],
     answer: 1,
     explanation: "The current account tracks exports and imports of goods and services plus cross-border income and transfers; the trade balance is its largest piece. Purchases of foreign securities are recorded in the financial account (often called the capital account in exam materials), and the federal budget deficit is a fiscal measure, not part of the balance of payments.",
@@ -59,9 +59,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A client's portfolio holds a large-cap U.S. stock index fund. The adviser considers adding a second fund whose returns have a correlation of +0.95 with the first. Which statement is most accurate?",
     choices: [
-      "Adding the fund will substantially reduce the portfolio's standard deviation.",
+      "Adding the fund will substantially reduce the portfolio's overall standard deviation.",
       "The two funds tend to move in opposite directions.",
-      "The two funds tend to move closely together, so adding the second fund provides little diversification benefit.",
+      "The funds tend to move closely together, so the second adds little diversification.",
       "The second fund will always earn 95% of the first fund's return."
     ],
     answer: 2,
@@ -93,7 +93,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Which of the following investments generally carries the greatest liquidity risk?",
     choices: [
-      "Shares of a large company listed on a national stock exchange",
+      "Shares of a large company listed and actively traded on a national stock exchange",
       "A 13-week U.S. Treasury bill",
       "An interest in a non-traded limited partnership (direct participation program)",
       "Shares of a money market mutual fund"
@@ -128,7 +128,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which of the following correctly matches a type of risk with an example of it?",
     choices: [
       "Regulatory risk — a foreign government seizes (nationalizes) a company's factories",
-      "Political risk — a company's stock falls after it loses its largest customer",
+      "Political risk — a company's stock falls after it loses its largest customer to a competitor",
       "Regulatory risk — a change in laws or rules reduces the profitability of an entire industry",
       "Currency risk — a bond issuer fails to make its interest payments"
     ],
@@ -382,7 +382,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A proposed investment has a positive net present value (NPV) when discounted at the investor's required rate of return. This means:",
     choices: [
-      "the investment's IRR is below the required rate of return",
+      "the investment's IRR is below the required rate of return used to discount it",
       "the investment will not lose money in any year",
       "the investment's cash flows are guaranteed",
       "the present value of expected cash inflows exceeds the initial cost"
@@ -402,7 +402,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Standard deviation measures the total volatility of a security's returns, while beta measures its volatility relative to the overall market.",
       "Standard deviation measures only systematic risk, while beta measures total risk.",
       "Both measure only unsystematic risk.",
-      "Beta measures how much returns vary around their own average, while standard deviation measures sensitivity to the market."
+      "Beta measures how much a security's returns vary around their own historical average, while standard deviation measures sensitivity to the overall market."
     ],
     answer: 0,
     explanation: "Standard deviation measures how widely returns vary around their mean, capturing total (systematic plus unsystematic) risk. Beta measures a security's sensitivity to market movements, so it captures only systematic risk. The other choices reverse or misstate these definitions.",

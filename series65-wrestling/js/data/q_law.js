@@ -907,15 +907,15 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Fiduciary Standards",
     concept: "erisa-upia-fiduciary",
     difficulty: 2,
-    stem: "To qualify for the ERISA Section 404(c) safe harbor, which limits a plan fiduciary's liability for participants' own investment choices, a participant-directed plan must generally:",
+    stem: "A 401(k) plan meets the requirements of ERISA Section 404(c). A participant, against the plan's educational materials, moves her entire account into the plan's most aggressive sector fund, which then falls 40%. Assuming the fund was prudently selected and monitored, which statement is most accurate?",
     choices: [
-      "Offer at least three diversified investment alternatives with materially different risk and return characteristics",
-      "Guarantee each participant a minimum rate of return",
-      "Invest at least half of each participant's account in employer stock",
-      "Restrict participants from changing their investments more than once a year"
+      "The plan fiduciary must restore her loss, because ERISA requires every participant account to be diversified",
+      "The plan sponsor must make up the loss, because 404(c) plans guarantee participants' principal",
+      "The plan fiduciary is generally not liable for the loss, because it resulted from the participant's own exercise of control over her account",
+      "The plan fiduciary is liable, because it was required to override any participant election it considered imprudent"
     ],
-    answer: 0,
-    explanation: "Section 404(c) relief requires that participants exercise control over their accounts, receive sufficient information, and choose from a broad range of at least three diversified alternatives with materially different risk/return characteristics, with the ability to change investments at least quarterly. No guaranteed return or employer stock requirement exists, and annual-only changes would be too restrictive.",
+    answer: 2,
+    explanation: "Section 404(c) relieves plan fiduciaries of liability for losses that result from a participant's own exercise of control over the assets in her account. The fiduciary still must prudently select and monitor the menu of options, but it does not guarantee results and is not required to override or diversify each participant's own choices.",
     ref: "ERISA §404(c) and DOL regulations"
   },
   {

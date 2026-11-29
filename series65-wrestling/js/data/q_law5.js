@@ -8,9 +8,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Under the Uniform Securities Act, which of the following may the state Administrator do on its own authority, without going to court?",
     choices: [
-      "Issue a permanent injunction against an unregistered broker-dealer",
-      "Arrest an agent suspected of securities fraud",
-      "Find a person guilty of a securities crime and impose a sentence",
+      "Issue a permanent injunction ordering an unregistered broker-dealer to stop doing business in the state",
+      "Arrest and detain an agent who is suspected of committing securities fraud",
+      "Find a person guilty of a securities crime and impose a criminal sentence",
       "Issue a subpoena requiring a person to testify and produce books and records"
     ],
     answer: 3,
@@ -25,13 +25,13 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An investment adviser set up its fee-billing practices in good-faith conformity with a written rule adopted by the Administrator. A court later declares the rule invalid. Under the Uniform Securities Act, the adviser:",
     choices: [
-      "Is liable for all client losses, because an invalid rule is treated as if it never existed",
-      "Is liable unless it obtained a separate interpretive opinion before relying on the rule",
+      "Is liable for all client losses, because a rule later held invalid is treated as if it had never been in effect at all",
+      "Is liable unless it also obtained a separate written interpretive opinion from the Administrator before relying on the rule",
       "Is not liable for acts done in good-faith conformity with the rule, even though the rule was later held invalid",
-      "Must offer rescission to every client billed under the rule"
+      "Must offer to refund the fees of every client who was billed under the rule"
     ],
     answer: 2,
-    explanation: "The Act provides that no liability provision applies to any act done or omitted in good faith in conformity with a rule, form or order of the Administrator, even if the rule is later amended, rescinded or held invalid. Registrants are entitled to rely on the Administrator's published rules; no separate opinion or rescission offer is required.",
+    explanation: "The Act provides that no liability provision applies to any act done or omitted in good faith in conformity with a rule, form or order of the Administrator, even if the rule is later amended, rescinded or held invalid. Registrants are entitled to rely on the Administrator's published rules; no separate opinion or refund of fees is required.",
     ref: "Uniform Securities Act — good-faith reliance on rules, forms and orders"
   },
   {
@@ -42,10 +42,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Under the Uniform Securities Act, the Administrator may adopt a rule, form or order only if it finds that the action is:",
     choices: [
-      "Approved in advance by the SEC",
-      "Approved by a majority of the broker-dealers and investment advisers registered in the state",
-      "Necessary or appropriate in the public interest or for the protection of investors, and consistent with the purposes of the Act",
-      "Ratified by the state legislature within 90 days"
+      "Approved in advance by the SEC as consistent with federal securities law and FINRA rules",
+      "Approved by a majority vote of the broker-dealers and investment advisers registered in the state at the time of adoption",
+      "Necessary or appropriate in the public interest or for investor protection, and consistent with the Act's purposes",
+      "Ratified by the state legislature within 90 days after the Administrator publishes it"
     ],
     answer: 2,
     explanation: "The Administrator has broad authority to make, amend and rescind rules, forms and orders, but each must be found necessary or appropriate in the public interest or for the protection of investors and consistent with the Act's purposes. No SEC approval, industry vote or legislative ratification is required.",
@@ -76,10 +76,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "The Administrator's investigation finds evidence that an agent willfully sold fraudulent securities to state residents. If criminal charges are to be brought, the Administrator generally must:",
     choices: [
-      "Hold an administrative hearing and impose a prison sentence on the agent",
-      "Ask FINRA to prosecute the agent in state court",
-      "Refer the evidence to the state attorney general or other appropriate prosecutor, who decides whether to bring criminal proceedings",
-      "Issue a criminal indictment under its own authority"
+      "Hold an administrative hearing and, if it finds the agent guilty, impose a prison sentence on the agent directly",
+      "Ask FINRA to prosecute the agent in state court, since FINRA has criminal jurisdiction over registered agents",
+      "Refer the evidence to the attorney general or other appropriate prosecutor, who decides whether to bring criminal charges",
+      "Issue a criminal indictment under its own authority and then try the case itself before an administrative law judge"
     ],
     answer: 2,
     explanation: "The Administrator has administrative and civil enforcement powers only. It may refer evidence of criminal violations to the attorney general or appropriate prosecuting attorney, who may institute criminal proceedings in court. FINRA is a self-regulatory organization with no criminal authority.",
@@ -93,9 +93,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Under the Uniform Securities Act, before the Administrator may deny, suspend or revoke a registration, it must find that the order is:",
     choices: [
-      "Approved by the SEC",
-      "Supported by a criminal conviction of the applicant or registrant",
-      "Requested in writing by at least one customer or client",
+      "Approved by the SEC after it reviews the Administrator's findings",
+      "Supported by a criminal conviction of the applicant or registrant within the past 10 years",
+      "Requested in writing by at least one customer or client of the applicant or registrant",
       "In the public interest, and that at least one of the grounds listed in the Act applies"
     ],
     answer: 3,
@@ -128,7 +128,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which of the following are statutory grounds on which the Administrator may deny, suspend or revoke a broker-dealer's registration, if the order is in the public interest?\nI. The firm willfully violated the Uniform Securities Act\nII. The firm's registration application was incomplete in a material respect\nIII. The firm has been permanently enjoined by a court from engaging in the securities business\nIV. The firm received several customer complaints that were all resolved in the firm's favor",
     choices: [
       "I, II and III only",
-      "I and II only",
+      "II, III and IV only",
       "III and IV only",
       "I, II, III and IV"
     ],
@@ -144,9 +144,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An applicant's registration fee check is returned for insufficient funds. Under the Uniform Securities Act, the Administrator may:",
     choices: [
-      "Permanently revoke the applicant's right to register in the state",
-      "Suspend the applicant for one year even if the fee is paid promptly",
-      "Refer the applicant for criminal prosecution",
+      "Permanently revoke the applicant's right to register in the state, since the check was dishonored",
+      "Suspend the applicant for one year, even if the fee is paid promptly after notice",
+      "Refer the applicant for criminal prosecution for passing a bad check to a state agency",
       "Enter only a denial order, which it must vacate once the fee deficiency is corrected"
     ],
     answer: 3,
@@ -161,10 +161,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A registered broker-dealer can no longer meet its obligations as they come due. Under the Uniform Securities Act, which statement is correct?",
     choices: [
-      "Insolvency is not a ground, because the Act regulates conduct rather than finances",
-      "Insolvency is a ground only if it was caused by fraud",
-      "Only the SEC may take action based on a broker-dealer's insolvency",
-      "Insolvency is a statutory ground for denying, suspending or revoking registration, if the order is in the public interest"
+      "Insolvency is not a ground, because the Act regulates a firm's conduct toward customers rather than its finances",
+      "Insolvency is a ground only if the Administrator also finds that the firm's financial condition was caused by fraud",
+      "Only the SEC may act on a broker-dealer's insolvency, because net capital is set by federal rule",
+      "Insolvency is a statutory ground for denial, suspension or revocation, if the order is in the public interest"
     ],
     answer: 3,
     explanation: "The Act lists insolvency, either in the sense that liabilities exceed assets or in the sense that the firm cannot meet its obligations as they mature, as a ground for denial, suspension or revocation. No fraud is required, and the state Administrator retains authority over registrants in its state.",
@@ -178,10 +178,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "A broker-dealer did not reasonably supervise an agent who churned several customer accounts. Under the Uniform Securities Act, the Administrator may:",
     choices: [
-      "Act only against the agent, because the firm itself did not churn the accounts",
-      "Act against the firm only if it kept a share of the commissions",
-      "Act against the broker-dealer's registration for failure to reasonably supervise, as well as against the agent",
-      "Take no action unless a customer files a written complaint"
+      "Act only against the agent, because the firm itself did not trade the accounts excessively",
+      "Act against the firm only if it kept a share of the commissions generated by the churning",
+      "Act against the broker-dealer for failure to reasonably supervise, as well as against the agent",
+      "Take no action against either one unless a customer first files a written complaint with the Administrator"
     ],
     answer: 2,
     explanation: "Failure to reasonably supervise agents or employees is itself a ground for suspending or revoking a broker-dealer's or investment adviser's registration. The firm can be disciplined along with the agent who churned the accounts, and the Administrator does not need a customer complaint to act.",
@@ -195,10 +195,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "An agent's registration was revoked two years ago by the Administrator of State A for unethical practices. She now applies for registration in State B. Under the Uniform Securities Act, State B's Administrator:",
     choices: [
-      "May deny the application, because being subject to another state's revocation order is a statutory ground, if denial is in the public interest",
-      "Must deny the application, because a revocation in one state automatically applies nationwide",
-      "May not consider State A's order, because each Administrator may act only on conduct within its own state",
-      "May deny the application only if FINRA has also barred her"
+      "May deny it, since being subject to another state's revocation order is a listed ground, if denial is in the public interest",
+      "Must deny it, because a revocation order entered in any one state automatically takes effect in every other state",
+      "May not consider State A's order, because each Administrator may act only on conduct that occurred within its own state",
+      "May deny it only if FINRA has also barred her from association with any member firm"
     ],
     answer: 0,
     explanation: "Being the subject of an order of another state's Administrator (or the SEC) denying or revoking registration is a listed ground. State B may use it, subject to the public-interest test, but it is not required to deny, because a revocation in one state does not automatically bar registration elsewhere. No FINRA bar is needed.",
@@ -213,7 +213,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Under the Uniform Securities Act, the Administrator may base an order against a broker-dealer's registration on the conduct of which of the following?\nI. The broker-dealer itself\nII. A partner, officer or director of the broker-dealer\nIII. A person who directly or indirectly controls the broker-dealer\nIV. A customer of the broker-dealer",
     choices: [
       "I and II only",
-      "I and III only",
+      "II, III and IV only",
       "I, II, III and IV",
       "I, II and III only"
     ],
@@ -230,8 +230,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "The Administrator has reason to believe that a promoter is about to begin selling unregistered, nonexempt securities to state residents. Under the Uniform Securities Act, the Administrator may:",
     choices: [
       "Issue a cease and desist order, with or without a prior hearing",
-      "Take no action until at least one sale has been completed",
-      "Only refer the matter to the SEC",
+      "Take no action until at least one sale has actually been completed",
+      "Only refer the matter to the SEC for federal action",
       "Issue a criminal indictment against the promoter"
     ],
     answer: 0,
@@ -246,8 +246,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A person ignores a cease and desist order issued by the Administrator and continues to offer unregistered securities in the state. To compel compliance, the Administrator must:",
     choices: [
-      "Arrest the person",
-      "Issue a second cease and desist order, which automatically carries a jail sentence",
+      "Arrest the person and hold him until he agrees to stop offering the securities",
+      "Issue a second cease and desist order, which automatically carries a jail sentence if it is also ignored",
       "Ask a court for an injunction, because only a court can enforce compliance through its contempt power",
       "Ask FINRA to suspend the person's state registration"
     ],
@@ -263,10 +263,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "A revocation proceeding against an investment adviser is pending, and the Administrator wants to stop the firm from doing business immediately. Under the Uniform Securities Act, the Administrator may:",
     choices: [
-      "Take no action until the revocation hearing has been completed",
-      "Summarily postpone or suspend the registration pending final determination, promptly notifying the firm and giving it an opportunity for a hearing",
-      "Obtain a postponement only by applying to the SEC",
-      "Revoke the registration immediately and permanently, without notice or an opportunity for a hearing"
+      "Take no action against the registration until the revocation hearing has been completed and findings entered",
+      "Summarily postpone or suspend the registration pending final determination, with prompt notice and an opportunity for a hearing",
+      "Obtain a postponement only by applying to the SEC, which has authority over all advisers' registrations",
+      "Revoke the registration immediately and permanently, without giving the firm any prior notice or any opportunity for a hearing at all"
     ],
     answer: 1,
     explanation: "The Act allows the Administrator to summarily postpone or suspend a registration pending final determination of a proceeding. It must then promptly notify the registrant that the order was entered and why, and offer an opportunity for a hearing. A final revocation, by contrast, requires prior notice, an opportunity for a hearing and written findings.",
@@ -280,10 +280,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An individual located in another state, who is not registered in State X, is soliciting State X residents to invest in a fraudulent scheme. May State X's Administrator issue a cease and desist order against him?",
     choices: [
-      "No, because the individual is not registered in State X",
-      "No, because only the Administrator of the state where he lives has jurisdiction",
-      "Yes; the Administrator's enforcement powers reach any person, registered or not, who violates or is about to violate the Act in the state",
-      "Only after the SEC first finds that a violation occurred"
+      "No, because the Administrator's cease and desist power applies only to persons registered in State X",
+      "No, because only the Administrator of the state where the individual lives and conducts his business has jurisdiction over him",
+      "Yes; the Administrator may act against any person, registered or not, who violates or is about to violate the Act in the state",
+      "Only after the SEC first finds that a violation of federal securities law has occurred"
     ],
     answer: 2,
     explanation: "Offers directed into State X are within State X's jurisdiction, and the Administrator's enforcement powers apply to any person who has violated or is about to violate the Act, not just registrants. No home-state action or SEC finding is required first.",
@@ -294,13 +294,13 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     domain: "LAW",
     topic: "Administrator Powers",
     concept: "summary-and-cease-desist-orders",
-    difficulty: 3,
+    difficulty: 2,
     stem: "The Administrator summarily suspends an agent's registration pending a revocation proceeding. The agent does not request a hearing, and the Administrator does not order one. Under the Uniform Securities Act, the suspension:",
     choices: [
-      "Automatically expires after 30 days",
+      "Automatically expires after 30 days unless the Administrator renews it",
       "Remains in effect until it is modified or vacated by the Administrator",
-      "Automatically becomes a permanent revocation",
-      "Is void because no hearing was held"
+      "Automatically becomes a permanent revocation of the registration",
+      "Is void, because the Act does not allow any order without a hearing"
     ],
     answer: 1,
     explanation: "After a summary order, the person must be given an opportunity for a hearing. If no hearing is requested and none is ordered, the summary order simply remains in effect until the Administrator modifies or vacates it. It does not lapse on its own, and it does not convert into a revocation, which requires its own findings.",
@@ -316,7 +316,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "I and II only",
       "I, II and III only",
-      "II and IV only",
+      "II, III and IV only",
       "I, II, III and IV"
     ],
     answer: 1,
@@ -332,9 +332,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Under the Uniform Securities Act, the Administrator's investigations:",
     choices: [
       "May be public or private, and may be conducted inside or outside the state",
-      "Must always be conducted in public hearings",
-      "Are limited to persons physically located in the state",
-      "Require a court order before they begin"
+      "Must always be conducted in public hearings open to the press and the public",
+      "Are limited to persons, records and conduct physically located within the state's borders",
+      "Require a court order authorizing the investigation before it begins"
     ],
     answer: 0,
     explanation: "The Act authorizes the Administrator to make public or private investigations, within or outside the state, as it deems necessary to determine whether a person has violated or is about to violate the Act or its rules. No court approval is needed to open an investigation.",
@@ -348,10 +348,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A witness refuses to obey a subpoena issued by the Administrator in a securities investigation. Under the Uniform Securities Act, the Administrator may:",
     choices: [
-      "Order the witness arrested and held until he testifies",
-      "Treat the refusal as a guilty plea to a criminal violation",
-      "Take no further action, because compliance with an administrative subpoena is voluntary",
-      "Apply to a court for an order compelling compliance; disobeying the court's order may be punished as contempt"
+      "Order the witness arrested and held in custody by state police until he agrees to testify",
+      "Treat the refusal as a guilty plea to a criminal violation of the Act and refer it for sentencing",
+      "Take no further action, because compliance with a subpoena issued by an administrative agency is voluntary under the Act",
+      "Apply to a court for an order compelling compliance, and disobeying that order can be punished as contempt"
     ],
     answer: 3,
     explanation: "The Administrator can issue subpoenas, but if a person refuses to obey, the Administrator applies to the appropriate court, which may order the person to appear and produce evidence. Failure to obey the court's order may be punished by the court as contempt. The Administrator itself cannot arrest or convict anyone.",
@@ -365,9 +365,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "During an investigation, the Uniform Securities Act permits the Administrator to require a person to:",
     choices: [
-      "Submit to a polygraph examination",
-      "Waive the right to be represented by counsel",
-      "Post a bond equal to the losses alleged by customers",
+      "Submit to a polygraph examination administered by the Administrator's staff",
+      "Waive the right to be represented by counsel during any interview",
+      "Post a surety bond equal to the total losses that customers have alleged in complaints to the Administrator",
       "File a statement in writing, under oath, as to the facts and circumstances being investigated"
     ],
     answer: 3,
@@ -382,10 +382,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "In the course of an investigation, the Administrator determines that an unregistered firm has been violating the Act. Under the Uniform Securities Act, may the Administrator publish information about the violation?",
     choices: [
-      "Yes; the Act permits the Administrator to publish information concerning any violation of the Act or of a rule or order under it",
-      "No; information developed in an investigation must remain confidential permanently",
-      "Only after a court has entered a criminal conviction",
-      "Only with the firm's written consent"
+      "Yes; the Act permits it to publish information about any violation of the Act or of a rule or order under it",
+      "No; information developed during an investigation must remain confidential permanently unless a court orders its release",
+      "Only after a court has entered a criminal conviction against the firm for the same conduct",
+      "Only with the firm's written consent, because the firm has never registered in the state"
     ],
     answer: 0,
     explanation: "Along with the power to investigate, the Administrator is authorized to publish information concerning any violation of the Act or any rule or order. Publication does not require a conviction or the violator's consent, and it helps warn investors.",
@@ -418,7 +418,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "I, II and III only",
       "I and II only",
-      "III and IV only",
+      "II, III and IV only",
       "I, II, III and IV"
     ],
     answer: 0,
@@ -433,9 +433,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An agent files a request to withdraw his registration. No revocation or suspension proceeding is pending, and none is started. Under the Uniform Securities Act, the withdrawal generally becomes effective:",
     choices: [
-      "Immediately upon filing",
-      "90 days after the Administrator receives the request",
-      "At the end of the calendar year",
+      "Immediately upon filing, since registration is voluntary",
+      "90 days after the Administrator receives the request, or sooner if the agent's firm has already filed a Form U5",
+      "At the end of the calendar year in which the request is filed, when registrations expire",
       "30 days after the Administrator receives the request, or sooner if the Administrator so determines"
     ],
     answer: 3,
@@ -450,10 +450,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "An investment adviser's withdrawal from registration became effective 8 months ago with no proceeding pending. The Administrator now discovers that the firm defrauded clients before it withdrew. Under the Uniform Securities Act, the Administrator:",
     choices: [
-      "Has no authority, because the firm is no longer registered",
-      "May act only if the withdrawal request was filed within 30 days of the fraud",
-      "Must refer the matter to the SEC, which alone has jurisdiction over former registrants",
-      "May still begin a revocation or suspension proceeding, because it has one year after a withdrawal becomes effective to do so"
+      "Has no authority, because the firm is no longer registered and so is outside the Administrator's jurisdiction entirely",
+      "May act only if the withdrawal request was filed within 30 days after the fraud was committed",
+      "Must refer the matter to the SEC, which alone has jurisdiction over firms that are no longer registered",
+      "May still start a revocation or suspension proceeding, since it has one year after a withdrawal takes effect to do so"
     ],
     answer: 3,
     explanation: "Withdrawal is not an escape route. When a withdrawal becomes effective with no proceeding pending, the Administrator may still institute a revocation or suspension proceeding within one year after the withdrawal became effective. Eight months is within that window.",
@@ -481,13 +481,13 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     domain: "LAW",
     topic: "Administrator Powers",
     concept: "judicial-review-appeals",
-    difficulty: 2,
+    difficulty: 1,
     stem: "An agent files a timely petition in court for review of the Administrator's order revoking her registration. While the appeal is pending, the revocation order:",
     choices: [
-      "Is automatically stayed until the court rules",
-      "Is automatically vacated",
+      "Is automatically stayed until the court rules on the appeal",
+      "Is automatically vacated once the petition is filed",
       "Remains in effect unless the court specifically orders a stay",
-      "Is automatically converted into a temporary suspension"
+      "Is automatically converted into a temporary suspension until the court rules"
     ],
     answer: 2,
     explanation: "Starting judicial review does not, unless specifically ordered by the court, operate as a stay of the Administrator's order. The agent remains unable to act as an agent while the appeal is pending unless she obtains a stay from the court.",
@@ -535,9 +535,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "An agent is convicted of willfully violating an order of the Administrator. At trial he proves that he had no knowledge of the order. Under the Uniform Securities Act's criminal provisions, he:",
     choices: [
-      "May be imprisoned for up to 3 years regardless of his lack of knowledge",
-      "May not be penalized at all, because the violation was not willful",
-      "May be imprisoned, but may not be fined",
+      "May be imprisoned for up to 3 years regardless of whether he knew about the order",
+      "May not be penalized at all, because a violation of an unknown order cannot be willful",
+      "May be imprisoned for up to 3 years, but may not be fined, since he lacked knowledge of the order",
       "May be fined, but may not be imprisoned for violating an order he proves he did not know about"
     ],
     answer: 3,
@@ -586,10 +586,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An agent willfully violated the Uniform Securities Act in 2019. A prosecutor first brings criminal charges in 2026. Which statement is accurate?",
     choices: [
-      "The prosecution is barred, because a criminal action must generally be brought within 5 years of the violation",
-      "The prosecution is timely, because there is no time limit for willful violations",
-      "The prosecution is timely, because the criminal limit is 10 years",
-      "The prosecution is barred, because a criminal action must be brought within 3 years"
+      "The prosecution is barred, because a criminal action must generally be brought within 5 years",
+      "The prosecution is timely, because there is no time limit for prosecuting willful violations of the Act",
+      "The prosecution is timely, because the criminal limit is 10 years from the date of the violation",
+      "The prosecution is barred, because a criminal action must be brought within 3 years of the violation"
     ],
     answer: 0,
     explanation: "Under the Uniform Securities Act, criminal prosecutions must generally be brought within 5 years after the violation. Seven years have passed, so the prosecution is barred. The 3-year figure relates to the civil limit (3 years after the act), not to criminal prosecutions.",
@@ -603,10 +603,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "An agent materially aided her broker-dealer in selling unregistered, nonexempt securities to customers, who now sue under the Uniform Securities Act. Which statement is accurate?",
     choices: [
-      "Only the broker-dealer can be liable, because the agent acted as an employee",
-      "The agent is liable only for the commissions she earned on the sales",
-      "The agent can be liable only if she is first convicted of a crime",
-      "The agent may be jointly and severally liable with the broker-dealer, unless she did not know, and with reasonable care could not have known, of the facts giving rise to liability"
+      "Only the broker-dealer can be liable, because the agent acted as its employee within the scope of her duties, so the firm alone answers to the buyers",
+      "The agent is liable only for the commissions she earned on the sales, and the firm is liable for the rest",
+      "The agent can be held civilly liable only if she is first convicted of a criminal violation of the Act",
+      "She may be jointly and severally liable with the firm, unless she did not know and with reasonable care could not have known of the facts"
     ],
     answer: 3,
     explanation: "The Act extends a seller's civil liability to partners, officers, directors, control persons, and employees or agents who materially aid in the sale. They are jointly and severally liable with the seller unless they prove they did not know, and in the exercise of reasonable care could not have known, of the facts creating liability. Civil liability does not depend on a criminal conviction.",
@@ -634,13 +634,13 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     domain: "LAW",
     topic: "Civil and Criminal Liability",
     concept: "unregistered-sales-rescission",
-    difficulty: 2,
+    difficulty: 1,
     stem: "A broker-dealer realizes it sold a nonexempt security that was not registered in the state. To limit its civil liability, it sends the customer, who still owns the security, a written rescission offer. The offer should be to:",
     choices: [
       "Repurchase the security for the consideration paid, plus interest, less any income received",
-      "Repurchase the security at its current market value",
-      "Pay the customer's attorneys' fees, while the customer keeps the security",
-      "Exchange the security for a registered security of equal market value"
+      "Repurchase the security at its current market value, plus a reasonable allowance for lost interest",
+      "Pay the customer's attorneys' fees, while the customer keeps the security and any income",
+      "Exchange the security for a registered security of the same issuer with equal market value"
     ],
     answer: 0,
     explanation: "A rescission offer puts the buyer back where she started: a refund of the price paid plus interest at the legal rate, minus any income (such as dividends or interest) received on the security. Current market value may be less than the price paid, so it would not make the buyer whole.",
@@ -668,13 +668,13 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     domain: "LAW",
     topic: "Civil and Criminal Liability",
     concept: "unregistered-sales-rescission",
-    difficulty: 3,
+    difficulty: 2,
     stem: "A seller made a proper written rescission offer to a buyer of securities sold in violation of the Uniform Securities Act, and the buyer did not accept it within 30 days. Which statement is accurate?",
     choices: [
-      "The buyer can no longer sue the seller under the civil liability provisions, but the offer does not by itself prevent the Administrator from taking action",
-      "The Administrator is barred from taking any action against the seller",
-      "The buyer may still sue at any time within 5 years",
-      "The seller must make a second offer before the buyer's rights are affected"
+      "The buyer may no longer sue under the civil liability provisions, but the Administrator may still take action",
+      "The Administrator is barred from taking any further action against the seller for the same sale",
+      "The buyer may still sue at any time within 5 years after the sale, because rejecting an offer does not waive any right",
+      "The seller must make a second written offer before the buyer's right to sue is affected"
     ],
     answer: 0,
     explanation: "A buyer who fails to accept a proper rescission offer within 30 days of receiving it loses the right to sue the seller civilly. The rescission offer addresses the buyer's private remedy only; it does not erase the violation, so the Administrator may still use its administrative powers.",
@@ -722,10 +722,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Under the Uniform Securities Act, a registration statement for a security is generally effective for:",
     choices: [
-      "One year from its effective date, or longer while the security is still being offered or distributed by the issuer or underwriters",
-      "Six months from its effective date",
-      "Three years from its effective date",
-      "As long as the issuer remains in business"
+      "One year from its effective date, or longer while the issuer or underwriters are still distributing it",
+      "Six months from its effective date, after which a new registration statement must be filed",
+      "Three years from its effective date, unless the issuer files an amendment to extend it",
+      "Indefinitely, as long as the issuer remains in business and files annual reports with the Administrator"
     ],
     answer: 0,
     explanation: "A registration statement is effective for one year from its effective date, or for any longer period during which the security is being offered or distributed in a nonexempt transaction by or for the issuer or an underwriter or dealer still offering an unsold allotment.",
@@ -773,10 +773,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An issuer is making a Rule 506 offering under Regulation D to investors in several states. Under NSMIA and the Uniform Securities Act, which statement is accurate?",
     choices: [
-      "The issuer must register the offering by qualification in each state",
-      "The securities are federal covered securities; states may require a notice filing, consent to service of process and a fee, but may not review the offering's merits",
-      "States may not require any filing or fee for the offering",
-      "The issuer must register the offering by coordination in each state"
+      "The issuer must register the offering by qualification in each state where sales are made, and each state may review its merits",
+      "They are federal covered securities; states may require a notice filing, consent to service and a fee, but no merit review",
+      "States may not require any filing, fee or consent to service of process in connection with the offering",
+      "The issuer must register the offering by coordination in each state in which it plans to sell"
     ],
     answer: 1,
     explanation: "Securities sold in a Rule 506 offering are federal covered securities, so states cannot require registration or conduct merit review. States may, however, require a notice filing (typically a copy of the federal Form D), a consent to service of process and a fee, and they keep antifraud authority.",
@@ -791,9 +791,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Under the Uniform Securities Act, the Administrator may issue a stop order denying effectiveness of a registration statement, if it is in the public interest, upon finding that:",
     choices: [
       "The offering includes unreasonable amounts of underwriters' compensation or promoters' profits",
-      "The issuer has been in business for less than three years",
-      "The issuer is incorporated in another state",
-      "The issuer's industry has recently experienced price declines"
+      "The issuer has been in business for less than three years and has never reported a profitable year",
+      "The issuer is incorporated in another state and has its headquarters outside the state",
+      "The issuer's industry has recently experienced price declines and higher volatility"
     ],
     answer: 0,
     explanation: "Statutory grounds for a stop order include an incomplete or misleading registration statement, a willful violation of the Act, an offering that would work a fraud, and unreasonable underwriting compensation, promoters' profits or options. A young company, an out-of-state charter or an industry downturn is not by itself a ground.",
@@ -843,8 +843,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "The antifraud provisions apply even though the bonds are exempt from registration",
       "There is no violation, because exempt securities are not covered by the Act",
-      "Only federal law applies, because municipal securities are regulated by the MSRB",
-      "Only the issuer can be liable, not the agent"
+      "Only federal law applies, because municipal securities are regulated by the MSRB and SEC",
+      "Only the issuer can be liable, not the agent who made the statements"
     ],
     answer: 0,
     explanation: "An exemption only relieves a security from registration. The antifraud provisions of the Uniform Securities Act apply to the offer, sale or purchase of any security, exempt or not, and to the persons who make the misstatements.",
@@ -858,10 +858,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "A nonprofit religious organization issues bonds to finance construction of a school. Under the Uniform Securities Act, the bonds are:",
     choices: [
-      "Required to be registered by qualification",
-      "Not securities at all",
+      "Required to be registered by qualification, because they are sold to the public",
+      "Not securities at all, because a nonprofit issuer cannot pay a return",
       "Exempt from registration, but still subject to the antifraud provisions",
-      "Exempt only if sold to institutional investors"
+      "Exempt only if they are sold exclusively to institutional investors"
     ],
     answer: 2,
     explanation: "Securities issued by nonprofit religious, educational, benevolent, charitable, fraternal or similar organizations are exempt securities. They are still securities, so the antifraud provisions continue to apply. The exemption does not depend on who buys them.",
@@ -892,9 +892,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A promoter claims that the securities she sold in the state were exempt from registration. Under the Uniform Securities Act, the burden of proving the exemption is on:",
     choices: [
-      "The Administrator",
+      "The Administrator bringing the proceeding",
       "The person claiming the exemption",
-      "The buyer of the securities",
+      "The buyer who purchased the securities",
       "The SEC"
     ],
     answer: 1,
@@ -906,13 +906,13 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     domain: "LAW",
     topic: "Exempt Securities",
     concept: "exempt-securities",
-    difficulty: 3,
+    difficulty: 2,
     stem: "An individual employed by a broker-dealer effects transactions for customers only in U.S. Treasury securities and municipal bonds, both of which are exempt securities. Under the Uniform Securities Act, must she register as an agent?",
     choices: [
-      "No, because she sells only exempt securities",
+      "No, because an individual who effects transactions only in exempt securities is excluded from the definition of agent",
       "Yes, because the exemption applies to the securities, not to an individual who represents a broker-dealer",
       "No, as long as her commissions are paid by the broker-dealer rather than by the issuers",
-      "Only if she also sells mutual funds"
+      "Only if she also sells mutual funds or other nonexempt securities"
     ],
     answer: 1,
     explanation: "Exempt-security status frees the securities from registration, not the people who sell them. The agent exclusion for exempt securities covers individuals representing the issuer of certain exempt securities. An individual representing a broker-dealer in effecting transactions for customers is an agent and must register, whatever the securities are.",
@@ -945,7 +945,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "I and II only",
       "I, II and III only",
-      "II and IV only",
+      "II, III and IV only",
       "I, II, III and IV"
     ],
     answer: 1,
@@ -997,7 +997,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "The offer is also made to holders of the issuer's convertible bonds",
       "The issuer pays agents a commission for soliciting its existing shareholders in the state",
       "An underwriter receives a standby commission for agreeing to buy any unsubscribed shares",
-      "More than 10 shareholders in the state accept the offer"
+      "More than 10 shareholders in the state accept the offer and buy the additional shares"
     ],
     answer: 1,
     explanation: "The existing-holders exemption is lost if commissions or other remuneration (other than a standby commission) are paid for soliciting security holders in the state. Including convertible-security holders is expressly allowed, a standby commission is permitted, and the exemption has no 10-person limit; that limit belongs to the private placement exemption.",
@@ -1030,8 +1030,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Make neither offers nor sales until the registration is effective",
       "Make offers, but may not make any sales until the registration is effective",
-      "Make offers and sales, as long as a preliminary prospectus is delivered",
-      "Make sales only to existing customers of the broker-dealer"
+      "Make offers and sales, as long as a preliminary prospectus is delivered first",
+      "Make sales only to existing customers of the broker-dealer who have accounts with the firm"
     ],
     answer: 1,
     explanation: "The Act exempts an offer, but not a sale, of a security for which registration statements have been filed under both the Act and the Securities Act of 1933, if no stop order or refusal order is in effect. Sales, including binding orders, must wait until registration is effective.",
@@ -1079,9 +1079,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "A company gives one free share of its common stock as a bonus to each investor who buys its bonds. Under the Uniform Securities Act, the bonus shares are:",
     choices: [
-      "A gift, and therefore not subject to the Act",
-      "A stock dividend, and therefore not a sale",
-      "Exempt, because investors pay nothing extra for them",
+      "A gift, and therefore not subject to the Act's registration requirements",
+      "A stock dividend, and therefore not considered a sale",
+      "Exempt, because investors pay nothing extra to receive them",
       "Considered part of the purchase, and offered and sold for value"
     ],
     answer: 3,
@@ -1093,13 +1093,13 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     domain: "LAW",
     topic: "Offer and Sale",
     concept: "offer-and-sale-definitions",
-    difficulty: 3,
+    difficulty: 2,
     stem: "An issuer sells units consisting of bonds with attached warrants that may be exercised to buy the issuer's common stock. Under the Uniform Securities Act, the offer of the warrants:",
     choices: [
       "Is considered to include an offer of the common stock that may be acquired by exercising them",
-      "Involves no offer of the common stock until the warrants are actually exercised",
-      "Is exempt, because warrants are not securities",
-      "Is an offer of the warrants only, so the common stock never needs to be registered"
+      "Involves no offer of the common stock until the warrants are actually exercised by holders",
+      "Is exempt, because warrants are rights rather than securities under the Act",
+      "Is an offer of the warrants only, so the underlying common stock never needs to be registered or exempted"
     ],
     answer: 0,
     explanation: "Every offer or sale of a warrant or right to purchase another security, and of a security convertible into another security, is considered to include an offer of the other security. The common stock is therefore being offered now, so it too must be registered or exempt.",
@@ -1147,9 +1147,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "The primary purpose of the Securities Act of 1933 is to:",
     choices: [
-      "Regulate trading in the secondary market and on securities exchanges",
+      "Regulate trading in the secondary market, including the registration of exchanges and broker-dealers",
       "Require full and fair disclosure of material information about new securities offered to the public",
-      "Regulate the registration and conduct of investment advisers",
+      "Regulate the registration, conduct and recordkeeping of investment advisers",
       "Insure customer accounts against broker-dealer failure"
     ],
     answer: 1,
@@ -1161,10 +1161,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     domain: "LAW",
     topic: "Federal Securities Laws",
     concept: "securities-act-of-1933",
-    difficulty: 2,
+    difficulty: 1,
     stem: "After an issuer files a registration statement under the Securities Act of 1933, and before it becomes effective, an agent may:",
     choices: [
-      "Accept customer orders and payment, to be held until the effective date",
+      "Accept customer orders and payment, to be held in a separate escrow account until the effective date",
       "Distribute a preliminary prospectus and accept nonbinding indications of interest",
       "Send a sales brochure projecting the stock's likely returns",
       "Confirm sales to customers, subject to the registration becoming effective"
@@ -1181,10 +1181,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Once an issuer's registration statement becomes effective, an agent tells a client that the SEC has approved the new issue as a sound investment. This statement is:",
     choices: [
-      "Accurate, because an effective registration means the SEC approved the offering",
-      "Accurate only if the agent also delivers the final prospectus",
-      "Permissible if the issuer has been in business for at least 5 years",
-      "A misrepresentation, because the SEC does not approve securities or pass on the merits or accuracy of an offering"
+      "Accurate, because an effective registration means the SEC has reviewed and approved the offering",
+      "Accurate only if the agent also delivers the final prospectus before the client purchases",
+      "Permissible, as long as the issuer has been in business and reporting to the SEC for at least 5 years",
+      "A misrepresentation, because the SEC does not approve securities or pass on the merits of an offering"
     ],
     answer: 3,
     explanation: "An effective registration means only that the required disclosures were filed. The SEC does not approve or disapprove securities or guarantee the accuracy of the prospectus, and every prospectus carries a statement to that effect. Telling a client otherwise is a misrepresentation.",
@@ -1215,10 +1215,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "Which statement about a private placement under Rule 506(b) of Regulation D is accurate?",
     choices: [
-      "It may be sold to an unlimited number of accredited investors and up to 35 nonaccredited investors, without general solicitation",
-      "It may be advertised to the general public and sold to any investor",
-      "It must be registered with the SEC before any sales",
-      "It is limited to a total of 10 investors"
+      "It may be sold to unlimited accredited investors and up to 35 nonaccredited investors, with no general solicitation",
+      "It may be advertised to the general public and sold to any investor, as long as a disclosure document is provided",
+      "It must be registered with the SEC under the 1933 Act before any sales may be made to nonaccredited investors",
+      "It is limited to a total of 10 investors in each state"
     ],
     answer: 0,
     explanation: "Rule 506(b) permits unlimited accredited investors plus no more than 35 nonaccredited (but sophisticated) purchasers, and it prohibits general solicitation. General solicitation is allowed only under Rule 506(c), where every purchaser must be accredited. A Regulation D offering is exempt from SEC registration, and the 10-person limit is from the state private placement exemption.",
@@ -1250,8 +1250,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which of the following is regulated primarily by the Securities Exchange Act of 1934?",
     choices: [
       "Trading in the secondary market, including exchanges and broker-dealers",
-      "Disclosure requirements for new issues sold to the public",
-      "The structure and operation of mutual funds",
+      "Disclosure requirements for new issues sold to the public by underwriters",
+      "The structure, governance and operation of mutual funds",
       "Fiduciary standards for private-sector retirement plans"
     ],
     answer: 0,
@@ -1266,9 +1266,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Which statement about FINRA is accurate?",
     choices: [
-      "It is a federal agency that registers investment advisers",
-      "It is a self-regulatory organization that oversees its member broker-dealers and their registered representatives, subject to SEC oversight",
-      "It is a state agency that administers the Uniform Securities Act",
+      "It is a federal government agency created by Congress to register, examine and discipline investment advisers nationwide",
+      "It is a self-regulatory organization that oversees member broker-dealers and their registered reps, under SEC oversight",
+      "It is the state agency that administers and enforces the Uniform Securities Act in each state",
       "It is an organization that regulates insurance companies"
     ],
     answer: 1,
@@ -1283,9 +1283,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An SEC-registered investment adviser that is not a broker-dealer and is not affiliated with one asks whether FINRA's rules apply to it. Which answer is correct?",
     choices: [
-      "No; FINRA's authority extends to its broker-dealer members and their associated persons, not to stand-alone investment advisers",
-      "Yes; FINRA regulates every firm that is registered with the SEC",
-      "Yes; FINRA is the primary regulator of all investment advisers",
+      "No; FINRA's authority covers its broker-dealer members and their associated persons, not stand-alone advisers",
+      "Yes; FINRA regulates every firm registered with the SEC, including investment advisers that are not broker-dealers",
+      "Yes; FINRA is the primary regulator of all investment advisers that manage client assets",
       "Only if the adviser manages more than $100 million"
     ],
     answer: 0,
@@ -1297,7 +1297,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     domain: "LAW",
     topic: "Federal Securities Laws",
     concept: "securities-exchange-act-of-1934",
-    difficulty: 2,
+    difficulty: 1,
     stem: "Under the Securities Exchange Act of 1934, which body sets the initial margin requirement for customer purchases of securities on credit (Regulation T)?",
     choices: [
       "The Federal Reserve Board",
@@ -1317,10 +1317,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "The SEC uncovers evidence of willful securities fraud. Which statement best describes the SEC's enforcement authority?",
     choices: [
-      "It may conduct criminal trials and impose prison sentences itself",
-      "It has no authority over persons who are not registered with it",
+      "It may conduct criminal trials itself and impose prison sentences on persons found guilty of fraud",
+      "It has no authority over persons who are not registered with it, so it must refer unregistered promoters to the states",
       "It must defer to the state Administrator in every fraud case",
-      "It may bring civil actions and administrative proceedings, and it may refer cases to the Department of Justice for criminal prosecution"
+      "It may bring civil and administrative actions, and refer cases to the Department of Justice for criminal prosecution"
     ],
     answer: 3,
     explanation: "The SEC is a civil regulator. It can investigate, bring administrative proceedings and civil suits (seeking injunctions, disgorgement and civil penalties), and refer matters to the Department of Justice, which prosecutes crimes. Its antifraud authority reaches any person, registered or not.",
@@ -1348,13 +1348,13 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     domain: "LAW",
     topic: "Insider Trading",
     concept: "insider-trading",
-    difficulty: 3,
+    difficulty: 2,
     stem: "A corporate director tells his brother about an unannounced acquisition. The brother buys the stock and makes a $25,000 profit. The director does not trade. Under federal insider trading law, which statement is accurate?",
     choices: [
-      "The director cannot be penalized, because he made no profit himself",
-      "The director may face a civil penalty of up to three times the brother's $25,000 profit, even though he did not trade",
-      "Only the brother can be penalized, because only he traded",
-      "The director's penalty is limited to the $25,000 his brother earned"
+      "The director cannot be penalized, because he made no profit himself and did not trade the stock",
+      "The director may face a civil penalty of up to three times the brother's profit, though he did not trade",
+      "Only the brother can be penalized, because only a person who trades can violate insider trading law",
+      "The director's penalty is limited to the $25,000 his brother earned, with no multiple applied"
     ],
     answer: 1,
     explanation: "A tipper who passes material nonpublic information is liable for the tippee's trading. The civil penalty may be up to three times the profit gained or loss avoided by the person who traded on the tip, so the director faces up to $75,000 even though he did not trade.",
@@ -1402,10 +1402,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Which of the following would be considered material nonpublic information?",
     choices: [
-      "An unannounced agreement for the company to be acquired at a premium, learned from a friend in the CFO's office",
-      "A research report that a broker-dealer published to all of its clients",
-      "Earnings figures the company released in a press release this morning",
-      "Industry trends drawn from published government statistics"
+      "An unannounced agreement for the company to be acquired, learned from a friend in the CFO's office",
+      "A research report that a broker-dealer published and distributed to all of its clients last week",
+      "Earnings figures the company released to the public in a press release this morning",
+      "Industry sales trends drawn from published government statistics and trade association data"
     ],
     answer: 0,
     explanation: "Information is material if a reasonable investor would consider it important, and nonpublic if it has not been disseminated to the market. An unannounced acquisition is both. Published research, released earnings and public statistics have already been disseminated, so trading on them is not insider trading.",
@@ -1419,8 +1419,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "Under ITSFEA, which of the following persons may bring a private lawsuit for damages against a person who traded on material nonpublic information?",
     choices: [
-      "Any shareholder of the company, whether or not they traded",
-      "Only the company whose securities were traded",
+      "Any shareholder of the company, whether or not they bought or sold shares while the insider was trading",
+      "Only the company whose securities were traded, on behalf of all shareholders",
       "Only the SEC; private lawsuits are not permitted",
       "Investors who traded the same security at about the same time on the opposite side of the market"
     ],
@@ -1436,7 +1436,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "The Investment Company Act of 1940 classifies investment companies into which three types?",
     choices: [
-      "Open-end funds, closed-end funds and hedge funds",
+      "Open-end funds, closed-end funds and private hedge funds that accept accredited investors",
       "Face-amount certificate companies, unit investment trusts and management companies",
       "Mutual funds, variable annuities and real estate investment trusts",
       "Growth funds, income funds and balanced funds"
@@ -1470,10 +1470,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "Under the Investment Company Act of 1940, a registered fund's investment advisory contract generally must be:",
     choices: [
-      "Approved only by the fund's investment adviser",
+      "Approved only by the fund's investment adviser and its own board, since the adviser is the party that provides the services, with no shareholder vote or independent-director review required",
       "Filed with FINRA and renewed every five years",
       "Approved by the SEC before the fund may begin operations",
-      "Approved initially by a vote of a majority of the fund's outstanding shares, and continued after two years only if approved at least annually by the board or shareholders, including approval by a majority of the independent directors"
+      "Approved initially by a majority of the fund's outstanding shares, and after two years approved at least annually by the board or shareholders, including a majority of independent directors"
     ],
     answer: 3,
     explanation: "Section 15 of the 1940 Act requires the advisory contract to be approved by a majority of the fund's outstanding voting securities and, to continue beyond two years, to be approved at least annually by the board or the shareholders, with approval by a majority of the directors who are not interested persons. Neither the SEC nor FINRA approves the contract.",
@@ -1487,9 +1487,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Under the Investment Advisers Act of 1940, which of the following is excluded from the definition of investment adviser?",
     choices: [
-      "A pension consultant who is paid to recommend money managers to retirement plans",
+      "A pension consultant who is paid to recommend money managers and investment funds to corporate retirement plans",
       "A person whose advice relates only to securities that are direct obligations of, or guaranteed by, the U.S. government",
-      "A financial planner who charges an hourly fee and recommends specific mutual funds",
+      "A financial planner who charges an hourly fee and, as part of comprehensive plans, recommends specific mutual funds",
       "A sports agent who, for a fee, recommends specific stocks to athletes"
     ],
     answer: 1,
@@ -1501,13 +1501,13 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     domain: "LAW",
     topic: "Federal Securities Laws",
     concept: "investment-advisers-act-of-1940",
-    difficulty: 3,
+    difficulty: 2,
     stem: "Under the Investment Advisers Act of 1940, an adviser is exempt from SEC registration as an intrastate adviser if:",
     choices: [
-      "It has fewer than 15 clients in total, wherever located",
+      "It has fewer than 15 clients in total, wherever located, and does not hold itself out to the public as an investment adviser",
       "All of its clients are institutions",
-      "All of its clients are residents of the state where it maintains its principal office and it does not advise on securities listed on a national securities exchange",
-      "It advises only on mutual funds sold within its home state"
+      "All of its clients are residents of the state where it maintains its principal office and it does not advise on exchange-listed securities",
+      "It advises only on mutual funds sold within its home state and charges no performance fees"
     ],
     answer: 2,
     explanation: "The federal intrastate exemption is available only if every client resides in the adviser's home state and the adviser gives no advice about securities listed or admitted to trading on a national securities exchange. Such an adviser would still be subject to state registration.",
@@ -1521,10 +1521,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "After an investment adviser files its application for registration (Form ADV) with the SEC, the SEC must, within 45 days:",
     choices: [
-      "Conduct an on-site examination of the adviser",
+      "Conduct an on-site examination of the adviser's offices, books and records before granting registration",
       "Grant the registration or begin proceedings to determine whether registration should be denied",
       "Approve the adviser's fee schedule",
-      "Forward the application to FINRA for approval"
+      "Forward the application to FINRA, which must approve it"
     ],
     answer: 1,
     explanation: "Under the Investment Advisers Act, within 45 days of the filing date the SEC must either grant registration or institute proceedings to determine whether it should be denied. The SEC does not approve fees, and FINRA has no role in approving adviser registrations.",
@@ -1539,7 +1539,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "The antifraud provisions of Section 206 of the Investment Advisers Act of 1940 apply to:",
     choices: [
       "Investment advisers whether or not they are registered with the SEC, including advisers exempt from registration",
-      "Only SEC-registered advisers with more than $100 million under management",
+      "Only SEC-registered advisers with more than $100 million of regulatory assets under management that have clients in several states",
       "Only state-registered advisers",
       "Only broker-dealers that also provide advice"
     ],
@@ -1555,7 +1555,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "Under the Investment Advisers Act of 1940, an adviser may use the title \"investment counsel\" only if:",
     choices: [
-      "It has been registered with the SEC for at least 5 years",
+      "It has been registered with the SEC for at least 5 years without any disciplinary history and has filed all required annual amendments to its Form ADV",
       "It is also registered as a broker-dealer",
       "Its principal business is acting as an investment adviser and a substantial part of that business is providing investment supervisory services",
       "At least one of its principals is a licensed attorney"
@@ -1574,7 +1574,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Participates in the plan as an employee",
       "Exercises discretionary authority or control over plan management or plan assets, or gives investment advice to the plan for a fee",
-      "Performs only clerical recordkeeping tasks under the direction of others, with no discretion",
+      "Performs only clerical recordkeeping tasks for the plan under the direction of others, with no discretion over plan assets or administration of any kind",
       "Sells office supplies to the plan sponsor"
     ],
     answer: 1,
@@ -1603,13 +1603,13 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     domain: "LAW",
     topic: "Fiduciary Standards",
     concept: "erisa-fiduciary-duties",
-    difficulty: 2,
+    difficulty: 1,
     stem: "A plan trustee invests a large part of a company's pension plan assets in a below-market loan to a local developer, mainly to win goodwill for the sponsoring employer in its community. Which ERISA duty is the trustee most clearly violating?",
     choices: [
-      "The duty to deliver a Form ADV brochure to participants",
+      "The duty to deliver a Form ADV brochure to each participant before the plan invests",
       "The duty to obtain suitability information from each participant",
       "The exclusive purpose duty to act solely in the interest of participants and beneficiaries",
-      "The duty to register the plan with the state Administrator"
+      "The duty to register the plan with the state Administrator as an investment company"
     ],
     answer: 2,
     explanation: "ERISA requires a fiduciary to discharge plan duties solely in the interest of participants and beneficiaries and for the exclusive purpose of providing benefits and paying reasonable plan expenses. Sacrificing returns to benefit the employer violates that duty (and is also likely imprudent). Form ADV, suitability and state registration are not ERISA fiduciary duties.",
@@ -1624,7 +1624,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which of the following are duties of an ERISA plan fiduciary?\nI. Diversify plan investments to minimize the risk of large losses, unless it is clearly prudent not to\nII. Follow the plan documents, to the extent they are consistent with ERISA\nIII. Guarantee participants a minimum rate of return\nIV. Act solely in the interest of plan participants and beneficiaries",
     choices: [
       "I and IV only",
-      "II and III only",
+      "II, III and IV only",
       "I, II, III and IV",
       "I, II and IV only"
     ],
@@ -1674,9 +1674,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Under the Uniform Prudent Investor Act, may a trustee delegate investment and management functions to a professional investment adviser?",
     choices: [
-      "No; investment decisions are a nondelegable duty of the trustee",
-      "Yes, if the trustee uses reasonable care, skill and caution in selecting the adviser, setting the scope and terms of the delegation, and monitoring the adviser's performance",
-      "Yes, and once delegated the trustee has no further responsibility of any kind",
+      "No; under the Act, investment decisions remain a nondelegable personal duty of the trustee, who must make every decision itself",
+      "Yes, if it uses reasonable care, skill and caution in selecting the adviser, setting the delegation's terms and monitoring the adviser",
+      "Yes, and once it delegates, the trustee has no further responsibility of any kind for the trust's investments, including for monitoring",
       "Yes, but only to a beneficiary of the trust"
     ],
     answer: 1,
@@ -1691,9 +1691,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A trust investment chosen by a trustee loses value. Under the Uniform Prudent Investor Act, the trustee's compliance with the prudent investor rule is judged:",
     choices: [
-      "Solely by whether the investment made or lost money",
+      "Solely by whether the investment made or lost money over the period the trust held it",
       "By comparing the investment's return to a market index over the following year",
-      "By whether the beneficiaries approved the investment afterward",
+      "By whether the beneficiaries approved the investment afterward in writing",
       "In light of the facts and circumstances existing at the time of the decision, not by hindsight"
     ],
     answer: 3,
@@ -1708,10 +1708,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Under the Uniform Prudent Investor Act, a trustee must diversify the trust's investments unless:",
     choices: [
-      "The trustee reasonably determines that, because of special circumstances, the purposes of the trust are better served without diversifying",
-      "All of the beneficiaries are adults",
+      "The trustee reasonably determines that, because of special circumstances, the trust's purposes are better served without diversifying",
+      "All of the trust's beneficiaries are working adults who have substantial income and assets of their own",
       "The trust holds more than a specified dollar amount",
-      "The trustee personally prefers a concentrated strategy"
+      "The trustee personally prefers a concentrated strategy and believes it will outperform over the long term"
     ],
     answer: 0,
     explanation: "The UPIA requires diversification as a general rule, with an exception only when the trustee reasonably determines that special circumstances (for example, tax consequences or a family business the trust is meant to keep) make the trust's purposes better served without it. Personal preference, beneficiaries' ages or trust size do not create an exception.",
@@ -1725,7 +1725,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "Which of the following statements is consistent with the Uniform Prudent Investor Act?",
     choices: [
-      "Trustees are prohibited from investing in derivatives or other specific categories of investments",
+      "Trustees are prohibited from investing in derivatives, commodities or other specific categories of investments",
       "A trustee who has special investment skills, or who represented having them, must use those skills",
       "Each trust investment is evaluated in isolation rather than as part of the overall portfolio",
       "Investment costs are irrelevant as long as the portfolio's returns are high"
@@ -1742,8 +1742,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A professional trustee accepts appointment for a trust that holds a single concentrated stock position. Under the Uniform Prudent Investor Act, the trustee should:",
     choices: [
-      "Keep the existing holdings indefinitely, because the trustee is not responsible for assets it did not select",
-      "Within a reasonable time, review the trust's assets and decide whether to keep or dispose of them to bring the portfolio into compliance with the Act",
+      "Keep the existing holdings indefinitely, because a successor trustee is not responsible for any assets it did not itself select for the trust",
+      "Within a reasonable time, review the trust's assets and decide whether to keep or dispose of them to comply with the Act",
       "Sell every asset immediately, regardless of tax or market consequences",
       "Wait for the beneficiaries to request a review"
     ],
@@ -1759,7 +1759,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Which statement best describes the North American Securities Administrators Association (NASAA)?",
     choices: [
-      "A federal agency that registers investment advisers with less than $100 million under management",
+      "A federal agency that registers and examines investment advisers with less than $100 million of regulatory assets under management",
       "A self-regulatory organization for broker-dealers",
       "The state agency that administers the Uniform Securities Act in every state",
       "An association of state securities regulators that develops model rules and policy; it does not itself enforce securities laws"
