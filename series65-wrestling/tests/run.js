@@ -123,7 +123,7 @@ test('titles require mastery, in order, and the final title needs 3 consecutive 
   S65.Store.reset(); S65.Bank.build();
   const G = S65.Game;
   // Strong practice in every domain
-  for (let round = 0; round < 70; round++) for (const d of E.domains) { const q = S65.Bank.byDomain[d.id][round % S65.Bank.byDomain[d.id].length]; G.onAnswer(q, round % 10 !== 0, { ms: 4000 }); }
+  for (let round = 0; round < 70; round++) for (const d of E.domains) { const list = S65.Bank.byDomain[d.id]; const q = list[Math.floor((round * list.length) / 70)]; G.onAnswer(q, round % 10 !== 0, { ms: 4000 }); }
   G.checkRanks();
   assert.strictEqual(G.RANKS[G.rankIndex()].id, 'main', 'should reach Main Event Superstar from practice alone');
   const exam = (pct, dom = pct) => ({ date: Date.now(), seed: Math.random(), correct: Math.round(130 * pct), scored: 130, pct, passed: pct >= 92 / 130, complete: true, official: true,
