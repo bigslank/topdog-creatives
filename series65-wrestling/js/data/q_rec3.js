@@ -117,13 +117,13 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "A client tells his adviser that he may need to withdraw a substantial part of his account on short notice for possible medical expenses. Which investment would be LEAST appropriate for these funds?",
     choices: [
-      "A money market fund",
+      "A government money market fund",
       "Short-term Treasury bills",
-      "An interest in a non-traded real estate limited partnership",
+      "A hedge fund with a two-year lock-up",
       "A short-term, high-quality bond fund"
     ],
     answer: 2,
-    explanation: "Liquidity is the ability to convert an investment to cash quickly without a significant loss of value. Non-traded limited partnership interests have no active secondary market and may be impossible to sell quickly at a fair price, making them a poor fit for money that may be needed on short notice. Money market funds, T-bills, and short-term high-quality bond funds are highly liquid.",
+    explanation: "Liquidity is the ability to convert an investment to cash quickly without a significant loss of value. A hedge fund with a two-year lock-up does not allow redemptions until the lock-up ends, and even then may permit withdrawals only periodically with advance notice, making it a poor fit for money that may be needed on short notice. Money market funds, T-bills, and short-term high-quality bond funds are highly liquid.",
     ref: "Investment objectives: liquidity"
   },
   {
@@ -254,8 +254,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A new client's risk questionnaire describes him as 'aggressive,' but during the interview he mentions that he sold all of his stock holdings near the bottom of the last bear market. How should the adviser interpret this?",
     choices: [
       "The questionnaire result should be accepted without further discussion",
-      "His actual behavior suggests his true risk tolerance may be lower than his questionnaire indicates, and the adviser should explore this further",
-      "His past selling proves he has high risk capacity",
+      "His true risk tolerance may be lower than the questionnaire shows, which should be explored",
+      "His past selling demonstrates that he has a high capacity for risk",
       "Past behavior is irrelevant because only financial information determines suitability"
     ],
     answer: 1,
@@ -675,15 +675,15 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Capital Market Theory",
     concept: "modern-portfolio-theory",
     difficulty: 1,
-    stem: "As an investor adds more stocks from different industries to a portfolio, which type of risk is reduced?",
+    stem: "A client owns 25 different stocks, all of them regional banks. She believes she is well diversified because she owns so many companies. Which statement is most accurate?",
     choices: [
-      "Systematic (market) risk",
-      "Interest rate risk affecting the entire market",
-      "Unsystematic (company-specific) risk",
-      "Purchasing power risk"
+      "Her portfolio has eliminated unsystematic risk because it holds more than 20 stocks",
+      "Her portfolio has no remaining systematic risk",
+      "Her portfolio still has substantial industry-specific risk",
+      "Her portfolio has less risk than a 25-stock portfolio spread across many industries"
     ],
     answer: 2,
-    explanation: "Diversification across many companies and industries reduces unsystematic risk, the risk unique to an individual company or industry, such as a failed product or a lawsuit. Systematic risks, including broad market, interest rate, and purchasing power risk, affect nearly all securities and cannot be diversified away.",
+    explanation: "Diversification depends on low correlation among holdings, not just their number. Stocks in a single industry tend to move together in response to the same industry events (here, for example, interest rate changes, credit problems, or bank regulation), so the portfolio remains exposed to large unsystematic (industry-specific) risk. A portfolio of the same size spread across many industries would have lower risk. Systematic risk can never be diversified away, and no number of stocks automatically eliminates unsystematic risk.",
     ref: "Modern portfolio theory; diversifiable risk"
   },
   {
@@ -941,10 +941,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "What is the primary rationale for a core-satellite portfolio structure?",
     choices: [
-      "To eliminate all market risk from the portfolio",
-      "To keep overall costs and deviation from the benchmark controlled while still seeking excess returns in part of the portfolio",
-      "To guarantee that the portfolio outperforms its benchmark",
-      "To avoid owning any index funds"
+      "To eliminate market risk by combining passive and active funds",
+      "To control costs and tracking error while seeking excess return with part of the assets",
+      "To guarantee that the portfolio outperforms its benchmark each year",
+      "To avoid owning index funds while still diversifying broadly"
     ],
     answer: 1,
     explanation: "The low-cost passive core keeps expenses down and the portfolio close to its benchmark, while the smaller active satellites give managers a chance to add alpha without putting the whole portfolio at the mercy of active-management risk. No structure eliminates market risk or guarantees outperformance, and index funds are typically the core.",
@@ -1026,9 +1026,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A client asks why her adviser rebalances her portfolio when stocks have been performing well. The best explanation is that rebalancing:",
     choices: [
-      "Guarantees higher returns than a buy-and-hold approach",
-      "Eliminates systematic risk",
-      "Keeps the portfolio's risk level consistent with the target allocation, which would otherwise drift toward the better-performing, often riskier, asset",
+      "Guarantees higher returns than a buy-and-hold approach over time",
+      "Eliminates the portfolio's exposure to systematic risk",
+      "Keeps the portfolio's risk in line with the client's target allocation",
       "Is required by the Uniform Securities Act at least quarterly"
     ],
     answer: 2,
@@ -1167,15 +1167,15 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Securities Analysis",
     concept: "technical-indicators",
     difficulty: 3,
-    stem: "Short interest in a stock has risen to a high level. Many technical analysts interpret high short interest as:",
+    stem: "Short interest in a stock has risen to a high level. Under the short interest theory used in technical analysis, this is interpreted as:",
     choices: [
       "Bearish, because short sellers are always correct",
-      "Bullish, because the short sellers must eventually buy shares to cover their positions",
+      "Bullish, because short sellers must eventually buy to cover",
       "Irrelevant, because short sales are not reported",
       "A sign that the company will be delisted"
     ],
     answer: 1,
-    explanation: "Technicians often view large short interest as a potentially bullish indicator, because every short position must eventually be closed by buying the stock, creating built-in future demand that can drive the price up (a short squeeze). Short sellers are not always right, short interest is regularly reported, and it is not a delisting signal.",
+    explanation: "The short interest theory (a contrarian indicator) treats large short interest as a potentially bullish sign because every short position must eventually be closed by buying the stock, creating built-in future demand that can drive the price up (a short squeeze). Short sellers are not always right, short interest is regularly reported, and it is not a delisting signal.",
     ref: "Technical analysis: short interest"
   },
   {
@@ -1288,8 +1288,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A sector rotation strategy is based on which assumption?",
     choices: [
-      "All sectors perform identically over every phase of the business cycle",
-      "Different sectors tend to outperform at different stages of the business cycle, and the manager can anticipate those stages",
+      "All sectors perform about the same in every phase of the business cycle",
+      "Different sectors tend to lead at different stages of the business cycle",
       "Markets are strong-form efficient, so sector weights do not matter",
       "A portfolio should always be equally weighted across all sectors"
     ],
@@ -1306,9 +1306,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which statement about growth stocks is most accurate?",
     choices: [
       "They typically pay high dividends and trade at low P/E ratios",
-      "Investors accept high P/E ratios because they expect rapid future earnings growth, and the stocks tend to be relatively volatile",
+      "They trade at high P/E ratios because investors expect rapid earnings growth",
       "They are chosen mainly because they trade below their book value",
-      "They are generally the most suitable choice for income-oriented retirees"
+      "They are generally the most suitable holding for income-oriented retirees"
     ],
     answer: 1,
     explanation: "Growth stocks usually reinvest earnings rather than paying large dividends, and they trade at high P/E ratios because investors are paying for expected rapid growth; if that growth disappoints, prices can fall sharply, making them relatively volatile. High dividends, low P/E ratios, and prices below book value describe value stocks, which better suit income needs.",
@@ -1390,10 +1390,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "What is the primary purpose of an investment policy statement (IPS)?",
     choices: [
-      "To provide a written framework of the client's objectives, constraints, and investment guidelines that directs and evaluates portfolio management",
-      "To register the adviser with the state Administrator",
-      "To guarantee the client a minimum annual return",
-      "To disclose the adviser's disciplinary history"
+      "To set out the client's objectives, constraints, and guidelines for the portfolio",
+      "To register the adviser with the state Administrator before accepting clients",
+      "To guarantee the client a minimum annual rate of return",
+      "To disclose the adviser's disciplinary history to the client"
     ],
     answer: 0,
     explanation: "An IPS documents the client's return and risk objectives, constraints, asset allocation, and guidelines such as rebalancing and benchmarks, giving the adviser a road map and a standard for evaluating results. It is not a registration document, cannot guarantee returns, and is not the vehicle for disciplinary disclosure (that is done through the adviser's disclosure brochure and registration filings).",
