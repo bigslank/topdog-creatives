@@ -37,10 +37,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "A client in the 35% federal tax bracket asks her adviser to buy municipal bonds inside her traditional IRA to get the most tax benefit. The adviser should explain that this is generally unsuitable because:",
     choices: [
-      "Municipal bonds are legally prohibited from being held in an IRA",
+      "Municipal bonds are legally prohibited from being held in an IRA or any other tax-qualified retirement account",
       "Municipal bond interest automatically becomes subject to the AMT inside an IRA",
-      "The IRA already shelters income, so she gives up yield for a tax exemption she cannot use, and distributions will be taxed as ordinary income anyway",
-      "Municipal bonds carry too much credit risk for any retirement account"
+      "She gives up yield for a tax exemption she cannot use, and IRA withdrawals are taxed as ordinary income",
+      "Municipal bonds carry too much credit and liquidity risk to be suitable for any retirement account"
     ],
     answer: 2,
     explanation: "Munis pay lower yields because their interest is tax-exempt; inside a tax-deferred account that advantage is wasted, and traditional IRA withdrawals are taxed as ordinary income regardless of the source. Munis are not prohibited in IRAs, and the AMT is not triggered by holding them there.",
@@ -180,7 +180,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "On January 1 a client invests $10,000. The portfolio is flat through June. On July 1 she deposits an additional $90,000, just before a strong rally that lasts through year-end. Compared with the time-weighted return, the dollar-weighted return for the year will most likely be:",
     choices: [
       "Higher, because most of the money was invested during the strong period",
-      "Lower, because the deposit diluted the portfolio's earlier gains",
+      "Lower, because the large July deposit diluted the portfolio's earlier gains",
       "Identical, because both measures ignore cash flows",
       "Lower, because dollar-weighted return excludes the effect of deposits"
     ],
@@ -215,7 +215,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "She deducts the $1,000 loss, and her basis in the new shares is $4,200",
       "The $1,000 loss is disallowed and added to the basis of the new shares, making the basis $5,200",
-      "The $1,000 loss is disallowed and permanently lost; her basis in the new shares is $4,200",
+      "The $1,000 loss is disallowed and permanently lost, and her basis in the new shares is just $4,200",
       "She deducts $800 of the loss, and her basis in the new shares is $5,000"
     ],
     answer: 1,
@@ -301,7 +301,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Fully taxable as ordinary income",
       "Partly a tax-free return of cost basis and partly ordinary income, as determined by the exclusion ratio",
       "Taxed entirely at long-term capital gains rates",
-      "Entirely tax-free until all basis is recovered, then taxed as capital gains"
+      "Entirely tax-free until all of the cost basis has been recovered, and then taxed as long-term capital gains"
     ],
     answer: 1,
     explanation: "Annuitized payments from a nonqualified annuity are split by the exclusion ratio: the portion representing after-tax investment is a tax-free return of basis, and the rest is ordinary income. Annuity earnings are never taxed as capital gains.",
@@ -334,7 +334,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Taxed as ordinary income plus a 10% early withdrawal penalty",
       "Tax-free, because the money was her own contributions",
-      "Taxed as a capital gain plus a 10% early withdrawal penalty",
+      "Taxed as a long-term capital gain plus a 10% early withdrawal penalty",
       "Taxed as ordinary income with no penalty"
     ],
     answer: 0,
@@ -385,7 +385,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "A direct trustee-to-trustee transfer between IRAs is not subject to the one-rollover-per-12-months limit",
       "An indirect IRA-to-IRA rollover must be completed within 90 days",
-      "Direct transfers between IRAs are subject to 20% mandatory withholding",
+      "Direct trustee-to-trustee transfers between IRAs are subject to 20% mandatory federal income tax withholding",
       "An individual may complete an unlimited number of 60-day IRA-to-IRA rollovers each year"
     ],
     answer: 0,
@@ -417,7 +417,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "A plan sponsor has structured its 401(k) plan to comply with ERISA §404(c). Which responsibility does the plan fiduciary STILL retain?",
     choices: [
-      "Liability for losses resulting from a participant's own allocation choices",
+      "Liability for investment losses resulting from each participant's own allocation choices",
       "Guaranteeing each participant's account balance",
       "Choosing each participant's asset allocation",
       "Prudently selecting and monitoring the investment options offered under the plan"
@@ -486,7 +486,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A husband and wife own a brokerage account as joint tenants with right of survivorship (JTWROS). When the husband dies, his interest in the account:",
     choices: [
       "Passes automatically to his wife as the surviving tenant",
-      "Passes through probate according to his will",
+      "Passes through probate according to the terms of his will",
       "Passes to his estate and then to his children",
       "Must be sold and the proceeds distributed to his heirs"
     ],

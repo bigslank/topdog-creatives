@@ -125,7 +125,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A retiree wants to choose investments solely on the basis of the highest current yield. The adviser should explain that:",
     choices: [
       "current yield always exceeds total return, so it overstates performance",
-      "current yield includes unrealized capital gains, so it is the best measure of overall performance",
+      "current yield already includes unrealized capital gains as well as income, so it is the best measure of an investment's overall performance",
       "total return measures only income, so it cannot be compared with current yield",
       "current yield ignores changes in price, so an investment with a high current yield can still produce a low or negative total return"
     ],
@@ -235,8 +235,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An adviser tells a client that a diversified stock fund has an expected return of 8%. Which statement about this figure is most accurate?",
     choices: [
-      "The fund is projected to earn 8% every year with little variation",
-      "8% is a probability-weighted average of possible outcomes; actual returns in any given year may differ substantially",
+      "The fund is projected to earn 8% every year with little variation, because the figure is based on its long-term history",
+      "8% is a probability-weighted average of possible outcomes; actual returns in a given year may differ widely",
       "8% is the minimum return the fund is expected to earn",
       "8% is the fund's historical return after adjusting for beta"
     ],
@@ -264,7 +264,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "The dollar-weighted return of a portfolio is calculated as:",
     choices: [
-      "the geometric linking of the returns for each sub-period between cash flows",
+      "the geometric linking of the returns for each sub-period between cash flows, so deposits and withdrawals have no effect",
       "the arithmetic average of the portfolio's annual returns",
       "the portfolio's excess return divided by its standard deviation",
       "the internal rate of return that equates the beginning value and all cash flows with the ending value"
@@ -322,7 +322,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Standard deviation, as used in evaluating investments, measures:",
     choices: [
-      "only systematic risk, relative to the overall market",
+      "only systematic risk: the variability of an investment's returns relative to the overall market",
       "total risk: the variability of an investment's returns around its average return",
       "the degree to which two securities move together",
       "the return earned per unit of beta"
@@ -381,7 +381,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which statement about beta is correct?",
     choices: [
       "A beta of 1.0 means the security has no risk",
-      "Beta measures total risk, including company-specific risk",
+      "Beta measures total risk, including company-specific risk, and is the same as standard deviation",
       "The market has a beta of 1.0, and Treasury bills have a beta of approximately zero",
       "A negative beta means the security is more volatile than the market"
     ],
@@ -398,7 +398,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "The Sharpe ratio measures:",
     choices: [
       "excess return per unit of systematic risk (beta)",
-      "the return earned above that predicted by the capital asset pricing model",
+      "the return earned above that predicted by the capital asset pricing model for the portfolio's beta",
       "excess return over a benchmark per unit of tracking error",
       "excess return over the risk-free rate per unit of total risk (standard deviation)"
     ],
@@ -499,7 +499,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Alpha of +1.5%: the manager outperformed because the portfolio beat the market",
       "Alpha of -0.9%: the manager underperformed given the amount of market risk taken",
       "Alpha of +9.5%: the manager earned a large premium over the risk-free rate",
-      "Alpha of +0.9%: the manager slightly outperformed after adjusting for risk"
+      "Alpha of +0.9%: the manager slightly outperformed the market after adjusting for risk"
     ],
     answer: 1,
     explanation: "CAPM expected return = 2% + 1.3 x (10% - 2%) = 2% + 10.4% = 12.4%. Alpha = 11.5% - 12.4% = -0.9%. Although the portfolio beat the market, its high beta means it should have earned 12.4%, so on a risk-adjusted basis the manager underperformed.",
@@ -714,7 +714,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "inverted and expected to stay inverted",
       "flat and expected to stay flat",
-      "normal (upward sloping) and expected to shift sharply upward",
+      "normal (upward sloping) and expected to shift sharply upward over the holding period",
       "normal (upward sloping) and expected to remain relatively stable"
     ],
     answer: 3,
@@ -765,7 +765,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "It guarantees a profit if the plan is continued for at least five years",
       "It results in buying more shares when prices are low and fewer shares when prices are high",
-      "It ensures the average cost per share will be higher than the average price per share",
+      "It ensures the average cost per share will be higher than the average market price per share over time",
       "It protects the investor against loss in a steadily declining market"
     ],
     answer: 1,
@@ -783,7 +783,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "The plan works only if the client invests a larger amount each time the price rises",
       "The plan eliminates market risk, so the client can ignore the fund's volatility",
       "The client must have the financial ability and discipline to keep investing through periods of declining prices",
-      "The plan should be stopped whenever prices fall, then restarted once prices recover"
+      "The plan should be stopped whenever prices fall, then restarted once prices have recovered to the original purchase level"
     ],
     answer: 2,
     explanation: "Dollar cost averaging's advantage comes from buying more shares when prices are low, so stopping during a downturn defeats its purpose. The client must be able and willing to keep investing the same amount through market declines. The method uses a fixed dollar amount, not a rising one, and it does not eliminate market risk.",
@@ -879,7 +879,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "The client receives $150, because the shares were sold in her account",
       "The client owes $150, which is paid to the lender of the borrowed shares",
-      "There is no effect, because dividends are not paid on borrowed shares",
+      "There is no effect, because dividends are never paid on shares that have been borrowed",
       "The dividend is credited against the client's margin requirement"
     ],
     answer: 1,
@@ -906,7 +906,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A client bought $50,000 of stock on margin with the 50% Regulation T deposit. The market value has fallen to $40,000. Assuming a 25% maintenance requirement, what is the client's equity, and will a maintenance call be issued?",
     choices: [
-      "$15,000; a call will be issued because equity is below 50% of market value",
+      "$15,000; a call will be issued because equity has fallen below 50% of the account's market value",
       "$25,000; no call, because equity is unchanged from the original deposit",
       "$20,000; a call will be issued because the account has lost 20% of its value",
       "$15,000; no call, because equity is 37.5% of market value, above the 25% minimum"
@@ -926,7 +926,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "issue a maintenance call and may sell securities in the account if the call is not met",
       "be required to wait 30 days before liquidating any securities",
       "automatically convert the margin account into a cash account",
-      "require the client to deposit enough to restore equity to 100% of market value"
+      "require the client to deposit enough cash to restore the account's equity to 100% of market value"
     ],
     answer: 0,
     explanation: "A maintenance call requires the client to deposit cash or securities. If the client does not meet it, the firm may liquidate positions, and the margin agreement typically allows it to do so without prior notice when necessary. There is no 30-day waiting period, and the call is to restore the maintenance level, not full payment.",

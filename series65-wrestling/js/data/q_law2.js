@@ -8,9 +8,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "A state-registered investment adviser has its principal office in State A and complies with State A's net capital and bonding requirements. It is also registered in State B, whose requirements are higher. Under NSMIA, which statement is correct?",
     choices: [
-      "The adviser must meet State B's higher requirements because they are stricter",
+      "The adviser must meet State B's higher net capital and bonding requirements because they are stricter than State A's",
       "The adviser must meet whichever state's requirements the SEC selects",
-      "State B may not require higher net capital or additional bonding than State A, as long as the adviser complies with State A's rules",
+      "State B may not impose higher net capital or bonding requirements than State A, its home state",
       "The adviser must register with the SEC to avoid conflicting state requirements"
     ],
     answer: 2,
@@ -25,8 +25,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Which of the following arrangements would cause an investment adviser to have custody of client assets?",
     choices: [
-      "The adviser serves as general partner of a limited partnership whose limited partners are advisory clients",
-      "The adviser has trading authority over client accounts held at an unaffiliated custodian",
+      "The adviser is general partner of a limited partnership in which clients are limited partners",
+      "The adviser has discretionary trading authority over client accounts held at an unaffiliated qualified custodian",
       "The adviser receives copies of trade confirmations from the executing broker",
       "The adviser sends clients quarterly performance reports it prepares from custodian data"
     ],
@@ -76,8 +76,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "An investment adviser organized as a partnership has five partners. One partner holding a minority interest retires. Under the Uniform Securities Act, which statement is accurate?",
     choices: [
-      "The withdrawal of a minority partner is not an assignment, but the adviser must notify clients of the change in membership within a reasonable time",
-      "Every client contract is automatically assigned and must be re-signed",
+      "The minority partner's withdrawal is not an assignment, but clients must be notified within a reasonable time",
+      "Every client contract is automatically assigned and must be re-signed by each client before the adviser can continue",
       "The adviser must withdraw its registration and reapply as a new firm",
       "No notice to clients is required for any change in partnership membership"
     ],
@@ -110,10 +110,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Each of the following is an exempt transaction under the Uniform Securities Act EXCEPT:",
     choices: [
-      "A sale of securities by the executor of an estate",
+      "A sale of securities by the executor of an estate in the course of settling it",
       "A sale of securities to an insurance company",
       "An isolated non-issuer transaction",
-      "A broker-dealer's solicited sale of a non-exempt, unregistered new issue to retail investors"
+      "A solicited sale of an unregistered, non-exempt new issue to retail investors"
     ],
     answer: 3,
     explanation: "Transactions by fiduciaries such as executors, sales to institutional investors such as insurance companies, and isolated non-issuer transactions are exempt transactions. A solicited public sale of a non-exempt new issue to retail investors is not exempt; the security would have to be registered. Exempt transactions remain subject to the antifraud provisions.",
@@ -128,7 +128,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An agent wants to sell shares of a private company to some of his customers, and the transactions would not be recorded on his broker-dealer's books. Under NASAA model rules, what is required to avoid an unethical practice?",
     choices: [
       "Disclosure to the customers that the firm is not involved",
-      "Written authorization from the employing broker-dealer before the transactions are executed",
+      "Prior written authorization from his employing broker-dealer",
       "A signed acknowledgment from each customer that the sale was unsolicited",
       "Notice to the Administrator within 30 days after the sales"
     ],
@@ -145,8 +145,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An investment adviser representative recommends a fund family that pays her firm additional compensation for steering clients to it. She does not tell clients about the payments. This is:",
     choices: [
       "Acceptable, because the funds are suitable for the clients",
-      "Acceptable, as long as the payments are below industry averages",
-      "A breach of fiduciary duty and an unethical practice, because the material conflict was not disclosed",
+      "Acceptable, as long as the payments are below industry averages for similar fund families",
+      "A breach of fiduciary duty, because the material conflict was not disclosed",
       "Acceptable, because only broker-dealers must disclose compensation"
     ],
     answer: 2,
@@ -179,7 +179,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An investment adviser that is affiliated with a broker-dealer wants to sell a bond from the firm's own inventory to an advisory client (a principal transaction). Under the Investment Advisers Act and NASAA model rules, the adviser must:",
     choices: [
       "Rely on a one-time blanket consent in the advisory contract that covers all future principal trades",
-      "Disclose in writing the capacity in which it is acting and obtain the client's consent before completion of the transaction",
+      "Disclose its capacity in writing and obtain the client's consent before the trade is completed",
       "Notify the client of its capacity within 30 days after the trade",
       "Do nothing special, as long as the price is fair"
     ],
@@ -197,8 +197,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "The customer is over age 65",
       "The agent guarantees the customer against losses",
-      "The customer and the employing broker-dealer give written authorization, and the agent's share is in proportion to the agent's contribution to the account",
-      "The agent shares in profits only, never in losses"
+      "The customer and the firm authorize it in writing, and the agent's share is proportionate to his contribution",
+      "The agent shares only in the account's profits, never in its losses, and the customer approves the arrangement in writing"
     ],
     answer: 2,
     explanation: "An agent may share in a customer's account only with prior written authorization from the customer and the employing firm, and generally only in direct proportion to the agent's financial contribution (joint accounts with immediate family members are an exception to proportionality under FINRA rules). Sharing in profits only, or guaranteeing against loss, is prohibited.",
@@ -213,7 +213,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An agent contributes 20% of the money in a joint account with a customer who is not a family member. Both the customer and the broker-dealer approve the arrangement in writing, and the agent will receive 50% of the profits and bear 50% of the losses. Which statement is correct?",
     choices: [
       "The arrangement is improper because the agent's share is not proportionate to the agent's contribution",
-      "The arrangement is proper because both the customer and the firm approved it in writing",
+      "The arrangement is proper because both the customer and the broker-dealer approved it in writing in advance",
       "The arrangement is proper because the agent shares in losses as well as profits",
       "The arrangement is improper because agents may never share in customer accounts"
     ],
@@ -247,9 +247,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An SEC-registered adviser pays a promoter cash for each client referral. Under the SEC Marketing Rule, which of the following is generally required?",
     choices: [
       "SEC approval of each referral before the client signs",
-      "That the promoter be a current client of the adviser",
+      "That the promoter be a current client of the adviser who has held an account for at least one year before referring others",
       "Nothing, because cash referral fees are prohibited",
-      "Disclosure to the referred investor that the promoter is compensated and of any material conflicts, plus a written agreement with the promoter (subject to limited exceptions)"
+      "Disclosure that the promoter is compensated and of material conflicts, plus a written agreement (with limited exceptions)"
     ],
     answer: 3,
     explanation: "The Marketing Rule treats a paid referral as an endorsement or testimonial: the adviser must ensure clear and prominent disclosure of the compensation and material conflicts, oversee compliance, and, above a de minimis amount and for non-affiliated promoters, have a written agreement. Certain disqualified persons may not be compensated. Referral fees are not prohibited, and the SEC does not approve referrals.",
@@ -281,8 +281,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An investment adviser representative moves from Firm A to Firm B, both state-registered advisers in the same state. Which statement is correct?",
     choices: [
       "Her registration transfers automatically to Firm B, with no filings needed",
-      "She may begin advising Firm B clients immediately and register within 90 days",
-      "Firm A files Form U5, Firm B files Form U4, and she may not act for Firm B in the state until that registration is effective",
+      "She may begin advising Firm B clients immediately, as long as Firm B files her registration within 90 days",
+      "Firm A files Form U5, Firm B files Form U4, and she may not act for Firm B until registered",
       "Only Firm B must make a filing, using Form ADV-W"
     ],
     answer: 2,
@@ -331,9 +331,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A registered broker-dealer organized as a partnership reorganizes into a new corporation midway through the registration year. Under the Uniform Securities Act, the firm may:",
     choices: [
-      "Continue operating under the partnership's registration indefinitely",
+      "Continue operating under the partnership's existing registration indefinitely without any new filing",
       "Not do business until the start of the next calendar year",
-      "File an application to register the successor for the unexpired portion of the registration year",
+      "File an application to register the successor for the rest of the registration year",
       "Register only by applying to the SEC"
     ],
     answer: 2,
@@ -365,8 +365,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A customer bought a non-exempt security that should have been registered in her state but was not. She still owns it and sues the seller under the Uniform Securities Act. She may generally recover:",
     choices: [
-      "Three times the purchase price as punitive damages",
-      "The consideration paid plus interest at the statutory rate and reasonable attorneys' fees, less any income received on the security",
+      "Three times the purchase price as punitive damages, plus reasonable attorneys' fees and court costs",
+      "The price paid plus interest and reasonable attorneys' fees, less any income received",
       "Only the current market value of the security",
       "Nothing, because the seller's violation was not intentional"
     ],
@@ -417,8 +417,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A firm's privacy notice under Regulation S-P must generally describe:",
     choices: [
       "The firm's net capital and financial condition",
-      "The categories of nonpublic personal information the firm collects and discloses, and the customer's right to opt out of certain sharing with nonaffiliated third parties",
-      "The names of every employee with access to customer records",
+      "The categories of nonpublic personal information it collects and shares, and the customer's opt-out rights",
+      "The names and job titles of every employee, contractor and outside vendor with access to the customer's records",
       "The customer's account performance for the past year"
     ],
     answer: 1,
@@ -433,9 +433,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Which statement about a trusted contact person named on a customer's brokerage account is accurate?",
     choices: [
-      "The firm may contact the person about possible financial exploitation or to confirm the customer's contact information or health status, but the person has no authority to transact in the account",
+      "The firm may contact the person about suspected exploitation or the customer's contact information or health, but the person cannot trade",
       "The person automatically has power of attorney over the account",
-      "The person may place trades if the customer cannot be reached",
+      "The person may place trades and request withdrawals on the customer's behalf whenever the firm cannot reach the customer after a reasonable effort",
       "The firm must obtain the person's approval before every withdrawal"
     ],
     answer: 0,
@@ -450,9 +450,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "An investment adviser representative reasonably believes that an elderly client is being financially exploited by a relative. Under the approach of the NASAA Model Act to Protect Vulnerable Adults from Financial Exploitation, the IAR's firm should:",
     choices: [
-      "Take no action without the client's written permission",
+      "Take no action of any kind without first obtaining the client's written permission, because privacy rules forbid any disclosure",
       "Immediately liquidate the client's account",
-      "Promptly notify adult protective services and the state securities regulator; the model act also permits a temporary delay of disbursements and provides immunity for good-faith actions",
+      "Promptly notify adult protective services and the state securities regulator; it may also temporarily delay disbursements",
       "Move the client's funds into the IAR's personal account for safekeeping"
     ],
     answer: 2,
@@ -538,7 +538,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Only a duty to execute trades at the lowest commission",
       "A duty of care and a duty of loyalty, including full and fair disclosure of material conflicts of interest",
       "A guarantee that client accounts will not lose money",
-      "Only the obligation to follow client instructions, with no duty to give suitable advice"
+      "Only the obligation to follow client instructions, with no separate duty to give suitable advice or disclose conflicts"
     ],
     answer: 1,
     explanation: "An investment adviser's fiduciary duty consists of a duty of care (suitable advice, best execution, monitoring) and a duty of loyalty (putting the client's interests first and fully and fairly disclosing conflicts). It does not include guarantees against loss, and it is broader than lowest commissions or following instructions.",
@@ -569,7 +569,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Under the Customer Identification Program rules, before opening an account for an individual, a broker-dealer must at a minimum obtain the customer's:",
     choices: [
-      "Annual income, net worth and investment objectives",
+      "Annual income, net worth, investment objectives and a copy of the customer's most recent tax return",
       "Employer's name and the customer's credit score",
       "Name, date of birth, address and an identification number such as a Social Security number",
       "Bank account statements for the past year"

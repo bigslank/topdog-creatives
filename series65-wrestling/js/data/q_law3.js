@@ -278,7 +278,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Definitions",
     concept: "bd-agent-definitions",
     difficulty: 2,
-    stem: "A broker-dealer registered in State X has no place of business in State Y. One of its long-time State X customers spends the winter in State Y and calls her agent to place trades. Under the Uniform Securities Act, which statement is correct?",
+    stem: "A broker-dealer registered in State X has no place of business in State Y. One of its long-time customers, a State X resident, spends the winter in State Y and calls her agent to place trades. Under the Uniform Securities Act as generally tested, which statement is correct?",
     choices: [
       "It need not register in State Y just to serve this existing customer while she is there temporarily",
       "It must register in State Y before it may accept any order from her while she is physically located there",
@@ -286,8 +286,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "The agent must refer her to a broker-dealer registered in State Y for the winter months"
     ],
     answer: 0,
-    explanation: "The Act provides relief, often called the snowbird provision, for a broker-dealer with no place of business in a state that is dealing with an existing customer who is only temporarily present there. It does not have to register in that state just to keep serving that customer. Notice filing is a concept for federal covered advisers and federal covered securities, not broker-dealers.",
-    ref: "Uniform Securities Act — broker-dealer exclusions/exemptions (existing customers temporarily in the state)"
+    explanation: "The 2002 Act (and NASAA-based rules in many states) exempts a broker-dealer with no place of business in a state from registering there when it deals with an existing customer who is not a resident of that state and is only temporarily present, provided the firm is registered in the customer's home state. This is often called the snowbird provision. The 1956 Act had no such provision, which is why the question says 'as generally tested.' Notice filing applies to federal covered advisers and federal covered securities, not broker-dealers.",
+    ref: "Uniform Securities Act — broker-dealer exclusions/exemptions (existing customers temporarily in the state); 2002 Act §401(b)"
   },
   {
     id: "LAW-113",
@@ -431,7 +431,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "Definitions",
     concept: "issuer-person-definitions",
     difficulty: 2,
-    stem: "Which of the following are \"persons\" under the Uniform Securities Act?\nI. A city government\nII. A minor child\nIII. A joint-stock company\nIV. An individual who has been declared legally incompetent",
+    stem: "As generally tested, which of the following are \"persons\" under the Uniform Securities Act?\nI. A city government\nII. A minor child\nIII. A joint-stock company\nIV. An individual who has been declared legally incompetent",
     choices: [
       "I, II and III only",
       "III only",
@@ -439,7 +439,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "I and III only"
     ],
     answer: 3,
-    explanation: "Governments and their political subdivisions, and business organizations such as joint-stock companies, are persons under the Act. As the exam tests it, individuals who cannot legally contract, such as minors and those declared legally incompetent, are not persons, and neither are deceased individuals.",
+    explanation: "Governments and their political subdivisions, and business organizations such as joint-stock companies, are persons under the Act. The Act's definition simply says 'individual,' but as the exam tests it, individuals who cannot legally contract, such as minors and those declared legally incompetent, are not persons, and neither are deceased individuals.",
     ref: "Uniform Securities Act — definition of person"
   },
   {
@@ -924,15 +924,15 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     topic: "State Registration",
     concept: "state-de-minimis-exemption",
     difficulty: 2,
-    stem: "An investment adviser's only office is in State A. During the past 12 months it has had 6 individual clients who are residents of State B, where it has no office. It is not a federal covered adviser. Under the Uniform Securities Act, the adviser:",
+    stem: "A state-registered investment adviser's only office is in State A. It has no place of business in State B and has had 4 individual clients resident in State B over the past 12 months, so it relies on the de minimis exemption there. Under the Uniform Securities Act, which statement is correct?",
     choices: [
-      "Must register in State B",
-      "Is not required to register in State B because it has fewer than 10 clients there",
-      "Is not required to register in State B because it has no office there",
-      "Must register in State B only if one of those clients complains"
+      "The State B Administrator has no authority over the adviser's dealings with those clients",
+      "The adviser must make a notice filing in State B and pay a fee",
+      "State B's antifraud provisions still apply to its dealings with those clients",
+      "The adviser may add any number of new State B clients so long as it opens no office there"
     ],
-    answer: 0,
-    explanation: "With no place of business in State B, the adviser may use the de minimis exemption only if it has had no more than 5 non-institutional resident clients there in the preceding 12 months. Six individual clients exceeds that limit, so registration is required. Not having an office is a requirement for the exemption, not enough by itself.",
+    answer: 2,
+    explanation: "The de minimis exemption relieves the adviser only of registering in State B. No exemption from registration is an exemption from the antifraud provisions, so the State B Administrator can still act against fraud involving State B clients. Notice filing is for federal covered advisers, and the exemption is lost once the adviser has more than 5 non-institutional State B clients in a 12-month period, office or not.",
     ref: "Uniform Securities Act — investment adviser registration exemptions (de minimis)"
   },
   {
@@ -1408,7 +1408,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "It must be amended to report the charge, generally within 30 days"
     ],
     answer: 3,
-    explanation: "Form U4 must be kept current, and disclosure items such as felony charges, regulatory actions and certain customer complaints are reported by amendment, generally within 30 days after the firm learns of them. Waiting for a conviction or an annual renewal is not allowed. Form ADV is a firm-level adviser form, not the agent's registration record.",
+    explanation: "Under FINRA rules (not the Uniform Securities Act itself), Form U4 must be kept current, and disclosure items such as felony charges, regulatory actions and certain customer complaints are reported by amendment, generally within 30 days after the firm learns of them. Waiting for a conviction or an annual renewal is not allowed. Form ADV is a firm-level adviser form, not the agent's registration record.",
     ref: "FINRA By-Laws — Article V (Form U4 amendments)"
   },
   {

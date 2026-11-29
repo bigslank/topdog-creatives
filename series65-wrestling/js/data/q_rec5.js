@@ -56,7 +56,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Deduct up to $3,000 of the net loss against ordinary income, carrying any remainder forward indefinitely",
       "Deduct the entire net loss against ordinary income in the current year",
-      "Deduct up to $3,000 of the net loss, with any remainder lost permanently",
+      "Deduct up to $3,000 of the net loss against ordinary income this year, with any remaining loss permanently lost",
       "Use the loss only against capital gains realized in the same year"
     ],
     answer: 0,
@@ -103,7 +103,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "The loss offsets the gains, eliminating $15,000 of gains that would otherwise be taxed at ordinary income rates",
       "Only $3,000 of the loss can be used this year",
       "The loss can offset only long-term gains, so it must be carried forward",
-      "The loss reduces her ordinary income by $15,000, but the short-term gains remain fully taxable"
+      "The loss reduces her ordinary income by $15,000 this year, but the $15,000 of short-term gains remain fully taxable"
     ],
     answer: 0,
     explanation: "Capital losses offset capital gains dollar for dollar without limit; the $3,000 cap applies only to net losses deducted against ordinary income. Whether the loss is short- or long-term, it nets against the short-term gains after the category netting, so harvesting it wipes out gains that would have been taxed at ordinary rates.",
@@ -170,7 +170,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "The gain is disallowed under the wash sale rule",
       "The $4,000 gain is taxable; the wash sale rule applies only to losses",
-      "The gain is deferred and subtracted from the basis of the new shares",
+      "The gain is deferred and subtracted from the cost basis of the new shares",
       "The gain is automatically treated as long-term"
     ],
     answer: 1,
@@ -202,7 +202,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Interest earned on U.S. Treasury notes and bonds is:",
     choices: [
-      "Exempt from federal income tax but taxable by the states",
+      "Exempt from federal income tax but taxable by the states and their local governments",
       "Taxable by the federal government but exempt from state and local income tax",
       "Exempt from both federal and state income tax",
       "Taxable at both the federal and state levels"
@@ -221,7 +221,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Exempt from federal income tax but subject to State A income tax",
       "Exempt from both federal and State A income tax",
-      "Taxable federally but exempt from State A income tax",
+      "Taxable for federal purposes but exempt from State A's income tax",
       "Taxable both federally and by State A"
     ],
     answer: 0,
@@ -238,7 +238,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Both the interest and the $1,000 gain are federally tax-exempt",
       "The interest is taxable, but the $1,000 gain is exempt",
-      "The interest is tax-exempt, and the $1,000 is taxed as ordinary income",
+      "The interest is tax-exempt, and the $1,000 is taxed as ordinary income in the year of the sale",
       "The interest is federally tax-exempt, but the $1,000 is a taxable long-term capital gain"
     ],
     answer: 3,
@@ -256,7 +256,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "A tax-exempt charitable foundation",
       "An investor in the 12% federal bracket in a state with no income tax",
       "An investor in the highest federal bracket who lives in the issuing state, which taxes income",
-      "An investor in a middle federal bracket who lives in a different state"
+      "An investor in a middle federal bracket who lives in a different state that also taxes income"
     ],
     answer: 2,
     explanation: "Tax-equivalent yield equals the municipal yield divided by (1 - tax rate), so the higher the tax rate avoided, the higher the TEY. An in-state resident in the top bracket avoids both federal and state tax. A tax-exempt foundation gains nothing from tax-free interest.",
@@ -337,7 +337,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Effective tax rate, because it reflects total taxes paid",
       "Lowest bracket rate, because all taxpayers pay that rate",
-      "State tax rate only, because federal taxes are the same for everyone",
+      "State tax rate only, because federal taxes are the same for every taxpayer",
       "Marginal tax rate, because the added income will be taxed at that rate"
     ],
     answer: 3,
@@ -412,8 +412,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Avoid filing any gift tax return",
       "Deduct the gifts on their income tax return",
-      "Shift any gift tax liability to the grandchild",
-      "Treat a gift made by one spouse as made half by each, doubling the amount that can pass under the annual exclusion"
+      "Shift any resulting gift tax liability from themselves to the grandchild who receives the gifts",
+      "Treat a gift by one spouse as made half by each, doubling the annual exclusion amount"
     ],
     answer: 3,
     explanation: "Gift splitting lets spouses treat a gift from either of them as made one-half by each, so together they can give twice the per-donee annual exclusion amount without using their lifetime credit. The election is made on a gift tax return, so filing is still required. Gifts to individuals are not income-tax deductible.",
@@ -439,7 +439,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A limited partner's share of a limited partnership's income and losses:",
     choices: [
-      "Is taxed at the partnership level, then again when distributed",
+      "Is taxed first at the partnership level and then taxed again to the partner when cash is distributed",
       "Is tax-free until the partnership is dissolved",
       "Flows through to the partner, who reports it on his own return whether or not cash is distributed",
       "Is taxed only when cash is actually distributed"
@@ -456,10 +456,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "Why do corporate investors often prefer preferred stock of other domestic corporations over corporate bonds with a similar pretax yield?",
     choices: [
-      "The dividends-received deduction lets the corporation exclude a portion of the dividends from its taxable income",
+      "The dividends-received deduction lets the corporation exclude part of the dividends from its taxable income",
       "Preferred dividends are tax-deductible to the issuing corporation",
       "Preferred stock has a higher claim than bonds in a liquidation",
-      "Dividends received by corporations are entirely exempt from federal tax"
+      "Dividends received by corporations from other domestic corporations are entirely exempt from federal income tax"
     ],
     answer: 0,
     explanation: "A corporation that receives dividends from another domestic corporation can deduct a portion of them, so its after-tax yield on preferred stock is higher than on fully taxable bond interest. Only part of the dividend is excluded, not all of it. Dividends are not deductible to the issuer, and bonds rank ahead of preferred stock in liquidation.",
@@ -473,7 +473,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A client wants to replace her nonqualified deferred annuity, which has a large deferred gain, with a lower-cost annuity from another insurer. To keep deferring tax on the gain, she should:",
     choices: [
-      "Surrender the old contract and buy the new one within 60 days",
+      "Surrender the old contract and buy the new one within 60 days, as with a rollover",
       "Use a Section 1035 exchange directly between the insurance companies",
       "Roll the contract value into a Roth IRA",
       "Borrow against the old contract to fund the new one"
@@ -558,7 +558,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Which requirement applies to contributions to BOTH traditional and Roth IRAs?",
     choices: [
-      "The contributor must have dividend or interest income at least equal to the contribution",
+      "The contributor must have dividend or interest income at least equal to the amount contributed",
       "The contributor must participate in an employer-sponsored plan",
       "The contributor's adjusted gross income must be below a set limit",
       "The contributor must have earned income, or a spouse with earned income when filing jointly"
@@ -594,7 +594,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Tax-free, because Roth IRAs are funded with after-tax dollars",
       "Taxed as a long-term capital gain",
-      "Taxed as ordinary income and subject to the 10% early withdrawal penalty",
+      "Taxed as ordinary income and subject to the 10% early withdrawal penalty because she is under age 59 1/2",
       "Taxed as ordinary income in the year of conversion, but not subject to the 10% penalty"
     ],
     answer: 3,
@@ -610,7 +610,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A Roth IRA conversion is generally MOST attractive for a client who:",
     choices: [
       "Expects to be in a higher tax bracket in retirement and can pay the conversion tax with non-IRA funds",
-      "Expects a much lower tax bracket in retirement and must use IRA money to pay the tax",
+      "Expects to be in a much lower tax bracket in retirement and must use IRA money to pay the conversion tax",
       "Plans to spend the entire account within the next year",
       "Is in the top bracket today and expects to be in the lowest bracket after retiring"
     ],
@@ -730,8 +730,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Qualified plans may be offered only to executives",
       "Nonqualified plans must cover all full-time employees",
-      "A qualified plan may not discriminate in favor of highly compensated employees, and employer contributions are deductible when made",
-      "Contributions to qualified plans are made with after-tax dollars and are never deductible"
+      "Qualified plans may not favor highly compensated employees, and employer contributions are deductible when made",
+      "Contributions to qualified plans are made with after-tax dollars and are never deductible by the employer or the employee"
     ],
     answer: 2,
     explanation: "Qualified plans meet IRS and ERISA requirements, including nondiscrimination and coverage rules; in return, employer contributions are deductible when made and growth is tax-deferred. Nonqualified plans may be offered selectively, such as to executives only, but the employer's deduction is generally delayed until the employee is taxed.",
@@ -792,7 +792,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which of the following is a characteristic of a defined contribution plan such as a 401(k) or profit-sharing plan?",
     choices: [
       "The retirement benefit depends on contributions made and the investment performance of the participant's individual account",
-      "An actuary determines the annual contribution needed to fund a promised benefit",
+      "An actuary determines the annual contribution needed to fund the promised benefit, which depends on salary and years of service",
       "The employer guarantees a specified monthly benefit at retirement",
       "Benefits are insured by the Pension Benefit Guaranty Corporation"
     ],
@@ -859,8 +859,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "A public school teacher wants to invest her 403(b) contributions in individual common stocks. Her adviser should explain that:",
     choices: [
-      "403(b) assets are generally limited to annuity contracts and mutual funds, so individual stocks are not permitted",
-      "Individual stocks are permitted if each is held for more than one year",
+      "403(b) assets are generally limited to annuities and mutual funds, so individual stocks are not permitted",
+      "Individual stocks are permitted as long as each position is held for more than one year inside the 403(b) account",
       "403(b) assets may be invested only in fixed annuities",
       "Individual stocks are allowed if her school district approves them"
     ],
@@ -944,9 +944,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "The primary risk to an executive participating in an unfunded nonqualified deferred compensation plan is that:",
     choices: [
-      "Distributions are subject to mandatory 20% withholding with no rollover option",
+      "Distributions are subject to mandatory 20% withholding and cannot be rolled over into an IRA or another plan",
       "The PBGC may reduce the benefit",
-      "The deferred amounts are subject to the claims of the employer's general creditors if the employer becomes insolvent",
+      "The deferred amounts are exposed to the employer's general creditors if the employer becomes insolvent",
       "The plan must be offered to all employees, diluting the benefit"
     ],
     answer: 2,
@@ -964,7 +964,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "The employer may deduct the deferred compensation only when it is paid and becomes taxable to the executive",
       "The employer deducts the deferred amounts in the year they are deferred",
       "The employer can never deduct nonqualified plan payments",
-      "The employer deducts the amounts immediately, and the executive is taxed immediately"
+      "The employer deducts the amounts immediately when deferred, and the executive is taxed on them immediately as well"
     ],
     answer: 0,
     explanation: "With a nonqualified plan, the employer's deduction is matched to the employee's income inclusion, so it is delayed until payment. With a qualified plan, employer contributions are deductible when made even though employees are taxed later. The payments are deductible compensation, just later.",
@@ -978,7 +978,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A client recently died and left her traditional IRA to her 35-year-old nephew, who is not disabled or chronically ill. Under the SECURE Act rules, the nephew generally must:",
     choices: [
-      "Roll the account into his own IRA and defer withdrawals until he reaches the RMD age himself",
+      "Roll the account into his own IRA and defer all withdrawals until he reaches the RMD age himself",
       "Withdraw the entire account balance by the end of the 10th year following the year of her death",
       "Take distributions stretched over his own life expectancy",
       "Withdraw the entire account balance within 60 days of her death"
@@ -1053,7 +1053,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Which of the following is a feature of a Coverdell education savings account but NOT of a 529 plan?",
     choices: [
-      "Earnings are tax-free when used for qualified higher education expenses",
+      "Earnings are tax-free when withdrawn and used for qualified higher education expenses",
       "The beneficiary may be changed to another family member",
       "Assets can pay for qualified expenses at accredited colleges",
       "The ability to contribute phases out for contributors with higher incomes"
@@ -1089,7 +1089,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Either owner may enter orders, but checks drawn from the account are made payable to all owners",
       "Only the first-named owner may enter orders",
-      "Each owner may withdraw funds payable to himself alone without the other's consent",
+      "Each owner may withdraw funds payable to himself alone without the other owner's consent or signature",
       "Every order must be signed by all owners before it is entered"
     ],
     answer: 0,
@@ -1226,7 +1226,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Using margin to accelerate growth because the ward has substantial assets",
       "Investing prudently for the ward's benefit within the authority granted by the court",
       "Investing part of the account in the guardian's own business to diversify",
-      "Commingling the ward's assets with the guardian's own account to reduce fees"
+      "Commingling the ward's assets with the guardian's own brokerage account to reduce overall fees"
     ],
     answer: 1,
     explanation: "A guardian is a fiduciary whose authority comes from the court and who must manage the ward's assets prudently and solely for the ward. Speculation such as margin, self-dealing with the guardian's business, and commingling assets all violate fiduciary duties.",
@@ -1359,7 +1359,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A client's will leaves her IRA to her son, but the IRA's valid beneficiary designation names her daughter. At the client's death, the IRA passes to:",
     choices: [
-      "Her son, because a will overrides account designations",
+      "Her son, because a properly executed will overrides any beneficiary designation on the account",
       "Her son and daughter equally",
       "Her daughter, because the beneficiary designation controls and the IRA passes outside the will",
       "Her estate, for the probate court to decide"
@@ -1378,8 +1378,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "It avoids probate because the assets are held in a trust",
       "It can be revoked by the trustee after the grantor's death",
-      "It is created and funded during the grantor's lifetime",
-      "It is created under the grantor's will and takes effect at death, so the assets that fund it pass through probate"
+      "It is created and funded during the grantor's lifetime, so the assets that fund it avoid probate at death",
+      "It is created under the grantor's will and takes effect at death, so its assets pass through probate"
     ],
     answer: 3,
     explanation: "A testamentary trust is established by the terms of a will and comes into existence only after death, so its funding assets go through probate first. A living (inter vivos) trust is created during life and, if funded, avoids probate.",

@@ -20,9 +20,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A client is bearish on a stock and is deciding between selling it short and buying put options. Compared with buying puts, the primary added risk of the short sale is that:",
     choices: [
-      "The short seller's maximum gain is limited to the premium received",
+      "The short seller's maximum gain is limited to the premium received when the position is opened",
       "The short seller profits only if the stock price rises",
-      "The short seller's potential loss is theoretically unlimited because the stock price can keep rising",
+      "The short seller's potential loss is theoretically unlimited, since the stock can keep rising",
       "The short seller receives the dividends paid on the borrowed shares"
     ],
     answer: 2,
@@ -38,7 +38,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An adviser expects the economy to enter a recession within the next year. Using a sector rotation strategy, which sectors would she most likely overweight?",
     choices: [
       "Defensive sectors such as consumer staples, utilities, and health care",
-      "Technology and consumer discretionary",
+      "Growth sectors such as technology, consumer discretionary, and semiconductors",
       "Industrials and basic materials",
       "Homebuilders and automobile manufacturers"
     ],
@@ -54,7 +54,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "Economic indicators suggest the economy is bottoming out of a recession and an early recovery is beginning. A manager using sector rotation would most likely:",
     choices: [
-      "Increase holdings of utilities and consumer staples",
+      "Increase holdings of defensive sectors such as utilities, consumer staples, and health care",
       "Move the equity portion entirely into money market funds",
       "Concentrate in long-term government bonds to lock in yields",
       "Increase holdings of cyclical sectors such as consumer discretionary and industrials"
@@ -107,7 +107,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Low price-to-earnings ratio, low price-to-book ratio, and a relatively high dividend yield",
       "High price-to-earnings ratio, rapid earnings growth, and little or no dividend",
-      "High price-to-book ratio and all earnings retained for expansion",
+      "High price-to-book ratio, high price-to-sales ratio, and all earnings retained for expansion",
       "Very high beta and no current earnings"
     ],
     answer: 0,
@@ -187,7 +187,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "The optimal choice for a highly risk-averse investor",
       "Suboptimal, because another portfolio offers a higher expected return for the same level of risk",
-      "Unattainable with the available securities",
+      "Unattainable, because no combination of the available securities can produce that risk and return",
       "Free of systematic risk"
     ],
     answer: 1,
@@ -253,7 +253,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "A client buys shares of a U.S. corporation 5 days before the ex-dividend date, collects the dividend, and sells the shares 10 days after the ex-dividend date. How is the dividend taxed?",
     choices: [
-      "As a qualified dividend at long-term capital gains rates",
+      "As a qualified dividend at long-term capital gains rates, because the shares were held over the record date",
       "As ordinary income, because the shares were not held more than 60 days during the required 121-day period",
       "As a short-term capital gain added to the sale proceeds",
       "It is tax-free because the shares were sold at a loss"
@@ -370,7 +370,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Systematic (market) risk, as measured by beta",
       "Unsystematic (company-specific) risk",
       "Business risk unique to a single firm",
-      "Total risk as measured by standard deviation"
+      "Total risk as measured by the standard deviation"
     ],
     answer: 0,
     explanation: "CAPM holds that unsystematic risk can be eliminated through diversification, so only systematic risk, measured by beta, is rewarded with a risk premium. Business risk is a form of unsystematic risk, and standard deviation measures total risk.",
@@ -384,7 +384,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "A client dies owning a nonqualified deferred annuity to which she contributed $80,000; the contract is worth $130,000. Her son, the beneficiary, takes a lump-sum payout. How is the payout taxed to him?",
     choices: [
-      "It is entirely tax-free because of the step-up in basis at death",
+      "It is entirely tax-free because the beneficiary receives a step-up in basis at death",
       "$50,000 is taxed as ordinary income and $80,000 is a tax-free return of basis",
       "$50,000 is taxed as a long-term capital gain",
       "The entire $130,000 is taxed as ordinary income"
@@ -403,7 +403,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Return the assets to the original donor",
       "Transfer the assets to the beneficiary's parents",
-      "Continue managing the account until the beneficiary turns 35",
+      "Continue managing the account until the beneficiary reaches age 35",
       "Turn the assets over to the beneficiary, who now controls them"
     ],
     answer: 3,

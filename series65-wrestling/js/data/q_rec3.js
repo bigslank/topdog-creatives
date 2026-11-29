@@ -9,7 +9,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An investment adviser representative is completing a new client's profile. Which of the following is an example of NONFINANCIAL information?",
     choices: [
       "The client's annual income",
-      "The client's marginal tax bracket",
+      "The client's marginal federal and state tax bracket",
       "The number and ages of the client's dependents",
       "The client's total net worth"
     ],
@@ -102,7 +102,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Buying short-term call options on a volatile stock",
       "Buying a balanced mutual fund",
-      "Purchasing insured bank certificates of deposit",
+      "Purchasing FDIC-insured bank certificates of deposit",
       "Buying investment-grade municipal bonds"
     ],
     answer: 0,
@@ -153,7 +153,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "A small-cap growth stock fund",
       "A long-term corporate bond fund",
-      "An aggressive sector fund concentrated in technology",
+      "An aggressive sector fund concentrated in emerging technology companies",
       "A portfolio of short-term, high-quality fixed-income securities"
     ],
     answer: 3,
@@ -169,7 +169,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A grandmother opens an account to pay for her newborn grandson's college education, which will begin in about 18 years. She has ample other assets and is comfortable with market fluctuations. Which allocation is most appropriate to start?",
     choices: [
       "Primarily money market funds",
-      "Primarily short-term Treasury notes",
+      "Primarily short-term Treasury notes and money market funds",
       "Primarily a fixed annuity",
       "Primarily a diversified portfolio of equities"
     ],
@@ -187,7 +187,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Stocks are guaranteed to outperform bonds over any 10-year period",
       "There is more time to recover from interim market declines before the money is needed",
-      "Stock prices become less volatile from day to day as the client ages",
+      "Stock prices become less volatile from day to day as the client ages and nears retirement",
       "Long-term investors are not subject to systematic risk"
     ],
     answer: 1,
@@ -219,7 +219,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "A 28-year-old client with modest savings insists on an aggressive stock portfolio, but the account holds the money he will need for a home down payment in 18 months. What is the adviser's most appropriate course of action?",
     choices: [
-      "Follow the client's stated preference, because risk tolerance always overrides other factors",
+      "Follow the client's stated preference, because a client's willingness to take risk always overrides other factors",
       "Recommend the aggressive portfolio but require the client to sign a hold-harmless letter",
       "Explain the conflict and base the recommendation on the client's lower ability to bear risk for these funds",
       "Decline to make any recommendation until the client turns 30"
@@ -236,7 +236,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Each of the following tends to INCREASE a client's capacity to bear investment risk EXCEPT:",
     choices: [
-      "A large amount of liquid assets relative to spending needs",
+      "A large amount of liquid assets relative to the client's annual spending needs",
       "Stable, secure employment income",
       "A long time horizon before the funds are needed",
       "The need to withdraw a large share of the portfolio within two years"
@@ -256,7 +256,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "The questionnaire result should be accepted without further discussion",
       "His true risk tolerance may be lower than the questionnaire shows, which should be explored",
       "His past selling demonstrates that he has a high capacity for risk",
-      "Past behavior is irrelevant because only financial information determines suitability"
+      "Past behavior is irrelevant, because only the client's financial information determines suitability"
     ],
     answer: 1,
     explanation: "Risk tolerance is psychological, and how a client actually behaved in a downturn is strong evidence of his real willingness to bear losses. A questionnaire is only one input, so the adviser should discuss the inconsistency before building an aggressive portfolio that the client may abandon at the worst time. Selling at the bottom says nothing about financial capacity, and nonfinancial information is a required part of the client profile.",
@@ -375,7 +375,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Buy more employer stock, since he knows the company well",
       "Develop a plan to reduce the concentrated position over time, considering the tax consequences",
       "Keep the position unchanged, because employer stock is always low risk",
-      "Move the employer stock into a margin account to increase his purchasing power"
+      "Move the employer stock into a margin account to increase his purchasing power for other investments"
     ],
     answer: 1,
     explanation: "A concentrated position exposes the client to large unsystematic (company-specific) risk, and because his job also depends on the same company, a single bad outcome could hurt both his income and his savings. A planned, tax-aware diversification is the prudent recommendation. Familiarity does not reduce risk, and using margin would add leverage to an already concentrated bet.",
@@ -389,10 +389,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "A 38-year-old single parent has $10,000 to invest, no emergency savings, and $12,000 of credit card debt at a 22% interest rate. She asks her adviser which stock fund to buy. The most appropriate advice is to first:",
     choices: [
-      "Buy an aggressive growth fund to try to earn more than 22%",
+      "Buy an aggressive growth fund to try to earn a return above the 22% interest rate",
       "Invest the full $10,000 in a sector fund",
       "Use the money to purchase a variable annuity",
-      "Pay down the high-interest debt and build an emergency reserve before investing in stocks"
+      "Pay down the high-interest debt and build an emergency reserve"
     ],
     answer: 3,
     explanation: "Paying off 22% credit card debt is effectively a guaranteed 22% return, far more than any investment can be expected to earn reliably, and an emergency reserve keeps her from borrowing again when unexpected expenses arise. Investing in volatile stock or sector funds, or tying money up in an annuity, would be unsuitable given her current financial position.",
@@ -441,7 +441,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A self-employed consultant's income varies widely from month to month, and some months she earns nothing. Compared with a salaried client who has similar average earnings, her adviser should most likely recommend that she:",
     choices: [
       "Keep a larger emergency reserve in liquid, low-risk investments",
-      "Keep no emergency reserve, since her average income is high",
+      "Keep no emergency reserve, since her average annual income is high",
       "Invest her emergency reserve in a growth stock fund",
       "Use a margin loan as her primary emergency fund"
     ],
@@ -558,7 +558,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A company releases surprisingly strong quarterly earnings at 8:00 a.m. If the market is semi-strong form efficient, an investor who buys the stock after reading the announcement at noon should expect to:",
     choices: [
-      "Earn an excess return, because the news has not yet been reflected in the price",
+      "Earn an excess return, because the morning news has not yet been fully reflected in the stock's price",
       "Earn an excess return only if she uses technical analysis",
       "Earn no consistent excess return, because the price adjusted almost immediately to the public news",
       "Lose money, because prices always fall after good news"
@@ -609,7 +609,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "The random walk theory holds that:",
     choices: [
-      "Stock prices follow predictable cycles that can be charted",
+      "Stock prices follow predictable cycles that technical analysts can identify on charts",
       "Future price changes are unpredictable and independent of past price changes",
       "Stocks that have risen recently will continue rising",
       "Prices always revert to their 200-day moving average"
@@ -629,7 +629,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Trade frequently based on chart patterns",
       "Rely on moving average crossovers to time the market",
       "Use a buy-and-hold strategy with diversified, low-cost index funds",
-      "Concentrate holdings in stocks that have recently hit new highs"
+      "Concentrate holdings in stocks that have recently hit new 52-week highs"
     ],
     answer: 2,
     explanation: "If price changes are random and unpredictable, attempts to time the market or profit from chart patterns should not succeed consistently, so a passive, buy-and-hold approach with diversified, low-cost funds is most consistent with the theory. Chart patterns, moving average signals, and chasing new highs are all forms of technical or momentum trading that the theory says cannot reliably add value.",
@@ -694,8 +694,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "Under modern portfolio theory, how should an adviser evaluate whether to add a particular security to a client's existing portfolio?",
     choices: [
-      "By considering the security's effect on the overall portfolio's risk and return, including its correlation with existing holdings",
-      "By looking only at the security's own standard deviation in isolation",
+      "By considering its effect on the overall portfolio's risk and return, including its correlation with existing holdings",
+      "By looking only at the security's own standard deviation and expected return in isolation, without regard to other holdings",
       "By choosing the security with the highest historical return regardless of risk",
       "By ensuring the security has the same volatility as every other holding"
     ],
@@ -762,7 +762,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "The portfolio will have no risk at all",
       "There is no diversification benefit, because the assets are unrelated",
       "The portfolio's standard deviation will be less than the weighted average of the two assets' standard deviations",
-      "The portfolio's standard deviation will equal the sum of the two assets' standard deviations"
+      "The portfolio's standard deviation will equal the sum of the two assets' standard deviations, since their risks simply add"
     ],
     answer: 2,
     explanation: "Any correlation below +1.0 provides some diversification benefit, so with a correlation of 0 the portfolio's standard deviation is lower than the weighted average of the individual standard deviations. Risk is not eliminated entirely; only a correlation of -1.0 with the right weights could do that. Zero correlation means no linear relationship, which helps diversification rather than preventing it.",
@@ -823,7 +823,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "An analyst estimates that a stock's expected return plots above the security market line. According to CAPM, the stock is:",
     choices: [
       "Undervalued, because its expected return exceeds the return required for its level of systematic risk",
-      "Overvalued, because its expected return exceeds the return required for its beta",
+      "Overvalued, because its expected return exceeds the return required for its beta, so investors should sell it",
       "Correctly priced, because every security lies on the SML",
       "Riskless, because it is above the line"
     ],
@@ -839,7 +839,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "Which statement about the capital market line (CML) is TRUE?",
     choices: [
-      "It plots expected return against beta for individual securities",
+      "It plots expected return against beta for individual securities and for portfolios that are not efficiently diversified",
       "It shows only portfolios made up entirely of risky stocks with no risk-free asset",
       "It is the same as the security market line",
       "It represents combinations of the risk-free asset and the market portfolio, with risk measured by standard deviation"
@@ -891,7 +891,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which of the following would most appropriately lead an adviser to change a client's STRATEGIC asset allocation, rather than simply rebalancing?",
     choices: [
       "A stock market rally that has pushed equities above their target weight",
-      "The adviser's forecast that bonds will outperform over the next quarter",
+      "The adviser's forecast that bonds will outperform stocks over the next calendar quarter",
       "A sharp one-month decline in international stocks",
       "The client's retirement, which changes her need for income and her time horizon"
     ],
@@ -941,7 +941,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "What is the primary rationale for a core-satellite portfolio structure?",
     choices: [
-      "To eliminate market risk by combining passive and active funds",
+      "To eliminate market risk entirely by combining passive index funds with actively managed funds",
       "To control costs and tracking error while seeking excess return with part of the assets",
       "To guarantee that the portfolio outperforms its benchmark each year",
       "To avoid owning index funds while still diversifying broadly"
@@ -1026,7 +1026,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A client asks why her adviser rebalances her portfolio when stocks have been performing well. The best explanation is that rebalancing:",
     choices: [
-      "Guarantees higher returns than a buy-and-hold approach over time",
+      "Guarantees higher returns than a buy-and-hold approach over any long holding period",
       "Eliminates the portfolio's exposure to systematic risk",
       "Keeps the portfolio's risk in line with the client's target allocation",
       "Is required by the Uniform Securities Act at least quarterly"
@@ -1061,7 +1061,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A client in a high tax bracket holds equity funds in a taxable account and wants to minimize annual capital gains distributions. Compared with a high-turnover actively managed fund, a broad index fund is generally more tax-efficient because:",
     choices: [
       "Index funds are exempt from capital gains taxes",
-      "Index funds pay all distributions as tax-exempt interest",
+      "Index funds pay all of their distributions as tax-exempt interest rather than capital gains",
       "Index funds never sell any securities",
       "Low portfolio turnover means fewer realized gains are passed through to shareholders"
     ],
@@ -1096,7 +1096,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "The fund deliberately holds stocks that are not in the index",
       "The fund has operating expenses and trading costs, while the index itself has none",
-      "Index funds are required to keep at least half their assets in cash",
+      "Index funds are required by law to keep at least half of their assets in cash for redemptions",
       "The index is calculated using after-tax returns"
     ],
     answer: 1,
@@ -1137,7 +1137,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "As a signal to sell or reduce stock exposure, because most of the buying may already have occurred",
       "As confirmation to buy more stocks along with the crowd",
-      "As irrelevant, because contrarians ignore investor sentiment",
+      "As irrelevant, because contrarians base decisions only on fundamentals and ignore investor sentiment",
       "As a signal to move entirely into speculative growth stocks"
     ],
     answer: 0,
@@ -1188,7 +1188,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Market breadth is weak, suggesting the rally may be narrow and losing strength",
       "Market breadth is strong, confirming a healthy rally",
-      "The advance-decline data is irrelevant to market direction",
+      "The advance-decline data is irrelevant to market direction as long as the index keeps rising",
       "Interest rates are about to fall"
     ],
     answer: 0,
@@ -1288,7 +1288,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A sector rotation strategy is based on which assumption?",
     choices: [
-      "All sectors perform about the same in every phase of the business cycle",
+      "All sectors tend to perform about the same in every phase of the business cycle",
       "Different sectors tend to lead at different stages of the business cycle",
       "Markets are strong-form efficient, so sector weights do not matter",
       "A portfolio should always be equally weighted across all sectors"
@@ -1340,7 +1340,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A manager who invests only in emerging-market stocks advertises that she beat a U.S. large-cap stock index by 6% last year, a year in which emerging-market stocks broadly outperformed U.S. stocks. What is the best assessment of this claim?",
     choices: [
       "The 6% excess return demonstrates the manager's skill",
-      "Any widely published stock index is an acceptable benchmark for a stock portfolio",
+      "Any widely published stock index is an acceptable benchmark for a stock portfolio, regardless of the manager's investment style",
       "The comparison is valid as long as the same index is used every year",
       "The comparison is misleading, because the excess return may reflect emerging markets outperforming rather than manager skill"
     ],
@@ -1358,7 +1358,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Specified in advance of the evaluation period",
       "Consistent with the manager's investment style",
-      "Measurable, with returns that can be calculated regularly",
+      "Measurable, with returns that can be calculated regularly and compared with the portfolio's results",
       "Selected after the period ends so that it reflects what actually happened in the markets"
     ],
     answer: 3,
@@ -1391,7 +1391,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "What is the primary purpose of an investment policy statement (IPS)?",
     choices: [
       "To set out the client's objectives, constraints, and guidelines for the portfolio",
-      "To register the adviser with the state Administrator before accepting clients",
+      "To register the adviser with the state Administrator before it may accept any clients",
       "To guarantee the client a minimum annual rate of return",
       "To disclose the adviser's disciplinary history to the client"
     ],
@@ -1444,7 +1444,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Only when the client first opens the account",
       "Only when the stock market falls by more than 20%",
       "Periodically, and whenever the client's circumstances or objectives change materially",
-      "Never, because an IPS is permanent once signed"
+      "Never, because an IPS is a permanent contract that cannot be amended once both parties sign it"
     ],
     answer: 2,
     explanation: "An IPS is a living document that should be reviewed on a regular schedule (often annually) and whenever the client experiences significant changes, such as retirement, a change in health, marriage or divorce, or a large inheritance. Reviewing it only at account opening or only after a market drop would leave the portfolio out of step with the client's actual needs.",

@@ -28,7 +28,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "An accountant who, while preparing tax returns, occasionally suggests that a client contribute to an IRA, at no additional charge",
       "An engineer who teaches a community college course on general investment principles",
       "An attorney who advises an estate on the legal transfer of securities as part of settling the estate",
-      "An attorney who operates a separate business giving specific securities recommendations for a fee and promotes it on her firm's website"
+      "An attorney who runs a separate business giving specific securities advice for a fee"
     ],
     answer: 3,
     explanation: "The exclusion for lawyers, accountants, teachers and engineers (LATE) applies only when the advice is solely incidental to the practice of the profession. An attorney who holds herself out as offering securities advice and charges separately for it is no longer giving incidental advice and must register. The other three give advice that is incidental to their professions or teaching.",
@@ -43,7 +43,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "The publisher of a monthly investment newsletter relies on the exclusion for publishers of bona fide publications. Which of the following activities would most likely cause the publisher to lose that exclusion?",
     choices: [
       "Selling the newsletter through newsstands as well as by subscription",
-      "Offering a subscriber hotline on which staff recommend specific securities based on each caller's own portfolio and goals",
+      "A hotline where staff recommend securities based on each caller's own portfolio",
       "Including general buy and sell recommendations on widely held stocks in every issue",
       "Charging an annual subscription fee"
     ],
@@ -93,9 +93,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Under the Uniform Securities Act, which of the following is an agent?",
     choices: [
-      "An individual who represents a broker-dealer in effecting securities transactions for commissions",
+      "An individual who represents a broker-dealer in effecting securities transactions",
       "A broker-dealer firm that executes trades for retail customers",
-      "A secretary at a broker-dealer who does not take or accept orders",
+      "A secretary at a broker-dealer who schedules appointments but does not take or accept orders",
       "A corporation that issues its own securities"
     ],
     answer: 0,
@@ -112,7 +112,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Selling the issuer's notes only to institutional investors",
       "Offering the issuer's stock to existing employees under a plan for which no commission is paid",
-      "Selling the issuer's newly registered common stock to retail investors and receiving a commission",
+      "Selling the issuer's newly registered stock to retail investors for a commission",
       "Effecting transactions in the issuer's exempt commercial paper"
     ],
     answer: 2,
@@ -128,7 +128,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which of the following firms would NOT be considered a broker-dealer in State X under the Uniform Securities Act?",
     choices: [
       "A firm with an office in State X that sells securities to retail customers",
-      "An out-of-state firm with no office in State X that cold-calls State X retail investors",
+      "An out-of-state firm with no office in State X that regularly cold-calls State X retail investors from its home-state call center",
       "A firm with an office in State X that trades for its own account and for retail customers",
       "An out-of-state firm with no office in State X whose only State X clients are insurance companies and other broker-dealers"
     ],
@@ -232,7 +232,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "It is not required to register in State B because institutional clients are not counted and it has no more than 5 other clients",
       "It must register in State B because it has 7 clients there",
       "It must register in State B because any client in a state requires registration there",
-      "It is exempt from State B registration only if all of its State B clients are institutional investors"
+      "It is exempt from State B registration only if all of its State B clients are institutional investors such as insurance companies"
     ],
     answer: 0,
     explanation: "An adviser with no place of business in a state is exempt from that state's registration if its only clients there are institutional investors, or if it has had no more than 5 non-institutional resident clients in the preceding 12 months. Insurance companies are institutional investors and are not counted, so the 4 individuals are within the de minimis limit.",
@@ -280,8 +280,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 3,
     stem: "An SEC-registered adviser's brochure has had material changes since its last annual updating amendment. What must the adviser deliver to existing clients each year, and by when?",
     choices: [
-      "Within 120 days after its fiscal year-end, an updated brochure with a summary of material changes, or a summary of material changes with an offer to provide the brochure",
-      "Within 90 days after its fiscal year-end, a complete Form ADV Part 1",
+      "Within 120 days after fiscal year-end, a summary of material changes, with either the updated brochure or an offer to provide it",
+      "Within 90 days after its fiscal year-end, a complete copy of its amended Form ADV Part 1 and every brochure supplement it has on file",
       "On each client's contract anniversary, a newly signed advisory contract",
       "Only upon written client request, the updated Part 2A brochure"
     ],
@@ -348,9 +348,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Before the Administrator may enter a final order denying, suspending or revoking a registration, the Uniform Securities Act generally requires:",
     choices: [
-      "Prior notice to the applicant or registrant, an opportunity for a hearing, and written findings of fact and conclusions of law",
+      "Prior notice, an opportunity for a hearing, and written findings of fact and conclusions of law",
       "Approval of the order by the SEC",
-      "A jury verdict finding that the registrant violated the Act",
+      "A jury verdict in a state court of competent jurisdiction finding that the registrant willfully violated the Act",
       "A criminal conviction of the registrant"
     ],
     answer: 0,
@@ -519,8 +519,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which provision in a state-registered investment adviser's client contract would be an unethical business practice under NASAA model rules?",
     choices: [
       "A description of the services to be provided and the term of the contract",
-      "A description of the fee and how prepaid fees are refunded if the contract is terminated",
-      "A statement that the client waives all rights under state securities law and that the adviser is not liable for any losses",
+      "A description of the fee, how it is calculated, and how any prepaid fees will be refunded if the contract is terminated",
+      "A clause in which the client waives all state securities law rights and the adviser disclaims liability for losses",
       "A statement of whether the adviser has discretionary authority"
     ],
     answer: 2,
@@ -640,7 +640,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "\"If this stock goes down, I'll personally make up your loss.\"",
       "\"U.S. Treasury securities are backed by the full faith and credit of the U.S. government.\"",
       "\"This fund is guaranteed to outperform the market next year.\"",
-      "\"The state Administrator has approved this offering, so it is safe.\""
+      "\"The state Administrator has reviewed and approved this offering, so it is a safe investment.\""
     ],
     answer: 1,
     explanation: "Accurately describing a guarantee given by the issuer (here, the U.S. government's backing of Treasuries) is permitted. Promising to cover losses, guaranteeing performance, and claiming the Administrator approved the merits of an offering are all prohibited misrepresentations or guarantees.",
@@ -654,9 +654,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "An investment adviser representative's business card reads: \"Approved by the State Securities Administrator.\" This statement is:",
     choices: [
-      "Permitted, because the IAR is registered with the state",
+      "Permitted, because the IAR is registered with the state and has passed all required exams",
       "Permitted, if the IAR has passed the Series 65 exam",
-      "Prohibited, because it implies the Administrator has passed on the IAR's merits or qualifications",
+      "Prohibited, because it implies the Administrator passed on the IAR's merits",
       "Prohibited only if the IAR is also registered as an agent"
     ],
     answer: 2,
@@ -722,10 +722,10 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Under the SEC Marketing Rule, an SEC-registered adviser that includes a client testimonial in an advertisement must generally:",
     choices: [
-      "Clearly and prominently disclose that the person is a client, whether compensation was provided, and any material conflicts of interest",
+      "Clearly and prominently disclose client status, any compensation provided, and material conflicts of interest",
       "Obtain SEC approval of the advertisement before use",
       "Avoid testimonials entirely, because the rule bans them",
-      "Include only testimonials from clients whose accounts made money"
+      "Include only testimonials from current clients whose accounts earned a profit over the full period shown in the ad"
     ],
     answer: 0,
     explanation: "The SEC Marketing Rule permits testimonials and endorsements subject to conditions, including clear and prominent disclosure of whether the person is a client, whether compensation was provided, and material conflicts. The SEC does not pre-approve advertisements, and selectively using only favorable testimonials could make an advertisement misleading.",
@@ -756,8 +756,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "SEC Regulation S-P requires SEC-registered broker-dealers and investment advisers to:",
     choices: [
-      "Adopt written policies and procedures to safeguard customer records and information, and provide privacy notices",
-      "File all client communications with the SEC",
+      "Adopt written policies to safeguard customer records and information, and give privacy notices",
+      "File copies of all client communications, including emails and privacy notices, with the SEC annually",
       "Obtain customer approval before every trade",
       "Register their computer systems with FINRA"
     ],
@@ -843,8 +843,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Bonds issued by the Province of Ontario",
       "Stock issued by a national bank",
-      "Securities issued by an insurance company authorized to do business in the state",
-      "Bonds issued by a foreign corporation headquartered in a country with which the U.S. has diplomatic relations"
+      "Securities issued by an insurance company that is authorized to do business in the state where they are sold",
+      "Bonds of a foreign corporation based in a country with which the U.S. has diplomatic relations"
     ],
     answer: 3,
     explanation: "The exemption for foreign issuers covers securities of foreign national governments with which the U.S. maintains diplomatic relations, not foreign corporations. Canadian provincial securities, bank securities and securities of insurance companies authorized to do business in the state are exempt. Exempt securities remain subject to the Act's antifraud provisions.",
@@ -858,8 +858,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A customer calls an agent and, without any recommendation, asks to buy shares of a non-exempt, unregistered security in the secondary market. Which statement is correct under the Uniform Securities Act?",
     choices: [
-      "The trade is an exempt (unsolicited) transaction, and the Administrator may require the customer to acknowledge in writing that it was unsolicited",
-      "The trade cannot be done because the security is not registered in the state",
+      "It is exempt as unsolicited; the Administrator may require a written acknowledgment that it was unsolicited",
+      "The trade cannot be executed because the security is not registered in the state and is not an exempt security",
       "The trade is exempt only if the customer is an institutional investor",
       "The trade is exempt, and the agent need not be registered"
     ],
@@ -876,9 +876,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Over 12 consecutive months, an issuer sells its securities in a state to 8 individual investors and 15 institutional investors. No commission is paid for soliciting the individuals, and the issuer reasonably believes all buyers are purchasing for investment. Under the Uniform Securities Act private placement exemption, the sales are:",
     choices: [
       "Not exempt, because there were 23 purchasers",
-      "Exempt, because institutional investors are not counted and there were no more than 10 other purchasers",
+      "Exempt, since institutional buyers are not counted and there were no more than 10 others",
       "Exempt only if every purchaser is an institutional investor",
-      "Exempt only if the securities are also registered by coordination"
+      "Exempt only if the securities are also registered by coordination with the SEC before any sale"
     ],
     answer: 1,
     explanation: "The private placement exemption limits non-institutional purchasers to 10 in a state during any 12 consecutive months; institutional investors are not counted. Buyers must be purchasing for investment and no commission may be paid for soliciting non-institutional buyers. Eight individuals is within the limit, so the sales are exempt; registration would not be required.",
@@ -893,9 +893,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which of the following statements is consistent with the Uniform Prudent Investor Act?",
     choices: [
       "A trustee may never delegate investment functions to an investment adviser",
-      "Each investment is judged in isolation, without regard to the rest of the portfolio",
+      "Each investment is judged in isolation, on its own merits, without regard to the rest of the trust's portfolio",
       "Speculative investments such as options are inherently imprudent and prohibited",
-      "Prudence is judged in the context of the portfolio as a whole, and no category of investment is inherently imprudent"
+      "Prudence is judged by the portfolio as a whole, and no category of investment is inherently imprudent"
     ],
     answer: 3,
     explanation: "The UPIA applies modern portfolio theory: investments are evaluated as part of the overall portfolio and its risk/return objectives, and no type of investment is inherently imprudent. The Act also permits trustees to delegate investment functions if they use care in selecting and monitoring the agent, and it calls for diversification.",
@@ -943,9 +943,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "Which statement about broker-dealers, investment advisers and material nonpublic information is accurate?",
     choices: [
-      "Firms must establish, maintain and enforce written policies and procedures reasonably designed to prevent the misuse of material nonpublic information",
+      "Firms must have and enforce written procedures to prevent misuse of material nonpublic information",
       "Only corporate officers and directors can violate insider trading rules",
-      "A person who receives a tip and trades on it cannot be liable if he did not work for the issuer",
+      "A person who receives a tip from an insider and trades on it cannot be liable if he never worked for the issuer itself",
       "Insider trading rules apply only to trading in common stock, not options"
     ],
     answer: 0,
@@ -979,7 +979,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "Nothing, because each deposit is below $10,000",
       "Advise the customer to make a single larger deposit instead",
-      "Close the account and tell the customer that a suspicious activity report has been filed",
+      "Close the account immediately and tell the customer that a suspicious activity report has been filed with FinCEN",
       "Evaluate and file a suspicious activity report as appropriate, without informing the customer of the filing"
     ],
     answer: 3,

@@ -8,8 +8,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "Which combination of characteristics best describes money market instruments as a group?",
     choices: [
-      "Long maturities, high yields, and below-investment-grade credit quality",
-      "Short maturities (generally one year or less), high liquidity, and high credit quality",
+      "Long maturities, high yields, and generally below-investment-grade credit quality",
+      "Short maturities (one year or less), high liquidity, and high credit quality",
       "Ownership interests in the issuer with variable dividends",
       "Federal deposit insurance on every instrument regardless of issuer"
     ],
@@ -61,7 +61,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "A nonnegotiable CD, because the bank must repurchase it at par on demand",
       "A negotiable (jumbo) CD, because it can be sold to another investor in the secondary market",
-      "A banker's acceptance, because the accepting bank must redeem it at face value on demand",
+      "A banker's acceptance, because the accepting bank must redeem it at full face value on demand",
       "A savings bond, because it can be redeemed at any time without penalty"
     ],
     answer: 1,
@@ -94,7 +94,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "All of the following statements about banker's acceptances are true EXCEPT:",
     choices: [
       "They are long-term instruments, typically maturing in 5 to 10 years",
-      "They begin as time drafts that a bank guarantees by accepting them",
+      "They begin as time drafts that a bank guarantees by formally accepting them",
       "They trade at a discount from face value in the money market",
       "They are commonly used to finance international trade"
     ],
@@ -129,8 +129,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "The principal is never adjusted downward, only upward",
       "The coupon rate is reduced to reflect the deflation",
-      "At maturity the investor receives the deflation-adjusted principal even if it is below the original par value",
-      "The principal is adjusted downward, but at maturity the investor receives the greater of the adjusted principal or the original par value"
+      "At maturity the investor receives the deflation-adjusted principal, even if it is below the original par value at issuance",
+      "Principal adjusts downward, but at maturity the investor receives the greater of adjusted principal or original par"
     ],
     answer: 3,
     explanation: "TIPS principal moves with the CPI in both directions, so deflation reduces the adjusted principal and the interest paid on it. However, at maturity the Treasury pays the greater of the inflation-adjusted principal or the original par amount. The coupon rate itself stays fixed; only the principal it is applied to changes.",
@@ -161,7 +161,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "U.S. Treasury bills are:",
     choices: [
-      "Issued at par and pay semiannual interest, with maturities of 2 to 10 years",
+      "Issued at par and pay semiannual interest, with maturities ranging from 2 to 10 years",
       "Issued at a discount and mature at face value, with maturities of one year or less",
       "Issued with maturities longer than 10 years and pay semiannual interest",
       "Nonmarketable securities that can only be redeemed with the Treasury"
@@ -230,8 +230,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "The earnings rate on a Series I savings bond is made up of:",
     choices: [
       "A rate tied to the prime rate that is reset weekly",
-      "A fixed rate only, which never changes for the life of the bond",
-      "A fixed rate set at purchase plus an inflation rate that is reset every six months",
+      "A fixed rate only, which is set at purchase and never changes for the life of the bond",
+      "A fixed rate set at purchase plus an inflation rate reset every six months",
       "A rate tied to the performance of a broad stock index"
     ],
     answer: 2,
@@ -263,8 +263,8 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "In a repurchase agreement (repo), a dealer:",
     choices: [
-      "Sells securities to an investor and agrees to buy them back at a higher price on a later date",
-      "Buys newly issued securities from a corporation and resells them to the public",
+      "Sells securities to an investor and agrees to buy them back later at a higher price",
+      "Buys newly issued securities from a corporation and resells them to the investing public",
       "Lends securities to a short seller in exchange for a fee",
       "Guarantees payment on a time draft used in international trade"
     ],
@@ -433,7 +433,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 2,
     stem: "A client living in a high-tax state wants municipal bond interest that is exempt from federal, state, and local income tax but cannot find suitable in-state issues. Which bonds would provide that treatment regardless of where the client lives?",
     choices: [
-      "General obligation bonds of any other state",
+      "General obligation bonds of any other state, backed by its taxing power",
       "Bonds issued by U.S. territories such as Puerto Rico or Guam",
       "Revenue bonds of any other state's toll authority",
       "Taxable municipal bonds issued by an in-state city"
@@ -537,7 +537,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     choices: [
       "They are issued by government-sponsored enterprises and are not direct obligations of the U.S. government",
       "They are direct obligations of the U.S. Treasury",
-      "They carry the explicit full faith and credit backing of the U.S. government, the same as Ginnie Mae",
+      "They carry the explicit full faith and credit backing of the U.S. government, the same as Ginnie Mae securities",
       "They are issued by state housing agencies and are exempt from federal tax"
     ],
     answer: 0,
@@ -572,7 +572,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Yield slightly less, because they are backed by the U.S. government and are more liquid",
       "Yield exactly the same, because both are considered government securities",
       "Yield much more, because they are rated below investment grade",
-      "Yield slightly more, because they lack the explicit full faith and credit backing of the U.S. government"
+      "Yield slightly more, because they lack explicit full faith and credit backing"
     ],
     answer: 3,
     explanation: "GSE debt is not a direct obligation of the U.S. government, and it is somewhat less liquid than Treasuries, so investors demand a modestly higher yield. The spread is small because the market regards GSE credit as very high quality; these issues are not junk bonds.",
@@ -638,7 +638,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Compared with a planned amortization class (PAC) tranche, a targeted amortization class (TAC) tranche of a CMO:",
     choices: [
       "Offers some protection against prepayment risk but carries more extension risk",
-      "Offers more protection against both prepayment and extension risk",
+      "Offers more protection than a PAC tranche against both prepayment and extension risk",
       "Carries no prepayment risk because it is backed by Treasury securities",
       "Offers protection against extension risk but not prepayment risk"
     ],
@@ -1080,7 +1080,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "As the economy enters a recession, credit spreads between corporate bonds and Treasuries typically:",
     choices: [
       "Narrow, as investors become less concerned about default",
-      "Widen, as investors demand more compensation for default risk and shift toward Treasuries",
+      "Widen, as investors demand more compensation for default risk",
       "Disappear, because Treasury yields rise to match corporate yields",
       "Stay constant, because spreads depend only on the bonds' maturity"
     ],
@@ -1114,9 +1114,9 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "A client's corporate bond is downgraded by a rating agency from A to BB. What is the most likely immediate effect on the bond?",
     choices: [
       "Its coupon rate is reduced by the issuer to match the new rating",
-      "Its market price rises, because lower-rated bonds pay higher yields",
+      "Its market price rises, because lower-rated bonds pay higher yields to investors",
       "Nothing changes, because ratings affect only newly issued bonds",
-      "Its market price falls and its yield rises, reflecting greater perceived default risk"
+      "Its market price falls and its yield rises, reflecting greater default risk"
     ],
     answer: 3,
     explanation: "A downgrade signals higher default risk, so investors demand a higher yield, and for a fixed coupon the only way to deliver that is a lower price. A drop from A to BB also moves the bond below investment grade, which may force some institutional holders to sell. The coupon is fixed by the indenture and does not change because of a rating action.",
@@ -1131,7 +1131,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Credit ratings assigned to bonds by rating agencies primarily evaluate:",
     choices: [
       "How much the bond's price will change when interest rates move",
-      "Whether the bond's current market price is a good value",
+      "Whether the bond's current market price represents a good value for investors",
       "The issuer's ability to make timely payments of interest and principal",
       "The bond's liquidity in the secondary market"
     ],
@@ -1337,7 +1337,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
       "Secured by a lien on the issuer's real estate",
       "Unsecured and backed only by the issuer's general credit",
       "Secured by stocks and bonds deposited with a trustee",
-      "Secured by equipment such as railroad cars or aircraft"
+      "Secured by equipment such as railroad cars, trucks or aircraft"
     ],
     answer: 1,
     explanation: "A debenture has no specific collateral; holders rely on the issuer's general creditworthiness and rank as general (unsecured) creditors. Bonds secured by real estate are mortgage bonds, those secured by deposited securities are collateral trust bonds, and those secured by equipment are equipment trust certificates.",
@@ -1402,7 +1402,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     difficulty: 1,
     stem: "In a corporate liquidation, preferred stockholders are paid:",
     choices: [
-      "Before debenture holders, because preferred stock pays a fixed dividend",
+      "Before debenture holders, because preferred stock pays a fixed dividend that must be honored first",
       "After all creditors, including subordinated debenture holders, but before common stockholders",
       "At the same time as secured bondholders",
       "After common stockholders, because preferred stockholders usually cannot vote"
@@ -1437,7 +1437,7 @@ window.S65_QUESTIONS = (window.S65_QUESTIONS || []).concat([
     stem: "Which statement about subordinated debenture holders in a corporate liquidation is TRUE?",
     choices: [
       "They are paid before secured bondholders because they accept more risk",
-      "They are paid after preferred stockholders because they hold unsecured claims",
+      "They are paid after preferred stockholders because they hold only unsecured claims",
       "They are paid after general unsecured creditors but before preferred stockholders",
       "They share equally with common stockholders"
     ],
