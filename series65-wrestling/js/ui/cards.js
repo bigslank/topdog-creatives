@@ -22,8 +22,8 @@ window.S65 = window.S65 || {};
       return;
     }
 
-    const deck = L.pickCards(20, params.domain);
-    if (!deck.length) { U().toast('No cards due right now. Come back later or learn new cards tomorrow!', 'info'); U().go('cards'); return; }
+    const deck = L.pickCards(20, params.domain, params.module);
+    if (!deck.length) { U().toast('No cards due right now. Come back later or learn new cards tomorrow!', 'info'); U().go(params.module ? 'module' : 'cards', { id: params.module }); return; }
     let i = 0, revealed = false, done = 0, again = 0;
     const graded = new Set();
     let active = true;
@@ -68,8 +68,9 @@ window.S65 = window.S65 || {};
         <div class="row" style="justify-content:center"><button class="btn red" id="more">Another drill</button><button class="btn" id="dash">Back to career</button></div></div>`;
       S65.Sprite.mount(U().$('#host', el), 'valet', 'victory');
       if (done) { S65.Audio.play('cash'); U().celebrate(); }
-      U().$('#more', el).onclick = () => U().go('cards', { start: true, domain: params.domain });
-      U().$('#dash', el).onclick = () => U().go('dashboard');
+      U().$('#more', el).onclick = () => U().go('cards', { start: true, domain: params.domain, module: params.module });
+      if (params.module) { U().$('#dash', el).textContent = 'Back to module'; }
+      U().$('#dash', el).onclick = () => (params.module ? U().go('module', { id: params.module }) : U().go('dashboard'));
       U().milestones();
     }
 

@@ -209,6 +209,8 @@ window.S65 = window.S65 || {};
     const acc = practice.length ? practice.reduce((a, e) => a + e.ok, 0) / practice.length : 0;
     const jeopardy = G.titlesInJeopardy();
     const plan = L.plan();
+    const nextMod = S65.Course ? S65.Course.nextModule() : null;
+    const matchDue = S65.Course ? S65.Course.setsDue().length : 0;
     const examDays = s.settings.examDate ? Math.ceil((new Date(s.settings.examDate + 'T09:00') - Date.now()) / 86400000) : null;
 
     el.innerHTML = `
@@ -235,10 +237,11 @@ window.S65 = window.S65 || {};
       <div class="card gold" style="margin-top:14px">
         <div class="row between"><h2 style="margin:0">Today's Game Plan</h2><span class="tag gold">${h(plan.phase)} phase${plan.days != null && plan.days >= 0 ? ` · ${plan.days} days to exam` : ''}</span></div>
         <div class="stripe"></div>
-        <div class="grid g3">
+        <div class="grid g2">
           <button class="matchcard" data-plan="review"><div class="icon">🧠</div><div><h3>1. Reviews due: ${plan.dueQ}</h3><p>${plan.dueQ ? 'Clear these first. They are about to slip from memory.' : 'All caught up. Nice!'}</p></div></button>
           <button class="matchcard" data-plan="cards"><div class="icon">🗂️</div><div><h3>2. Flashcards: ${plan.cards.due} due</h3><p>About ${plan.cardsToday} cards today, with memory hooks. ${plan.cards.seen}/${plan.cards.total} started.</p></div></button>
-          <button class="matchcard" data-plan="career"><div class="icon">🏆</div><div><h3>3. New questions: ${plan.newPerDay}</h3><p>${plan.unseen} of ${plan.bank} questions still unseen.${plan.days != null && plan.days > 0 ? ' This pace finishes your first pass two weeks before the exam.' : ' Set your exam date in Settings for an exact daily target.'}</p></div></button>
+          <button class="matchcard" data-plan="course"><div class="icon">📚</div><div><h3>3. Course: ${nextMod ? h(nextMod.title) : 'all modules cleared'}</h3><p>${matchDue ? `${matchDue} Match-Up set(s) due for review. ` : ''}Key facts, Match-Up and a module quiz.</p></div></button>
+          <button class="matchcard" data-plan="career"><div class="icon">🏆</div><div><h3>4. New questions: ${plan.newPerDay}</h3><p>${plan.unseen} of ${plan.bank} questions still unseen.${plan.days != null && plan.days > 0 ? ' This pace finishes your first pass two weeks before the exam.' : ' Set your exam date in Settings for an exact daily target.'}</p></div></button>
         </div>
         <p class="small muted" style="margin-bottom:0">📅 ${h(plan.simAdvice)}</p>
       </div>
@@ -286,7 +289,7 @@ window.S65 = window.S65 || {};
 
     S65.Sprite.mount($('#partner', el), partner, 'entrance');
     $$('#upcoming .wrestler', el).forEach((w) => S65.Sprite.mount(w, w.dataset.c, 'idle'));
-    $$('[data-plan]', el).forEach((b) => { b.onclick = () => startMode(b.dataset.plan); });
+    $$('[data-plan]', el).forEach((b) => { b.onclick = () => (b.dataset.plan === 'course' ? (nextMod ? go('module', { id: nextMod.id }) : go('course')) : startMode(b.dataset.plan)); });
     $$('#upcoming .matchcard', el).forEach((b) => { b.onclick = () => { const x = ups[Number(b.dataset.i)]; startMode(x.mode, x.opts); }; });
     if (newly.length) presentBelts(newly);
   };

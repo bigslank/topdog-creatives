@@ -32,6 +32,8 @@ window.S65 = window.S65 || {};
       records: { rumbleBest: 0, millionBest: 0, perfectBest: 0, hardcoreBest: 0, enduranceBest: 0 },
       daily: { date: '', list: [] },
       cards: {},        // flashcard id -> SRS record
+      matchSets: {},    // matching set id -> { plays, best, last, due }
+      modules: {},      // module id -> { quizBest, quizzes }
       cardDay: { date: '', fresh: 0 },
       customQuestions: [],
       log: [],          // recent answers {t, qid, domain, ok} capped for trend charts

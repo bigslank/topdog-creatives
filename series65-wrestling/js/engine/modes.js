@@ -30,7 +30,8 @@ window.S65 = window.S65 || {};
       desc: 'The core of Championship Career Mode. Each match is built from your due reviews, weak concepts and unseen material, and it\'s weighted toward the domain you need for your next title.',
       setup(o) {
         const weak = L().weakestDomains(1)[0];
-        const s = queueMode(L().pick({ count: 10, domains: o.domains }));
+        const s = queueMode(L().pick({ count: o.count || 10, domains: o.domains, module: o.module }));
+        s.module = o.module || null;
         s.opponent = S65.DOMAIN_COACH[weak] || 'flair';
         return s;
       },

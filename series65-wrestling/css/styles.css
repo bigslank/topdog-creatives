@@ -277,6 +277,17 @@ details.review .ans-ok { color: var(--good); } details.review .ans-no { color: v
 .swatch { height: 70px; border-radius: 10px; border: 2px solid #000; overflow: hidden; position: relative; }
 .chart { width: 100%; height: 120px; }
 
+/* ---------- Match-Up ---------- */
+.mu-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 10px; margin-top: 12px; }
+.mu-col { display: grid; gap: 8px; align-content: start; min-width: 0; }
+.mu-item { text-align: left; padding: 12px; min-height: 58px; border-radius: 12px; border: 2px solid #c9cde0; background: #f4f6ff; color: #111; cursor: pointer; font-size: .95rem; font-weight: 700; line-height: 1.25; transition: transform .1s ease, background .15s; overflow-wrap: anywhere; }
+.mu-item.mu-b { font-weight: 500; font-size: .88rem; }
+.mu-item:hover:not(:disabled) { border-color: var(--blue); }
+.mu-item.sel { border-color: var(--blue); background: #dfe8ff; box-shadow: 0 0 0 3px rgba(42, 92, 255, .35); transform: scale(1.02); }
+.mu-item.matched { border-color: #0a7d3e; background: #d9fbe7; color: #063d1f; opacity: .75; cursor: default; }
+.mu-item.bad { border-color: #c01c2e; background: #ffe0e4; animation: shake .45s ease; }
+@media (max-width: 640px) { .mu-item { padding: 9px; font-size: .84rem; min-height: 52px; } .mu-item.mu-b { font-size: .78rem; } .mu-grid { gap: 6px; } }
+
 /* ---------- Overlays ---------- */
 .overlay { position: fixed; inset: 0; z-index: 300; display: grid; place-items: center; background: rgba(0, 0, 0, .78); padding: 16px; animation: fadein .2s ease; }
 .overlay .panel { max-width: 560px; width: 100%; text-align: center; }

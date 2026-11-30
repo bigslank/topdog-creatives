@@ -35,7 +35,8 @@ window.S65 = window.S65 || {};
     let q = null, qStart = 0, locked = false, remaining = M.timer || 0, paused = true;
     Match.active = true;
 
-    el.innerHTML = `<div class="row between"><h1 style="margin:0">${M.icon} ${U().h(M.name)}</h1><button class="btn ghost small" id="quit">Leave ring</button></div>
+    const modTitle = opts && opts.module && S65.MODULE_BY_ID[opts.module] ? S65.MODULE_BY_ID[opts.module].title : null;
+    el.innerHTML = `<div class="row between"><h1 style="margin:0">${modTitle ? `📚 Module ${opts.count >= 25 ? 'test' : 'quiz'}: ${U().h(modTitle)}` : `${M.icon} ${U().h(M.name)}`}</h1><button class="btn ghost small" id="quit">Leave ring</button></div>
       <div id="arena-slot">${U().arenaHTML(me, mode === 'rumble' ? randomJobber(0) : opponent, '')}</div>
       <div class="hud" id="hud"></div>
       <div id="stage"></div>`;
@@ -167,6 +168,11 @@ window.S65 = window.S65 || {};
         st().sessions.push({ date: Date.now(), mode, total, correct, win: !!result.win, seconds: Math.round((Date.now() - startedAt) / 1000) });
         if (st().sessions.length > 300) st().sessions.shift();
         G.Daily.progress('match', { mode });
+        if (opts && opts.module) {
+          const rec = (st().modules[opts.module] = st().modules[opts.module] || { quizBest: 0, quizzes: 0 });
+          const firstTry = s.base ? s.correct / s.base : correct / total;
+          rec.quizzes++; rec.quizBest = Math.max(rec.quizBest, firstTry);
+        }
       }
       S65.Store.save();
       const newBelts = G.checkRanks();
@@ -192,6 +198,7 @@ window.S65 = window.S65 || {};
       U().$('#again', el).onclick = () => U().go('match', { mode, opts });
       U().$('#dash', el).onclick = () => U().go('dashboard');
       U().$('#cards', el).onclick = () => U().go('matches');
+      if (opts && opts.module) { const c = U().$('#cards', el); c.textContent = 'Back to module'; c.onclick = () => U().go('module', { id: opts.module }); }
       if (newBelts.length) await U().presentBelts(newBelts);
       await U().milestones();
     }

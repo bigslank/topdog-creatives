@@ -6,10 +6,10 @@ global.window = global;
 const mem = {};
 global.localStorage = { getItem: (k) => mem[k] || null, setItem: (k, v) => { mem[k] = String(v); }, removeItem: (k) => { delete mem[k]; } };
 const fs = require('fs');
-const dataFiles = fs.readdirSync(path.join(root, 'js/data')).filter((f) => /^(q_.*|cards)\.js$/.test(f)).map((f) => 'data/' + f.replace(/\.js$/, ''));
+const dataFiles = fs.readdirSync(path.join(root, 'js/data')).filter((f) => /^(q_.*|cards|match_.*)\.js$/.test(f)).map((f) => 'data/' + f.replace(/\.js$/, ''));
 // every data file must also be loaded by index.html
 const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const files = ['config/exam', 'config/roster', ...dataFiles, 'data/notes',
+const files = ['config/exam', 'config/roster', 'config/modules', ...dataFiles, 'data/notes',
   'engine/store', 'engine/validate', 'engine/generators', 'engine/bank', 'engine/learning', 'engine/game', 'engine/modes'];
 files.forEach((f) => require(path.join(root, 'js', f + '.js')));
 
@@ -54,6 +54,31 @@ test('correct answer is not given away by being the longest choice', () => {
 test('every concept has at least two questions for rematch variety', () => {
   const thin = Object.entries(S65.Bank.byConcept).filter(([, l]) => l.length < 2).map(([k]) => k);
   assert(thin.length <= 3, thin.join(', '));
+});
+test('every question, flashcard and calculation template belongs to a study module', () => {
+  const miss = new Set();
+  for (const q of S65.Bank.all) if (!S65.moduleOf(q.domain, q.topic)) miss.add(`${q.domain}|${q.topic}`);
+  for (const c of window.S65_CARDS || []) if (!S65.moduleOf(c.domain, c.topic)) miss.add(`card ${c.domain}|${c.topic}`);
+  for (const k of S65.Gen.keys) { const t = S65.Gen.templates[k]; if (!S65.moduleOf(t.domain, t.topic)) miss.add(`gen ${t.domain}|${t.topic}`); }
+  assert.deepStrictEqual([...miss], []);
+});
+test('every module has questions; module quizzes stay inside the module', () => {
+  for (const m of S65.MODULES) {
+    const qs = S65.Learn.pick({ count: 10, module: m.id });
+    assert(qs.length >= 5, `${m.id} has only ${qs.length} questions`);
+    for (const q of qs) assert.strictEqual(S65.moduleOf(q.domain, q.topic), m.id, `${q.id} leaked into ${m.id}`);
+  }
+});
+test('Match-Up sets: 6 unique pairs, known module, short enough for phones', () => {
+  const sets = window.S65_MATCH || [];
+  assert.strictEqual(new Set(sets.map((x) => x.id)).size, sets.length);
+  for (const x of sets) {
+    assert(S65.MODULE_BY_ID[x.module], `${x.id}: unknown module ${x.module}`);
+    assert.strictEqual(x.pairs.length, 6, x.id);
+    assert.strictEqual(new Set(x.pairs.map((p) => p.a.toLowerCase())).size, 6, x.id);
+    assert.strictEqual(new Set(x.pairs.map((p) => p.b.toLowerCase())).size, 6, x.id);
+    for (const p of x.pairs) assert(p.a.length <= 45 && p.b.length <= 100, `${x.id}: ${p.a}`);
+  }
 });
 test('flashcards are well-formed', () => {
   const c = window.S65_CARDS || [];

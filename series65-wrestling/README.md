@@ -18,6 +18,8 @@ Or publish the folder with GitHub Pages. It's also published as a private claude
 |---|---|
 | **Question bank** | **1,150 exam-style questions** (Law & Ethics 400, Strategies 350, Vehicles 250, Economics 150, roughly matching the exam blueprint) across 268 concepts. **18 calculation generators** add unlimited fresh scenarios: current yield, TEY, after-tax yield, real return, total return, Sharpe, Treynor, alpha, CAPM, conversion parity, sales charge %, EPS, P/E, quick ratio, payout ratio, FV, PV and the Rule of 72. |
 | **Accuracy review** | Every batch was written to a shared brief and then checked by a separate reviewer, who solved each question before looking at the key. The reviewers fixed version-specific wording (1956 vs 2002 Uniform Securities Act, FINRA vs NASAA rules) and rewrote near-duplicates. Answer lengths were rebalanced so the correct choice isn't usually the longest, and a test enforces this. |
+| **Study Course** | 30 chapter-style modules across the four exam domains (e.g. *Unethical Business Practices*, *Retirement Plans*, *Bonds, Yields & Fixed-Income Risk*). Each module runs: key facts → Match-Up → flashcards → 10-question module quiz → 25-question module test. A module is cleared when every Match-Up set is won with at most one miss, the quiz reaches 80%+, and at least half its questions have been seen. |
+| **Match-Up** | A matching exercise like the ones in classic study guides: terms on the left, shuffled definitions, rules, numbers and examples on the right. Click one on each side to pair them. Sets have 6 pairs, misses are counted, and clean wins come back on a spacing schedule (2 → 4 → 8 → 16 → 30 days). |
 | **Memory Drills** | 243 reviewed flashcards for the facts, numbers and formulas you have to memorize, many with a memory hook (mnemonic or contrast). They run on their own spaced-repetition schedule: Again / Hard / Good / Easy, up to 25 new cards a day. |
 | **Daily Review** | A mode that serves only the questions your spaced-repetition schedule says are due, most overdue first. |
 | **Learning step** | In Career and Daily Review matches, a missed question comes back once, reshuffled, a few questions later, so you fix the memory right away. Your score doesn't change. |
@@ -34,7 +36,7 @@ Exam facts live in one file, `js/config/exam.js`. **Check them against NASAA's c
 ## How to use it to pass
 
 1. Set your **exam date** in Settings. The Game Plan then paces you.
-2. Every day, follow the Game Plan in order: **Daily Review** (due questions), then **Memory Drills** (flashcards), then **new questions** (Career Match or any mode).
+2. Every day, follow the Game Plan in order: **Daily Review** (due questions), then **Memory Drills** (flashcards), then your next **Course module** (key facts, Match-Up, module quiz), then **new questions** in any mode.
 3. Clear the **Championship Rematch** file whenever it builds up. It re-tests concepts you missed with different questions.
 4. When readiness approaches 70–75%, start taking full **Main Event** simulations, about weekly at first and every 2–3 days in the final two weeks. Review every miss.
 5. Aim for the Undisputed title: three fresh simulations at 85%+ with no weak domain. That's a strong, honest signal that you're ready.

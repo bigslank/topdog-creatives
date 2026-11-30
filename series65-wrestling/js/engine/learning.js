@@ -146,13 +146,14 @@ window.S65 = window.S65 || {};
   }
 
   // ---------- Selection ----------
-  function candidates(domains, minD = 1, maxD = 3) {
+  function candidates(domains, minD = 1, maxD = 3, module = null) {
     const list = [];
+    const inModule = (d, topic) => !module || S65.moduleOf(d, topic) === module;
     for (const d of domains) {
-      for (const q of S65.Bank.byDomain[d] || []) if (q.difficulty >= minD && q.difficulty <= maxD) list.push({ q, d });
+      for (const q of S65.Bank.byDomain[d] || []) if (q.difficulty >= minD && q.difficulty <= maxD && inModule(d, q.topic)) list.push({ q, d });
       for (const k of S65.Gen.keysFor(d)) {
         const t = S65.Gen.templates[k];
-        if (t.difficulty >= minD && t.difficulty <= maxD) list.push({ gen: k, d, srsKey: `gen:${k}`, concept: `calc-${k}` });
+        if (t.difficulty >= minD && t.difficulty <= maxD && inModule(d, t.topic)) list.push({ gen: k, d, srsKey: `gen:${k}`, concept: `calc-${k}` });
       }
     }
     return list;
@@ -187,9 +188,11 @@ window.S65 = window.S65 || {};
     const count = opts.count || 10;
     const domains = opts.domains || S65.EXAM.domains.map((d) => d.id);
     const exclude = new Set(opts.exclude || []);
-    const pool = candidates(domains, opts.minD || 1, opts.maxD || 3);
+    if (opts.module && S65.MODULE_BY_ID[opts.module]) opts = Object.assign({}, opts, { domains: [S65.MODULE_BY_ID[opts.module].domain], domainBias: 'even' });
+    const domains2 = opts.domains || domains;
+    const pool = candidates(domains2, opts.minD || 1, opts.maxD || 3, opts.module || null);
     const ds = allDomainStats();
-    const weights = domains.map((d) => {
+    const weights = domains2.map((d) => {
       const bp = opts.domainBias === 'even' ? 1 : S65.domain(d).weight;
       const weak = 1.6 - ds[d].mastery; // weaker → more questions
       return opts.domainBias === 'blueprint' ? bp : bp * weak;
@@ -201,7 +204,7 @@ window.S65 = window.S65 || {};
       // choose domain
       let r = Math.random() * weights.reduce((a, b) => a + b, 0), di = 0;
       for (; di < weights.length - 1; di++) { r -= weights[di]; if (r <= 0) break; }
-      const d = domains[di];
+      const d = domains2[di];
       const opts2 = pool.filter((c) => c.d === d && !exclude.has(c.q ? c.q.srsKey : c.srsKey) && !(c.gen && (usedGen[c.gen] || 0) >= 1));
       if (!opts2.length) { weights[di] = 0; if (weights.every((w) => w === 0)) break; continue; }
       const scored = opts2.map((c) => ({ c, s: scoreCandidate(c, opts.mode) })).sort((a, b) => b.s - a.s);
@@ -211,7 +214,7 @@ window.S65 = window.S65 || {};
     }
     // fallback: if pool exhausted (tiny bank), allow generated repeats
     while (out.length < count) {
-      const ks = domains.flatMap((d) => S65.Gen.keysFor(d));
+      const ks = domains2.flatMap((d) => S65.Gen.keysFor(d)).filter((k) => !opts.module || S65.moduleOf(S65.Gen.templates[k].domain, S65.Gen.templates[k].topic) === opts.module);
       if (!ks.length) break;
       out.push(S65.Gen.generate(ks[Math.floor(Math.random() * ks.length)], (Math.random() * 2 ** 31) | 1));
     }
@@ -313,10 +316,11 @@ window.S65 = window.S65 || {};
     return Math.max(0, CARD_NEW_PER_DAY - s.cardDay.fresh);
   }
   /* Deck for a session: due cards first (most overdue first), then new cards (weakest domain first). */
-  function pickCards(limit = 20, domain) {
+  function pickCards(limit = 20, domain, module) {
     const s = st();
-    const all = (window.S65_CARDS || []).filter((c) => !domain || c.domain === domain);
-    const due = cardsDue().filter((c) => !domain || c.domain === domain).sort((a, b) => s.cards[a.id].due - s.cards[b.id].due);
+    const keep = (c) => (!domain || c.domain === domain) && (!module || S65.moduleOf(c.domain, c.topic) === module);
+    const all = (window.S65_CARDS || []).filter(keep);
+    const due = cardsDue().filter(keep).sort((a, b) => s.cards[a.id].due - s.cards[b.id].due);
     const out = due.slice(0, limit);
     if (out.length < limit) {
       const weakOrder = weakestDomains(4);
