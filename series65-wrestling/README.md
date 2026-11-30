@@ -10,7 +10,7 @@ cd series65-wrestling
 python3 -m http.server 8000   # then visit http://localhost:8000
 ```
 
-Or publish the folder with GitHub Pages. Progress is saved in your browser's localStorage. Use **Settings → Export progress** to back it up or move it to another device.
+Or publish the folder with GitHub Pages. It's also published as a private claude.ai page; rebuild that copy with `python3 tools/build_artifact.py OUT_DIR`, which writes the page without the outer HTML wrapper the publisher adds and lists the files to upload with it. Progress is saved in your browser's localStorage. Use **Settings → Export progress** to back it up or move it to another device.
 
 ## What's inside
 

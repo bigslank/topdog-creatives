@@ -91,10 +91,10 @@ window.S65 = window.S65 || {};
     U().$('#nextb', el).onclick = () => { if (A.idx < A.items.length - 1) { A.idx++; render(); window.scrollTo({ top: 0 }); } else { showNav = true; U().$('#navwrap', el).classList.remove('hidden'); render(); } };
     U().$('#flag', el).onclick = () => { A.flags[A.idx] = !A.flags[A.idx]; S65.Store.save(); render(); };
     U().$('#nav', el).onclick = () => { showNav = !showNav; U().$('#navwrap', el).classList.toggle('hidden', !showNav); render(); };
-    U().$('#submit', el).onclick = () => {
+    U().$('#submit', el).onclick = async () => {
       const blank = A.answers.filter((x) => x == null).length;
       const flagged = A.flags.filter(Boolean).length;
-      if (confirm(`Submit your exam?${blank ? ` ${blank} unanswered question(s) will be scored as wrong.` : ''}${flagged ? ` ${flagged} flagged.` : ''}`)) submit(false);
+      if (await U().ask(`Submit your exam?${blank ? ` ${blank} unanswered question(s) will be scored as wrong.` : ''}${flagged ? ` ${flagged} flagged for review.` : ''}`, 'Submit exam', 'Keep working')) submit(false);
     };
     ExamUI.kh = (e) => {
       if (!ExamUI.active) return;

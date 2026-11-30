@@ -57,6 +57,22 @@ window.S65 = window.S65 || {};
     });
   }
 
+  /* In-page confirmation (native confirm() is unavailable in some viewers). Resolves true/false. */
+  function ask(question, yes = 'Yes', no = 'Cancel', danger = false) {
+    return new Promise((resolve) => {
+      const o = document.createElement('div');
+      o.className = 'overlay'; o.setAttribute('role', 'alertdialog'); o.setAttribute('aria-modal', 'true');
+      o.innerHTML = `<div class="panel card ${danger ? 'red' : 'gold'}"><p style="font-size:1.05rem;font-weight:700">${h(question)}</p><div class="row" style="justify-content:center"><button class="btn ${danger ? 'red' : 'gold'}" data-y>${h(yes)}</button><button class="btn ghost" data-n>${h(no)}</button></div></div>`;
+      document.body.appendChild(o);
+      const done = (v) => { o.remove(); document.removeEventListener('keydown', esc); resolve(v); };
+      const esc = (e) => { if (e.key === 'Escape') done(false); };
+      document.addEventListener('keydown', esc);
+      $('[data-y]', o).onclick = () => done(true);
+      $('[data-n]', o).onclick = () => done(false);
+      $('[data-n]', o).focus();
+    });
+  }
+
   function beltSVG(color = '#f5c542', label = '') {
     return `<svg viewBox="0 0 120 54" aria-hidden="true"><rect x="2" y="16" width="116" height="22" rx="10" fill="#151515"/><circle cx="18" cy="27" r="7" fill="${color}"/><circle cx="102" cy="27" r="7" fill="${color}"/>
       <path d="M38 6 H82 L92 27 L82 48 H38 L28 27Z" fill="${color}" stroke="#000" stroke-width="1.5"/><path d="M42 11 H78 L86 27 L78 43 H42 L34 27Z" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="1.2"/>
@@ -472,9 +488,27 @@ window.S65 = window.S65 || {};
       S65.Store.save(); toast('Saved.', 'info');
     };
     $('#exp', el).onclick = () => {
-      const blob = new Blob([S65.Store.exportJSON()], { type: 'application/json' });
-      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `million-dollar-mat-save-${S65.Store.today()}.json`; a.click();
-      setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+      const json = S65.Store.exportJSON();
+      const o = document.createElement('div'); o.className = 'overlay';
+      o.innerHTML = `<div class="panel card blue" style="text-align:left"><h2>Back up your progress</h2>
+        <p class="small">Copy this text and keep it somewhere safe (a note or an email to yourself). To restore it, save it as a <code>.json</code> file and use Import progress.</p>
+        <textarea id="exp-text" rows="8" readonly style="font-family:monospace;font-size:.75rem">${h(json)}</textarea>
+        <div class="row" style="margin-top:10px"><button class="btn gold" id="exp-copy">Copy to clipboard</button><button class="btn ghost" id="exp-file">Download file</button><button class="btn ghost" id="exp-close">Close</button></div></div>`;
+      document.body.appendChild(o);
+      const ta = $('#exp-text', o);
+      $('#exp-copy', o).onclick = () => {
+        navigator.clipboard.writeText(json).then(() => toast('Copied. Paste it somewhere safe.', 'info'))
+          .catch(() => { ta.focus(); ta.select(); toast('Text selected. Press Ctrl/Cmd+C to copy.', 'info'); });
+      };
+      $('#exp-file', o).onclick = () => {
+        try {
+          const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
+          a.download = `million-dollar-mat-save-${S65.Store.today()}.json`; a.click();
+          setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+        } catch (e) { /* downloads can be blocked; copying still works */ }
+        toast('If no file appeared, use Copy instead (some viewers block downloads).', 'info');
+      };
+      $('#exp-close', o).onclick = () => o.remove();
     };
     $('#imp', el).onchange = async (e) => {
       const f = e.target.files[0]; if (!f) return;
@@ -495,7 +529,7 @@ window.S65 = window.S65 || {};
       } catch (err) { toast(`Import failed: ${err.message}`, 'info'); }
     };
     const clr = $('#clrq', el); if (clr) clr.onclick = () => { st().customQuestions = []; S65.Store.save(); S65.Bank.build([]); go('settings'); };
-    $('#reset', el).onclick = () => { if (confirm('Erase ALL progress, bills, titles and settings? This cannot be undone.')) { S65.Store.reset(); applySettings(); go('title'); } };
+    $('#reset', el).onclick = async () => { if (await ask('Erase ALL progress, bills, titles and settings? This cannot be undone.', 'Erase everything', 'Keep my progress', true)) { S65.Store.reset(); applySettings(); go('title'); } };
   };
 
   // ---------- Global event wiring ----------
@@ -542,6 +576,6 @@ window.S65 = window.S65 || {};
     go('title');
   }
 
-  S65.UI = { register: (n, f) => { SCREENS[n] = f; }, go, toast, celebrate, flash, overlay, arenaHTML, mountArena, h, pct, fmt, pickLine, beltSVG, presentBelts, milestones, updateWallet, startMode, recommend, $, $$ };
+  S65.UI = { ask, register: (n, f) => { SCREENS[n] = f; }, go, toast, celebrate, flash, overlay, arenaHTML, mountArena, h, pct, fmt, pickLine, beltSVG, presentBelts, milestones, updateWallet, startMode, recommend, $, $$ };
   document.addEventListener('DOMContentLoaded', init);
 })();

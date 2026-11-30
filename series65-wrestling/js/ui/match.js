@@ -41,7 +41,7 @@ window.S65 = window.S65 || {};
       <div id="stage"></div>`;
     U().mountArena(el);
     const L = () => U().$('#w-left', el), Rt = () => U().$('#w-right', el);
-    U().$('#quit', el).onclick = () => { if (!answered.length || confirm('Leave the ring? This match won\'t count as finished.')) { Match.stop(); U().go('matches'); } };
+    U().$('#quit', el).onclick = async () => { if (!answered.length || await U().ask('Leave the ring? This match won\'t count as finished.', 'Leave', 'Keep fighting')) { Match.stop(); U().go('matches'); } };
 
     function setCenter(t) { const c = U().$('#ring-center', el); if (c) c.textContent = t; }
 
