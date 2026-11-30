@@ -121,8 +121,8 @@ window.S65_MATCH = (window.S65_MATCH || []).concat([
       { a: "Protective put", b: "Insure a long stock position against a price drop" },
       { a: "Long straddle", b: "Profit from a large move in either direction" },
       { a: "Short straddle", b: "Profit if the price stays near the strike, with unlimited risk" },
-      { a: "Bull call spread", b: "Moderately bullish view with limited cost and capped gain" },
-      { a: "Bear put spread", b: "Moderately bearish view with limited cost and capped gain" },
+      { a: "Bull call spread", b: "Buy a lower-strike call, sell a higher-strike call; limited cost, capped gain" },
+      { a: "Bear put spread", b: "Buy a higher-strike put, sell a lower-strike put; limited cost, capped gain" },
     ] },
   { id: "MS-rec-strategies-2", module: "rec-strategies", title: "Options: max gain, loss, breakeven",
     pairs: [
@@ -177,7 +177,7 @@ window.S65_MATCH = (window.S65_MATCH || []).concat([
       { a: "Dollar-weighted return", b: "IRR of the account's cash flows; reflects the timing of deposits" },
       { a: "Geometric mean return", b: "Compound average growth rate across periods" },
       { a: "Total return", b: "Income plus price change over the period" },
-      { a: "Annualized return", b: "A multi-period result restated as a per-year rate" },
+      { a: "Risk-free rate", b: "Return on short-term T-bills; the baseline for measuring excess return" },
       { a: "Benchmark", b: "Standard a portfolio's results are compared against" },
     ] },
   { id: "MS-rec-performance-4", module: "rec-performance", title: "Risk measures",
@@ -204,7 +204,7 @@ window.S65_MATCH = (window.S65_MATCH || []).concat([
     pairs: [
       { a: "Broker (agency capacity)", b: "Executes trades for customers and earns a commission" },
       { a: "Dealer (principal capacity)", b: "Trades from its own inventory and earns a markup or markdown" },
-      { a: "Market maker", b: "Stands ready to quote two-sided prices in a security continuously" },
+      { a: "Last sale", b: "Price at which the most recent trade in the security took place" },
       { a: "Bid", b: "Highest price a buyer is willing to pay" },
       { a: "Ask (offer)", b: "Lowest price a seller is willing to accept" },
       { a: "Spread", b: "Difference between the two sides of a quote" },
@@ -354,7 +354,7 @@ window.S65_MATCH = (window.S65_MATCH || []).concat([
     ] },
   { id: "MS-law-defs-2", module: "law-defs", title: "Exclusions from definitions",
     pairs: [
-      { a: "Lawyer giving incidental advice, no extra fee", b: "Advice is solely incidental to the practice and not separately charged" },
+      { a: "Lawyer, accountant, teacher or engineer", b: "Excluded if advice is solely incidental to the profession and not billed separately" },
       { a: "Bank or trust company", b: "Excluded from both the broker-dealer and adviser definitions" },
       { a: "Newspaper publisher", b: "Content is impersonal, not based on any reader's situation" },
       { a: "Clerical employee of a broker-dealer", b: "Doesn't solicit or take orders, so isn't treated as an agent" },
@@ -387,7 +387,7 @@ window.S65_MATCH = (window.S65_MATCH || []).concat([
       { a: "Adviser may register with the SEC", b: "$100 million up to $110 million in AUM" },
       { a: "SEC adviser must switch to the states", b: "AUM below $90 million at the annual amendment" },
       { a: "De minimis (no in-state office)", b: "No more than 5 non-institutional in-state clients in 12 months" },
-      { a: "Registration becomes effective", b: "Noon on the 30th day after filing, absent an order" },
+      { a: "Registration becomes effective", b: "Noon on the 30th day after filing, absent an order (as generally tested)" },
       { a: "Agent and adviser registrations expire", b: "December 31 each year unless renewed" },
     ] },
   { id: "MS-law-reg-2", module: "law-reg", title: "Registration forms",
@@ -421,7 +421,7 @@ window.S65_MATCH = (window.S65_MATCH || []).concat([
   // ---------- law-secreg ----------
   { id: "MS-law-secreg-1", module: "law-secreg", title: "Methods of securities registration",
     pairs: [
-      { a: "Registration by notification (filing)", b: "For established issuers with a record of earnings" },
+      { a: "Registration by notification (filing)", b: "For established issuers with a record of earnings (1956 Act, as generally tested)" },
       { a: "Registration by coordination", b: "Used when the offering is also being registered with the SEC" },
       { a: "Registration by qualification", b: "Catch-all method with full review by the Administrator" },
       { a: "Federal covered security", b: "State may require only a notice filing and fee" },
@@ -441,7 +441,7 @@ window.S65_MATCH = (window.S65_MATCH || []).concat([
     pairs: [
       { a: "Isolated nonissuer transaction", b: "Occasional trade, not part of repeated, successive transactions" },
       { a: "Unsolicited nonissuer order", b: "Customer initiates the trade through a broker-dealer" },
-      { a: "Private placement", b: "Sales to no more than 10 non-institutional buyers in 12 months" },
+      { a: "Private placement", b: "Offers to no more than 10 non-institutional persons in 12 months (as generally tested)" },
       { a: "Institutional buyer transaction", b: "Sale to a bank, insurer or investment company" },
       { a: "Preorganization certificates", b: "Subscriptions before the company exists, with no commission paid" },
       { a: "Fiduciary transaction", b: "Sale by an executor, guardian or bankruptcy trustee" },
@@ -482,7 +482,7 @@ window.S65_MATCH = (window.S65_MATCH || []).concat([
       { a: "Revocation", b: "Permanently ending a registration for cause" },
       { a: "Cancellation", b: "Ending the registration of one out of business or adjudged incompetent" },
       { a: "Cease-and-desist order", b: "Order to stop conduct; may be issued before any hearing" },
-      { a: "Summary suspension", b: "Immediate halt while a hearing is still pending" },
+      { a: "Summary suspension", b: "Registration halted at once, before the hearing and final order" },
     ] },
   { id: "MS-law-admin-4", module: "law-admin", title: "Grounds for denial or revocation",
     pairs: [

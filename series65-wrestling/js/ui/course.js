@@ -137,7 +137,7 @@ window.S65 = window.S65 || {};
 
     el.innerHTML = `<div class="row between"><button class="btn ghost small" id="back">← ${h(m.title)}</button><span class="small muted">Set ${i + 1} of ${mset.length}</span></div>
       <div class="row" style="flex-wrap:nowrap;align-items:flex-end;margin-top:10px"><div class="wrestler" id="coach" style="width:70px;height:100px;flex:0 0 70px"></div>
-        <div style="min-width:0;flex:1"><h1 style="margin:0">🧩 ${h(set.title)}</h1><div class="speech" id="say"><span class="who">${h(S65.ROSTER[coach].name)}</span>Tag a term on the left, then its partner on the right. Six pairs, as few misses as you can.</div></div></div>
+        <div style="min-width:0;flex:1"><h2 style="margin:0">🧩 ${h(set.title)}</h2><div class="speech" id="say"><span class="who">${h(S65.ROSTER[coach].name)}</span>Tag a term on the left, then its partner on the right. Six pairs, as few misses as you can.</div></div></div>
       <div class="hud"><div class="meter"><span>Matched</span><div class="bar"><i id="mbar" style="width:0%"></i></div><b id="mcount">0/6</b></div><div class="meter hp-bad"><span>Misses</span><b id="miss">0</b></div></div>
       <div class="mu-grid">
         <div class="mu-col" aria-label="Terms">${left.map((x) => `<button class="mu-item" data-side="a" data-k="${x.k}">${h(x.t)}</button>`).join('')}</div>
