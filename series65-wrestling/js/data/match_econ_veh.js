@@ -7,7 +7,7 @@ window.S65_MATCH = (window.S65_MATCH || []).concat([
       { a: "Discount rate", b: "Rate a Federal Reserve Bank charges member banks that borrow from it directly" },
       { a: "Reserve requirement", b: "Share of deposits a bank must hold rather than lend out" },
       { a: "Federal funds rate", b: "Rate banks charge one another on overnight loans of reserves" },
-      { a: "FOMC", b: "Fed committee that sets policy and directs open market operations" },
+      { a: "FOMC", b: "Twelve-member Fed body that meets about eight times a year to set policy" },
       { a: "Interest on reserve balances", b: "Rate the Fed pays banks on money they keep on deposit with it" }
     ] },
   { id: "MS-econ-policy-2", module: "econ-policy", title: "Fiscal policy concepts",
@@ -169,7 +169,7 @@ window.S65_MATCH = (window.S65_MATCH || []).concat([
       { a: "Mode", b: "Value that occurs most often" },
       { a: "Range", b: "Highest value minus lowest value" },
       { a: "Variance", b: "Average of the squared deviations from the mean" },
-      { a: "Standard deviation", b: "Dispersion measure stated in the same units as the returns" }
+      { a: "Standard deviation", b: "Square root of the average squared deviation; the usual gauge of volatility" }
     ] },
   { id: "MS-econ-quant-3", module: "econ-quant", title: "Normal curve and correlation",
     pairs: [
@@ -435,7 +435,7 @@ window.S65_MATCH = (window.S65_MATCH || []).concat([
       { a: "Long call maximum loss", b: "Premium paid" },
       { a: "Short call maximum gain", b: "Premium received" },
       { a: "Uncovered call writer's maximum loss", b: "Unlimited" },
-      { a: "Long put maximum gain", b: "Strike minus premium, per share, if the stock goes to zero" }
+      { a: "Long straddle breakevens", b: "Strike plus and minus the combined premiums" }
     ] },
   { id: "MS-veh-derivatives-3", module: "veh-derivatives", title: "Option value",
     pairs: [
@@ -488,7 +488,7 @@ window.S65_MATCH = (window.S65_MATCH || []).concat([
     pairs: [
       { a: "Withdrawal from a nonqualified annuity", b: "LIFO: earnings come out first, taxed as ordinary income" },
       { a: "Annuity withdrawal before age 59½", b: "10% penalty on the taxable portion, plus ordinary income tax" },
-      { a: "Section 1035 exchange", b: "Tax-free swap of one annuity or life policy for another" },
+      { a: "Section 1035 exchange", b: "Tax-free policy swap, e.g., life to annuity or annuity to annuity (not annuity to life)" },
       { a: "Life insurance death benefit", b: "Generally received income-tax-free by the beneficiary" },
       { a: "Inherited deferred annuity", b: "Gains taxed to the beneficiary as ordinary income; no step-up in basis" },
       { a: "Exclusion ratio", b: "Part of each annuitized payment is a tax-free return of cost basis" }
@@ -525,10 +525,10 @@ window.S65_MATCH = (window.S65_MATCH || []).concat([
   { id: "MS-veh-alts-4", module: "veh-alts", title: "Partnership program types",
     pairs: [
       { a: "Exploratory (wildcat) drilling", b: "Searches for oil in unproven areas; highest risk and reward" },
-      { a: "Developmental drilling", b: "Drills near proven reserves; moderate risk" },
+      { a: "Developmental drilling", b: "New wells in areas with proven reserves; moderate risk" },
       { a: "Oil and gas income program", b: "Buys producing wells for immediate cash flow" },
       { a: "Intangible drilling costs", b: "Labor, fuel and other non-salvageable costs; deductible early" },
       { a: "Depletion", b: "Tax deduction as natural resources are used up" },
-      { a: "Equipment leasing program", b: "Lease income sheltered by depreciation on machinery or vehicles" }
+      { a: "Equipment leasing program", b: "Rental income from machinery or vehicles, sheltered by depreciation" }
     ] }
 ]);
